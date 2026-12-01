@@ -4,8 +4,8 @@ Run on 2026-12-01.
 
 | | Asked | Matched | Strong |
 | --- | ---: | ---: | ---: |
-| Titles (IMDb) | 678 | 527 | 496 |
-| Books (Open Library) | 764 | 686 | |
+| Titles (IMDb) | 1895 | 1683 | 1577 |
+| Books (Open Library) | 772 | 691 | |
 
 ## Weak title matches to check by eye
 
@@ -22,24 +22,99 @@ Run on 2026-12-01.
 - Monarch -> Monarch (2019)
 - Swan Song -> Swan Song (2021)
 - Supergirl -> Supergirl (2026)
-- Wuthering Heights -> Wuthering Heights (2026)
-- The Mummy -> The Mummy (1999)
-- Frankenstein -> Frankenstein (2025)
-- Ghost In The Shell -> Ghost in the Shell (2017)
+- Resident Evil -> Resident Evil (2002)
 - Ride -> Ride (2014)
-- Suspiria -> Suspiria (1977)
-- Silent Night -> Silent Night (2023)
-- The Kitchen -> The Kitchen (2019)
-- planet of the apes -> Planet of the Apes (2001)
-- Shirley -> Shirley (2020)
-- Uzumaki -> Uzumaki (2000)
-- Nosferatu -> Nosferatu (2024)
 - Lazarus -> Lazarus (2025)
-- Moonrise -> Moonrise (1948)
-- Deep Cover -> Deep Cover (2025)
-- Mother! -> Mother! (2017)
-- The Killing -> The Killing (2011)
-- Little Women -> Little Women (2019)
+- Close -> Close (2022)
+- The Wicker Man -> The Wicker Man (1973)
+- A Nightmare on Elm Street -> A Nightmare on Elm Street (1984)
+- Halloween -> Halloween (1978)
+- The Thing -> The Thing (1982)
+- Battlestar Galactica -> Battlestar Galactica (2004)
+- RoboCop -> RoboCop (1987)
+- Total Recall -> Total Recall (1990)
+- Hellboy -> Hellboy (2004)
+- Resident Evil -> Resident Evil (2002)
+- Sugar -> Sugar (2008)
+- Cleaner -> Cleaner (2007)
+- The Girl with the Dragon Tattoo -> The Girl with the Dragon Tattoo (2011)
+- Counterpunch -> CounterPunch (2017)
+- The Family -> The Family (2023)
+- Amateur -> Amateur (1994)
+- One Piece -> One Piece (1999)
+- BLAME! -> Blame! (2017)
+- Gold -> Gold (2016)
+- StartUp -> StartUp (2016)
+- The Black Godfather -> The Black Godfather (2019)
+- Voyeur -> Voyeur (2017)
+- Kingdom -> Kingdom (2019)
+- Cowboy Bebop -> Cowboy Bebop (1998)
+- Beats -> Beats (2019)
+- Brotherhood -> Brotherhood (2006)
+- Point Blank -> Point Blank (1967)
+- Undercover -> Undercover (2011)
+- The Killer -> The Killer (2023)
+- Extinction -> Extinction (2018)
+- Avatar: The Last Airbender -> Avatar: The Last Airbender (2005)
+- Mr. Sunshine -> Mr. Sunshine (2018)
+- Eye For An Eye -> Eye for an Eye (1996)
+- Broken -> Broken (2017)
+- Greta -> Greta (2018)
+- Players -> Players (2024)
+- Awake -> Awake (2007)
+- Mosul -> Mosul (2019)
+- Slice -> Slice (2018)
+- Heist -> Heist (2021)
+- The Woman in the Window -> The Woman in the Window (2021)
+- Monster -> Monster (2003)
+- Animal -> Old Dog, New Tricks (2025)
+- Chosen -> Chosen (2013)
+- The Out-Laws -> The Out-Laws (2023)
+- Hypnotic -> Hypnotic (2023)
+- SHAMAN KING -> Shaman King (2001)
+- #Alive -> Alive (1993)
+- Our Universe -> Our Universe (2022)
+- The Mole -> The Mole (2022)
+- White Noise -> White Noise (2005)
+- Havoc -> Havoc (2025)
+- The Call -> The Call (2013)
+- Restless -> Restless (2011)
+- Nowhere -> Nowhere (2023)
+- The Wrath of God -> The Wrath of God (2022)
+- Noise -> Noise (2023)
+- Amandla -> Amandla! (2002)
+- Perfect Match -> Perfect Match (2023)
+- Green Snake -> Green Snake (2021)
+- Hunger -> Hunger (2008)
+- DELETE -> Delete (2013)
+- The Cage -> The Cage (2024)
+- Sundown -> Sundown (2021)
+- 1992 -> 1992: Berlusconi Rising (2015)
+- Firestarter -> Firestarter (1984)
+- Project UFO -> Project UFO (2025)
+- On the Line -> On the Line (2022)
+- The Frog -> The Frog (2020)
+- The Accident -> The Accident (2024)
+- Uprising -> Uprising (2024)
+- 180 -> 180 (2026)
+- Legends -> Legends (2026)
+- The Trap -> The Trap (2026)
+- Trouble -> Trouble (2024)
+- Brick -> Brick (2005)
+- The Lesson -> The Lesson (2023)
+- Spellbound -> Spellbound (1945)
+- K.O. -> Ko (2011)
+- A Different World -> A Different World (1987)
+- Little House on the Prairie -> Little House on the Prairie (1974)
+- 100 Meters -> 100 Meters (2025)
+- Nothing to Lose -> Nothing to Lose (1997)
+- Roommates -> Roommates (2026)
+- Collision Course -> Collision Course (2026)
+- The Staircase -> The Staircase (2022)
+- The Great War -> The Great War (1964)
+- Homecoming -> Homecoming (2009)
+- Hope -> Hope (2026)
+- Resurrection -> Resurrection (2018)
 
 ## Titles with no match
 
@@ -194,3 +269,64 @@ Run on 2026-12-01.
 - The Devil Wears Prada II
 - Nymphomaniac
 - Pokémon (Indigo League through Sun & Moon, plus movies)
+- Lady Vengeance
+- Aeon Flux
+- Blade Runner: The Final Cut
+- Top Boy: Summerhouse
+- DC's Legends of Tomorrow
+- Girls Incarcerated
+- Bolívar
+- Bright: The Music Videos
+- After the Raid
+- Roald Dahl's Matilda The Musical
+- Challenger
+- Sol Levante
+- Connected
+- ANIMA
+- The Bombardment
+- Half Bad: The Bastard Son & The Devil Himself
+- DAHMER
+- Rurouni Kenshin: The Final
+- Bordertown: Mural Murders
+- Fear Street Part 1: 1994
+- Fear Street Part 2: 1978
+- Fear Street Part 3: 1666
+- Black Holes | The Edge of All We Know
+- The Wonderful Story of Henry Sugar
+- Sisyphus
+- Love at First Kiss
+- Two Distant Strangers
+- Bulgasal: Immortal Souls
+- Your Turn to Kill
+- Hell's Paradise: Jigokuraku
+- Beast (English)
+- HELL DOGS - IN THE HOUSE OF BAMBOO -
+- Number 24
+- JOY - The Birth of IVF
+- Miss Italia Mustn’t Die
+- I Love Filipino
+- Monster: The Ed Gein Story
+- Sandokan: The Pirate Prince
+- Anuja
+- Mononoke The Movie: Chapter Ⅲ - The Curse of the Serpent
+- Selena y Los Dinos: A Family’s Legacy
+- 1 in 7641
+- OVERLORD:The Sacred Kingdom
+- The Seat
+- Famous Last Words: Dr. Jane Goodall
+- Monster: The Lizzie Borden Story
+- Their Marriage
+- K for Kimbap
+- The Harlem Hellfighters
+- Triumph: Jesse Owens and the Berlin Olympics
+- Origins of Hip-Hop
+- America: Our Defining Hours
+- Black Patriots
+- Dhurandhar The Revenge (Raw & Undekha)
+- Gintama the Movie 2026: Yoshiwara in Flames
+- American Monster: Abuse of Power
+- Hard Knocks: In Season With the AFC North
+- The Torment
+- Unraveled
+- Ooku: The Inner Chambers
+- Re:Zero − Starting Life in Another World

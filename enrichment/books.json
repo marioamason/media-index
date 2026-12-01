@@ -8581,5 +8581,46 @@
 "Philosophy",
 "German literature"
 ]
+},
+"990000041": {
+"genre": "Sci-fi",
+"subjects": [
+"Fiction, science fiction, general"
+]
+},
+"990000042": {
+"genre": "",
+"subjects": []
+},
+"990000044": {
+"genre": "Literary fiction",
+"subjects": [
+"Fiction, lgbtq+, gay",
+"American literature"
+]
+},
+"990000046": {
+"genre": "Romance",
+"subjects": [
+"Families",
+"Fiction",
+"New York Times reviewed",
+"Fiction, family life, general",
+"Fiction, political",
+"Fiction, romance, general",
+"Family life",
+"Fiction, general",
+"Fiction, family life",
+"Domestic fiction",
+"Political fiction",
+"Political"
+]
+},
+"990000048": {
+"genre": "Literary fiction",
+"subjects": [
+"Literary Fiction",
+"Contemporary"
+]
 }
 }
