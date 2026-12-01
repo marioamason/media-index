@@ -2,7 +2,9 @@
 
 Eleven years of what I listen to, watch, read and train to, in one static site.
 
-- 685,850 raw Apple Music player events, cleaned to about 330,000 plays (Jul 2015 to Oct 2026)
+**Live site:** https://marioamason.github.io/media-index/
+
+- 685,850 raw Apple Music player events, cleaned to about 330,000 plays (2015-07 to 2026-10)
 - 6,242 Strava workouts joined to the songs that played during them
 - My watch log (movies, series, anime) with my ratings
 - My Goodreads shelves
