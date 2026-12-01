@@ -1,5 +1,6 @@
 import csv
 import json
+import re
 
 import pytest
 
@@ -7,6 +8,7 @@ from pipeline.books import merge_books
 from pipeline.build import build, build_snapshot
 from pipeline.config import BuildConfig
 from pipeline.privacy import TIME_OF_DAY, clock_times, dates_only, plain_title, scrub_workout_csv, surrogate_ids
+from pipeline.style import EM_DASH, no_em_dashes
 from pipeline.watch import merge_watch
 
 
@@ -120,3 +122,28 @@ def test_published_data_holds_no_clock_times_or_time_of_day_titles():
     workouts = (data_dir / "wk_workouts.csv").read_text(encoding="utf-8").splitlines()
     assert "time" not in workouts[0].split(",")
     assert not any(TIME_OF_DAY.match(row["activity_name"]) for row in csv.DictReader(workouts))
+
+
+def test_em_dashes_become_a_joiner():
+    assert no_em_dashes("Invite Me \u2014 Brent Faiyaz", " \u00b7 ") == "Invite Me \u00b7 Brent Faiyaz"
+    assert no_em_dashes("save \u2014 or destroy \u2014 the world", ", ") == "save, or destroy, the world"
+    assert no_em_dashes("line one\u2014\nline two", ", ") == "line one, \nline two"
+
+
+def test_site_holds_no_em_dashes():
+    """Page, scripts and data, as committed. My site rule: no em dashes."""
+    site = BuildConfig().output_dir.parent
+    for path in [site / "index.html", *sorted((site / "js").glob("*.js")), *sorted((site / "data").iterdir())]:
+        assert EM_DASH not in path.read_text(encoding="utf-8"), path.name
+
+
+def test_site_shows_dates_as_year_month_day():
+    """No date format in the scripts pairs a month name with a day or a year."""
+    site = BuildConfig().output_dir.parent
+    month_name_with_day_or_year = re.compile(r"utcFormat\('[^']*%[bB][^']*%-?[dYy]")
+    for path in sorted((site / "js").glob("*.js")):
+        assert not month_name_with_day_or_year.search(path.read_text(encoding="utf-8")), path.name
+    assert "toLocaleDateString('en-US', opt)" not in (site / "js" / "shelves.js").read_text(encoding="utf-8")
+    written_out_date = re.compile(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* (\d{1,2}\b|(19|20)\d{2})")
+    for path in [site / "index.html", *sorted((site / "js").glob("*.js"))]:
+        assert not written_out_date.search(path.read_text(encoding="utf-8")), path.name

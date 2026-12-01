@@ -41,7 +41,7 @@
   dash.draw('n-reading', (box) => {
     box.replaceChildren();
     const list = current();
-    if (!ready && !list.length) { box.textContent = '—'; return; }
+    if (!ready && !list.length) { box.textContent = '–'; return; }
     if (!list.length) box.append(el('p', 'mx-note', 'Nothing on the go. Add a book below.'));
     list.forEach((r) => {
       const card = el('div', 'rd-card');
@@ -101,7 +101,7 @@
 
   dash.draw('n-watching', (box) => {
     box.replaceChildren();
-    const m = window.WLMODEL; if (!m || m.status !== 'ok') { box.textContent = '—'; return; }
+    const m = window.WLMODEL; if (!m || m.status !== 'ok') { box.textContent = '–'; return; }
     const now = m.list.filter((w) => w.list === 'Watching');
     if (!now.length) { box.append(el('p', 'mx-note', 'Nothing in progress.')); return; }
     const ol = el('ol', 'mx-list');
@@ -112,7 +112,7 @@
 
   dash.draw('n-album', (box) => {
     box.replaceChildren();
-    const ps = window.AOTD ? AOTD.picks().filter((x) => x.album) : []; if (!ps.length) { box.textContent = '—'; return; }
+    const ps = window.AOTD ? AOTD.picks().filter((x) => x.album) : []; if (!ps.length) { box.textContent = '–'; return; }
     const ol = el('ol', 'mx-list');
     ps.forEach(({ lane, album: a }, i) => { const li = el('li'); const t = el('div', 't', a.album); t.append(el('span', '', `${a.artist}${a.year ? ' · ' + a.year : ''} · ${a.tracks} songs · ${a.mins} min`)); li.append(el('span', 'n', String(i + 1)), t, el('span', 'v', lane[1])); ol.append(li); });
     const go = el('button', 'mx-mini', 'Open'); go.type = 'button'; go.addEventListener('click', () => { dash.setParams({ tab: 'daily' }); window.scrollTo({ top: 0 }); });

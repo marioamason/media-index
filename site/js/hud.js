@@ -75,8 +75,8 @@
     const rows = [
       ['Reading', rd.map((x) => x.title).join(' · ') || null, 'books', M.series(3)],
       ['Watching', wm && wm.status === 'ok' ? wm.list.filter((w) => w.list === 'Watching').map((w) => w.title).join(' · ') : null, 'watch', M.series(2)],
-      ['Album today', a ? `${a.album} — ${a.artist}` : null, 'daily', M.accent()],
-      ['Last played', mo && mo.recent[0] ? `${mo.recent[0].t} — ${mo.recent[0].a}` : null, 'music', M.ink()],
+      ['Album today', a ? `${a.album} · ${a.artist}` : null, 'daily', M.accent()],
+      ['Last played', mo && mo.recent[0] ? `${mo.recent[0].t} · ${mo.recent[0].a}` : null, 'music', M.ink()],
       ['Last workout', wk ? `${wk.activity_name} · ${wk.top_artist || (wk.watched ? 'watched ' + wk.watched : 'quiet')}` : null, 'training', M.series(1)],
     ];
     rows.forEach(([label, text, tab, col]) => { if (!text) return; const li = el('li'); const sw = el('i'); sw.style.background = col; const bb = el('b'); const bt = el('button', '', text); bt.type = 'button'; bt.addEventListener('click', () => { dash.setParams({ tab }); dash.setLink(tab); }); bb.append(bt); li.append(sw, bb, el('span', 'mx-label', label)); box.append(li); });
@@ -88,6 +88,6 @@
     document.querySelectorAll('[data-draw="foot-n"]').forEach((n) => { n.textContent = `${String(i + 1).padStart(2, '0')}/${SECTIONS.length}`; });
     document.querySelectorAll('[data-draw="foot-name"]').forEach((n) => { n.textContent = SECTIONS[i][1]; });
     const hd = dash.data('headline');
-    document.querySelectorAll('[data-draw="foot-date"]').forEach((n) => { n.textContent = `${TODAY.replace(/-/g, '.')}${hd.status === 'ok' ? ` — ${fmt(Math.round(+hd.data[0].hours))} H LOGGED` : ''}`; });
+    document.querySelectorAll('[data-draw="foot-date"]').forEach((n) => { n.textContent = `${TODAY.replace(/-/g, '.')}${hd.status === 'ok' ? ` · ${fmt(Math.round(+hd.data[0].hours))} H LOGGED` : ''}`; });
   });
 })();

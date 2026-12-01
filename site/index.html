@@ -126,7 +126,7 @@
 </style></head><body>
 <title>Media Index</title>
 <style>
-/* Media Index — Mari design system, "stats" style: warm black ground, mono corner labels,
+/* Media Index: Mari design system, "stats" style: warm black ground, mono corner labels,
    thin Neue Haas numbers, hairlines, grain, one orange accent.
    Layout: one column of full-width sections under a sticky mono nav; cards sit on a hairline grid. */
 @font-face { font-family: "Nohemi"; src: url("fonts/Nohemi-VF.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
@@ -669,7 +669,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 
 /* ---- Liner Notes styles ---- */
 
-  /* Liner Notes — Mari "stats" style: one honest number per tile, mono corner labels, hairlines, one accent. */
+  /* Liner Notes: Mari "stats" style: one honest number per tile, mono corner labels, hairlines, one accent. */
   #dash-root { --dash-gutter: clamp(16px, 3vw, 40px); }
   .ln { --ln-mono: var(--mono); display: flex; flex-direction: column; gap: var(--cds-gap-xl); padding-block: var(--cds-pad-md) var(--cds-pad-xl); font-family: var(--font-sans); color: var(--color-fg); }
   .ln :is(h1, h2, h3, p) { margin: 0; }
@@ -1014,7 +1014,7 @@ body { min-height: 100dvh; }
   <header class="mx-head" id="top">
     <div class="mx-hero">
       <h1>Media Index<span class="reg">®</span><br><span class="dim">what I listen to,<br>watch and read.</span></h1>
-      <div class="mx-meta"><span>Chicago, IL</span><span>Jul 2015 — Oct 2026</span><span>Mari Index</span></div>
+      <div class="mx-meta"><span>Chicago, IL</span><span>2015-07 to 2026-10</span><span>Mari Index</span></div>
       <p class="mx-lede">Eleven years of Apple Music plays, every Strava workout they soundtracked, my watch log and my Goodreads shelves, in one index. <b>Every number on this page is mine.</b></p>
       <div class="mx-cta"><button type="button" class="fill" data-go="overview">Lifetime numbers</button><button type="button" data-go="studio">Open studio</button></div>
     </div>
@@ -1090,7 +1090,7 @@ changing</b><canvas class="mx-eye" width="150" height="70" aria-hidden="true"></
       <div style="display: flex; flex-direction: column; gap: 16px; min-width: 0">
         <div class="mx-card" id="clock-card"><h3>Listening clock</h3><div data-draw="m-clock"></div></div>
         <div class="mx-card" id="week-card"><h3>Minutes by weekday</h3><div data-draw="m-week"></div></div>
-        <div class="mx-card" id="recent-card"><h3>Recently played</h3><p class="mx-note">The last plays in my export, Oct 24, 2026.</p><div data-draw="m-recent" class="mx-scroll"></div></div>
+        <div class="mx-card" id="recent-card"><h3>Recently played</h3><p class="mx-note">The last plays in my export, 2026-10-24.</p><div data-draw="m-recent" class="mx-scroll"></div></div>
       </div>
     </div>
     <div class="mx-grid wide">
@@ -1126,12 +1126,12 @@ changing</b><canvas class="mx-eye" width="150" height="70" aria-hidden="true"></
 <!-- ============ OVERVIEW ============ -->
   <section class="ln-page" id="p-overview" data-page="overview">
     <div class="ln-tiles">
-      <div class="ln-tile"><span class="ln-label">Hours listened</span><span class="ln-big" data-draw="t-hours" data-source="headline" data-field="hours">—</span><span class="ln-sub">counted once when two speakers overlap</span></div>
-      <div class="ln-tile"><span class="ln-label">Plays</span><span class="ln-big" data-draw="t-plays" data-source="headline" data-field="plays">—</span><span class="ln-sub">30 seconds or more</span></div>
-      <div class="ln-tile"><span class="ln-label">Different songs</span><span class="ln-big" data-draw="t-songs" data-source="headline" data-field="songs">—</span><span class="ln-sub">played at least once</span></div>
-      <div class="ln-tile"><span class="ln-label">Artists</span><span class="ln-big" data-draw="t-artists" data-source="headline" data-field="artists">—</span><span class="ln-sub">played at least once</span></div>
-      <div class="ln-tile"><span class="ln-label">Days with music</span><span class="ln-big" data-draw="t-days" data-source="headline" data-field="days_listened">—</span><span class="ln-sub">of <span data-draw="t-totaldays" data-source="headline" data-field="total_days">—</span> days</span></div>
-      <div class="ln-tile"><span class="ln-label">Longest daily streak</span><span class="ln-big" data-draw="t-streak" data-source="headline" data-field="longest_streak_days">—</span><span class="ln-sub">days, ending <span data-draw="t-streakend" data-source="headline" data-field="streak_end">—</span></span></div>
+      <div class="ln-tile"><span class="ln-label">Hours listened</span><span class="ln-big" data-draw="t-hours" data-source="headline" data-field="hours">–</span><span class="ln-sub">counted once when two speakers overlap</span></div>
+      <div class="ln-tile"><span class="ln-label">Plays</span><span class="ln-big" data-draw="t-plays" data-source="headline" data-field="plays">–</span><span class="ln-sub">30 seconds or more</span></div>
+      <div class="ln-tile"><span class="ln-label">Different songs</span><span class="ln-big" data-draw="t-songs" data-source="headline" data-field="songs">–</span><span class="ln-sub">played at least once</span></div>
+      <div class="ln-tile"><span class="ln-label">Artists</span><span class="ln-big" data-draw="t-artists" data-source="headline" data-field="artists">–</span><span class="ln-sub">played at least once</span></div>
+      <div class="ln-tile"><span class="ln-label">Days with music</span><span class="ln-big" data-draw="t-days" data-source="headline" data-field="days_listened">–</span><span class="ln-sub">of <span data-draw="t-totaldays" data-source="headline" data-field="total_days">–</span> days</span></div>
+      <div class="ln-tile"><span class="ln-label">Longest daily streak</span><span class="ln-big" data-draw="t-streak" data-source="headline" data-field="longest_streak_days">–</span><span class="ln-sub">days, ending <span data-draw="t-streakend" data-source="headline" data-field="streak_end">–</span></span></div>
     </div>
 
     <div class="ln-card" id="monthly-card">
@@ -1145,7 +1145,7 @@ changing</b><canvas class="mx-eye" width="150" height="70" aria-hidden="true"></
         <h2>In my ears or in the room</h2>
         <div class="ln-legend"><span><i class="ln-sw-0"></i>In my ears: phone, Watch, iPad, Mac</span><span><i class="ln-sw-m"></i>In the room: HomePod, Apple TV</span></div>
         <div class="ln-chart dash-skeleton" id="c-yearly" data-draw="yearly" data-source="yearly"></div>
-        <p class="ln-note"><b data-draw="h-ears" data-source="headline" data-field="ears_pct">—</b> of all hours came through my phone, Watch or computer.</p>
+        <p class="ln-note"><b data-draw="h-ears" data-source="headline" data-field="ears_pct">–</b> of all hours came through my phone, Watch or computer.</p>
       </div>
       <div class="ln-card" id="albums-card">
         <h2>Most-played albums</h2>
@@ -1192,12 +1192,12 @@ changing</b><canvas class="mx-eye" width="150" height="70" aria-hidden="true"></
     </div>
 
     <div class="ln-tiles">
-      <div class="ln-tile"><span class="ln-label">Workouts</span><span class="ln-big" data-draw="k-workouts" data-source="wk_sport_kpi" data-field="workouts">—</span><span class="ln-sub"><span data-draw="k-first" data-source="wk_sport_kpi" data-field="first">—</span> to <span data-draw="k-last" data-source="wk_sport_kpi" data-field="last">—</span></span></div>
-      <div class="ln-tile"><span class="ln-label">With a soundtrack</span><span class="ln-big" data-draw="k-sound" data-source="wk_sport_kpi" data-field="soundtracked_pct">—</span><span class="ln-sub">music for half the session or more</span></div>
-      <div class="ln-tile"><span class="ln-label">Music hours</span><span class="ln-big" data-draw="k-hours" data-source="wk_sport_kpi" data-field="music_hours">—</span><span class="ln-sub"><span data-draw="k-plays" data-source="wk_sport_kpi" data-field="plays">—</span> plays, <span data-draw="k-songs" data-source="wk_sport_kpi" data-field="songs">—</span> songs</span></div>
-      <div class="ln-tile"><span class="ln-label">Skip rate</span><span class="ln-big" data-draw="k-skip" data-source="wk_sport_kpi" data-field="skip_rate">—</span><span class="ln-sub">all listening: <span data-draw="k-skipall" data-source="headline" data-field="skip_rate">—</span></span></div>
-      <div class="ln-tile"><span class="ln-label">Watching instead</span><span class="ln-big" data-draw="k-watch" data-source="wk_sport_kpi" data-field="watching_pct">—</span><span class="ln-sub">Apple TV app for half the session</span></div>
-      <div class="ln-tile"><span class="ln-label">Go-to artist</span><span class="ln-big text" data-draw="k-artist" data-source="wk_sport_kpi" data-field="top_artist">—</span><span class="ln-sub">most plays during this sport</span></div>
+      <div class="ln-tile"><span class="ln-label">Workouts</span><span class="ln-big" data-draw="k-workouts" data-source="wk_sport_kpi" data-field="workouts">–</span><span class="ln-sub"><span data-draw="k-first" data-source="wk_sport_kpi" data-field="first">–</span> to <span data-draw="k-last" data-source="wk_sport_kpi" data-field="last">–</span></span></div>
+      <div class="ln-tile"><span class="ln-label">With a soundtrack</span><span class="ln-big" data-draw="k-sound" data-source="wk_sport_kpi" data-field="soundtracked_pct">–</span><span class="ln-sub">music for half the session or more</span></div>
+      <div class="ln-tile"><span class="ln-label">Music hours</span><span class="ln-big" data-draw="k-hours" data-source="wk_sport_kpi" data-field="music_hours">–</span><span class="ln-sub"><span data-draw="k-plays" data-source="wk_sport_kpi" data-field="plays">–</span> plays, <span data-draw="k-songs" data-source="wk_sport_kpi" data-field="songs">–</span> songs</span></div>
+      <div class="ln-tile"><span class="ln-label">Skip rate</span><span class="ln-big" data-draw="k-skip" data-source="wk_sport_kpi" data-field="skip_rate">–</span><span class="ln-sub">all listening: <span data-draw="k-skipall" data-source="headline" data-field="skip_rate">–</span></span></div>
+      <div class="ln-tile"><span class="ln-label">Watching instead</span><span class="ln-big" data-draw="k-watch" data-source="wk_sport_kpi" data-field="watching_pct">–</span><span class="ln-sub">Apple TV app for half the session</span></div>
+      <div class="ln-tile"><span class="ln-label">Go-to artist</span><span class="ln-big text" data-draw="k-artist" data-source="wk_sport_kpi" data-field="top_artist">–</span><span class="ln-sub">most plays during this sport</span></div>
     </div>
 
     <div class="ln-card" id="flow-card"><h2>What each sport pulls in</h2><p class="ln-note">Sport → artist → genre, by minutes inside my workouts.</p><div data-draw="tr-flow"></div></div>
@@ -1217,9 +1217,9 @@ changing</b><canvas class="mx-eye" width="150" height="70" aria-hidden="true"></
     <div class="ln-card" id="phase-card">
       <div class="ln-row"><h2>Warm-up, middle, finish</h2><span class="ln-label">First 15% · middle · last 15% of each session</span></div>
       <div class="ln-phases">
-        <div class="ln-phase"><span class="ln-label">Warm-up</span><span class="ln-big text" data-draw="ph-artist" data-phase="Warm-up" data-source="wk_phase" data-field="top_artist">—</span><span class="ln-sub">Most played: <span data-draw="ph-song" data-phase="Warm-up" data-source="wk_phase" data-field="top_song">—</span></span><span class="ln-sub">Genre: <span data-draw="ph-genre" data-phase="Warm-up" data-source="wk_phase" data-field="top_genre">—</span> · skips <span data-draw="ph-skip" data-phase="Warm-up" data-source="wk_phase" data-field="skip_rate">—</span></span></div>
-        <div class="ln-phase"><span class="ln-label">Middle</span><span class="ln-big text" data-draw="ph-artist" data-phase="Middle" data-source="wk_phase" data-field="top_artist">—</span><span class="ln-sub">Most played: <span data-draw="ph-song" data-phase="Middle" data-source="wk_phase" data-field="top_song">—</span></span><span class="ln-sub">Genre: <span data-draw="ph-genre" data-phase="Middle" data-source="wk_phase" data-field="top_genre">—</span> · skips <span data-draw="ph-skip" data-phase="Middle" data-source="wk_phase" data-field="skip_rate">—</span></span></div>
-        <div class="ln-phase"><span class="ln-label">Finish</span><span class="ln-big text" data-draw="ph-artist" data-phase="Finish" data-source="wk_phase" data-field="top_artist">—</span><span class="ln-sub">Most played: <span data-draw="ph-song" data-phase="Finish" data-source="wk_phase" data-field="top_song">—</span></span><span class="ln-sub">Genre: <span data-draw="ph-genre" data-phase="Finish" data-source="wk_phase" data-field="top_genre">—</span> · skips <span data-draw="ph-skip" data-phase="Finish" data-source="wk_phase" data-field="skip_rate">—</span></span></div>
+        <div class="ln-phase"><span class="ln-label">Warm-up</span><span class="ln-big text" data-draw="ph-artist" data-phase="Warm-up" data-source="wk_phase" data-field="top_artist">–</span><span class="ln-sub">Most played: <span data-draw="ph-song" data-phase="Warm-up" data-source="wk_phase" data-field="top_song">–</span></span><span class="ln-sub">Genre: <span data-draw="ph-genre" data-phase="Warm-up" data-source="wk_phase" data-field="top_genre">–</span> · skips <span data-draw="ph-skip" data-phase="Warm-up" data-source="wk_phase" data-field="skip_rate">–</span></span></div>
+        <div class="ln-phase"><span class="ln-label">Middle</span><span class="ln-big text" data-draw="ph-artist" data-phase="Middle" data-source="wk_phase" data-field="top_artist">–</span><span class="ln-sub">Most played: <span data-draw="ph-song" data-phase="Middle" data-source="wk_phase" data-field="top_song">–</span></span><span class="ln-sub">Genre: <span data-draw="ph-genre" data-phase="Middle" data-source="wk_phase" data-field="top_genre">–</span> · skips <span data-draw="ph-skip" data-phase="Middle" data-source="wk_phase" data-field="skip_rate">–</span></span></div>
+        <div class="ln-phase"><span class="ln-label">Finish</span><span class="ln-big text" data-draw="ph-artist" data-phase="Finish" data-source="wk_phase" data-field="top_artist">–</span><span class="ln-sub">Most played: <span data-draw="ph-song" data-phase="Finish" data-source="wk_phase" data-field="top_song">–</span></span><span class="ln-sub">Genre: <span data-draw="ph-genre" data-phase="Finish" data-source="wk_phase" data-field="top_genre">–</span> · skips <span data-draw="ph-skip" data-phase="Finish" data-source="wk_phase" data-field="skip_rate">–</span></span></div>
       </div>
     </div>
 
@@ -1231,7 +1231,7 @@ changing</b><canvas class="mx-eye" width="150" height="70" aria-hidden="true"></
       </div>
       <div class="ln-card" id="genre-card">
         <h2>Genre mix against my everyday listening</h2>
-        <p class="ln-note">Bar: share of plays during this sport. Line: share of everything I played since June 2019.</p>
+        <p class="ln-note">Bar: share of plays during this sport. Line: share of everything I played since 2019-06.</p>
         <div class="dash-skeleton" data-draw="sport-genre" data-source="wk_sport_genre"></div>
       </div>
     </div>
@@ -1291,7 +1291,7 @@ changing</b><canvas class="mx-eye" width="150" height="70" aria-hidden="true"></
       </div>
       <div class="ln-card" id="tracklist-card">
         <span class="ln-label">Tracklist</span>
-        <div data-draw="tracklist" data-source="wk_plays wk_workouts">—</div>
+        <div data-draw="tracklist" data-source="wk_plays wk_workouts">–</div>
       </div>
     </div>
   </section>
@@ -1301,15 +1301,15 @@ changing</b><canvas class="mx-eye" width="150" height="70" aria-hidden="true"></
     <p class="ln-intro">Each year's sound. Pick a year for its top artists, songs and genre, then see how the long-runners rose and fell.</p>
     <div class="ln-chips" role="group" aria-label="Year" data-draw="year-chips" data-source="yearly"></div>
     <div class="ln-tiles">
-      <div class="ln-tile"><span class="ln-label">Hours</span><span class="ln-big" data-draw="y-hours" data-source="yearly" data-field="hours">—</span></div>
-      <div class="ln-tile"><span class="ln-label">Plays</span><span class="ln-big" data-draw="y-plays" data-source="yearly" data-field="plays">—</span></div>
-      <div class="ln-tile"><span class="ln-label">New artists</span><span class="ln-big" data-draw="y-new" data-source="yearly" data-field="new_artists">—</span><span class="ln-sub">first ever play that year</span></div>
-      <div class="ln-tile"><span class="ln-label">Skip rate</span><span class="ln-big" data-draw="y-skip" data-source="yearly" data-field="skip_rate">—</span></div>
-      <div class="ln-tile"><span class="ln-label">Top genre</span><span class="ln-big text" data-draw="y-genre" data-source="year_tops" data-field="top_genre">—</span></div>
+      <div class="ln-tile"><span class="ln-label">Hours</span><span class="ln-big" data-draw="y-hours" data-source="yearly" data-field="hours">–</span></div>
+      <div class="ln-tile"><span class="ln-label">Plays</span><span class="ln-big" data-draw="y-plays" data-source="yearly" data-field="plays">–</span></div>
+      <div class="ln-tile"><span class="ln-label">New artists</span><span class="ln-big" data-draw="y-new" data-source="yearly" data-field="new_artists">–</span><span class="ln-sub">first ever play that year</span></div>
+      <div class="ln-tile"><span class="ln-label">Skip rate</span><span class="ln-big" data-draw="y-skip" data-source="yearly" data-field="skip_rate">–</span></div>
+      <div class="ln-tile"><span class="ln-label">Top genre</span><span class="ln-big text" data-draw="y-genre" data-source="year_tops" data-field="top_genre">–</span></div>
     </div>
     <div class="ln-grid">
-      <div class="ln-card" id="year-artists-card"><h2>Top artists that year</h2><div data-draw="y-artists" data-source="year_tops" data-field="top_artists">—</div></div>
-      <div class="ln-card" id="year-songs-card"><h2>Top songs that year</h2><div data-draw="y-songs" data-source="year_tops" data-field="top_songs">—</div></div>
+      <div class="ln-card" id="year-artists-card"><h2>Top artists that year</h2><div data-draw="y-artists" data-source="year_tops" data-field="top_artists">–</div></div>
+      <div class="ln-card" id="year-songs-card"><h2>Top songs that year</h2><div data-draw="y-songs" data-source="year_tops" data-field="top_songs">–</div></div>
     </div>
     <div class="ln-card" id="dotgrid-card">
       <div class="ln-row"><h2>My ten biggest artists, year by year</h2><span class="ln-label">Dot area = hours</span></div>
@@ -1348,10 +1348,10 @@ changing</b><canvas class="mx-eye" width="150" height="70" aria-hidden="true"></
   <!-- ============ HABITS ============ -->
   <section class="ln-page" id="p-habits" data-page="habits" hidden>
     <div class="ln-tiles">
-      <div class="ln-tile"><span class="ln-label">Biggest day</span><span class="ln-big" data-draw="b-day" data-source="headline" data-field="biggest_day_hours">—</span><span class="ln-sub">hours on <span data-draw="b-daydate" data-source="headline" data-field="biggest_day">—</span></span></div>
-      <div class="ln-tile"><span class="ln-label">Longest session</span><span class="ln-big" data-draw="b-sess" data-source="headline" data-field="longest_session_hours">—</span><span class="ln-sub">hours, <span data-draw="b-sesstracks" data-source="headline" data-field="longest_session_tracks">—</span> songs with no 30-minute break</span></div>
-      <div class="ln-tile"><span class="ln-label">Overall skip rate</span><span class="ln-big" data-draw="b-skip" data-source="headline" data-field="skip_rate">—</span><span class="ln-sub">skipped or stopped before half</span></div>
-      <div class="ln-tile"><span class="ln-label">Streak</span><span class="ln-big" data-draw="b-streak" data-source="headline" data-field="longest_streak_days">—</span><span class="ln-sub">days in a row from <span data-draw="b-streakstart" data-source="headline" data-field="streak_start">—</span></span></div>
+      <div class="ln-tile"><span class="ln-label">Biggest day</span><span class="ln-big" data-draw="b-day" data-source="headline" data-field="biggest_day_hours">–</span><span class="ln-sub">hours on <span data-draw="b-daydate" data-source="headline" data-field="biggest_day">–</span></span></div>
+      <div class="ln-tile"><span class="ln-label">Longest session</span><span class="ln-big" data-draw="b-sess" data-source="headline" data-field="longest_session_hours">–</span><span class="ln-sub">hours, <span data-draw="b-sesstracks" data-source="headline" data-field="longest_session_tracks">–</span> songs with no 30-minute break</span></div>
+      <div class="ln-tile"><span class="ln-label">Overall skip rate</span><span class="ln-big" data-draw="b-skip" data-source="headline" data-field="skip_rate">–</span><span class="ln-sub">skipped or stopped before half</span></div>
+      <div class="ln-tile"><span class="ln-label">Streak</span><span class="ln-big" data-draw="b-streak" data-source="headline" data-field="longest_streak_days">–</span><span class="ln-sub">days in a row from <span data-draw="b-streakstart" data-source="headline" data-field="streak_start">–</span></span></div>
     </div>
     <div class="ln-grid wide">
       <div class="ln-card" id="skipyear-card">
@@ -1413,11 +1413,11 @@ changing</b><canvas class="mx-eye" width="150" height="70" aria-hidden="true"></
   </header>
 
   <section class="wl-tiles" id="headline" aria-label="Headline numbers" data-source="watched watchlist">
-    <div class="wl-tile"><div class="wl-lab">Finished in 2026</div><div class="wl-big" data-k="finished_ytd">—</div><div class="wl-sub" data-k="finished_prev"></div></div>
-    <div class="wl-tile"><div class="wl-lab">My average rating, 2026</div><div class="wl-big" data-k="avg_ytd">—</div><div class="wl-sub" data-k="avg_all"></div></div>
-    <div class="wl-tile"><div class="wl-lab">Hours watched, 2026</div><div class="wl-big" data-k="hours_ytd">—</div><div class="wl-sub">Movies plus whole seasons</div></div>
-    <div class="wl-tile"><div class="wl-lab">In progress</div><div class="wl-big" data-k="watching">—</div><div class="wl-sub">Titles I'm watching now</div></div>
-    <div class="wl-tile"><div class="wl-lab">On the watchlist</div><div class="wl-big" data-k="watchlist">—</div><div class="wl-sub" data-k="watchlist_hours"></div></div>
+    <div class="wl-tile"><div class="wl-lab">Finished in 2026</div><div class="wl-big" data-k="finished_ytd">–</div><div class="wl-sub" data-k="finished_prev"></div></div>
+    <div class="wl-tile"><div class="wl-lab">My average rating, 2026</div><div class="wl-big" data-k="avg_ytd">–</div><div class="wl-sub" data-k="avg_all"></div></div>
+    <div class="wl-tile"><div class="wl-lab">Hours watched, 2026</div><div class="wl-big" data-k="hours_ytd">–</div><div class="wl-sub">Movies plus whole seasons</div></div>
+    <div class="wl-tile"><div class="wl-lab">In progress</div><div class="wl-big" data-k="watching">–</div><div class="wl-sub">Titles I'm watching now</div></div>
+    <div class="wl-tile"><div class="wl-lab">On the watchlist</div><div class="wl-big" data-k="watchlist">–</div><div class="wl-sub" data-k="watchlist_hours"></div></div>
   </section>
 
   <section class="wl-card" id="now" data-source="watched watchlist">
@@ -1536,7 +1536,7 @@ changing</b><canvas class="mx-eye" width="150" height="70" aria-hidden="true"></
     <h2>Trends</h2>
     <div class="wl-card" id="per-month">
       <h3>Finished per month</h3>
-      <p class="wl-note">Movies and seasons I finished, Jan 2024 to now. Hover a bar for the month's average rating.</p>
+      <p class="wl-note">Movies and seasons I finished, 2024-01 to now. Hover a bar for the month's average rating.</p>
       <div class="wl-chart wl-month"></div>
     </div>
     <div class="wl-card" id="rating-month">
@@ -1603,14 +1603,14 @@ changing</b><canvas class="mx-eye" width="150" height="70" aria-hidden="true"></
     <div class="wl-wrap" aria-live="polite">
       <div class="wl-wrap-h">2026 Wrapped, so far</div>
       <div class="wl-wrap-grid">
-        <div><div class="wl-wrap-k">Titles finished</div><div class="wl-wrap-v" data-w="n">—</div></div>
-        <div><div class="wl-wrap-k">Hours on the couch</div><div class="wl-wrap-v" data-w="hours">—</div></div>
-        <div><div class="wl-wrap-k">My genre</div><div class="wl-wrap-v" data-w="genre">—</div></div>
-        <div><div class="wl-wrap-k">My platform</div><div class="wl-wrap-v" data-w="platform">—</div></div>
-        <div><div class="wl-wrap-k">Highest rated</div><div class="wl-wrap-v" data-w="best">—</div></div>
-        <div><div class="wl-wrap-k">Harshest take</div><div class="wl-wrap-v" data-w="worst">—</div></div>
-        <div><div class="wl-wrap-k">Longest sit</div><div class="wl-wrap-v" data-w="longest">—</div></div>
-        <div><div class="wl-wrap-k">Busiest month</div><div class="wl-wrap-v" data-w="month">—</div></div>
+        <div><div class="wl-wrap-k">Titles finished</div><div class="wl-wrap-v" data-w="n">–</div></div>
+        <div><div class="wl-wrap-k">Hours on the couch</div><div class="wl-wrap-v" data-w="hours">–</div></div>
+        <div><div class="wl-wrap-k">My genre</div><div class="wl-wrap-v" data-w="genre">–</div></div>
+        <div><div class="wl-wrap-k">My platform</div><div class="wl-wrap-v" data-w="platform">–</div></div>
+        <div><div class="wl-wrap-k">Highest rated</div><div class="wl-wrap-v" data-w="best">–</div></div>
+        <div><div class="wl-wrap-k">Harshest take</div><div class="wl-wrap-v" data-w="worst">–</div></div>
+        <div><div class="wl-wrap-k">Longest sit</div><div class="wl-wrap-v" data-w="longest">–</div></div>
+        <div><div class="wl-wrap-k">Busiest month</div><div class="wl-wrap-v" data-w="month">–</div></div>
       </div>
       <div class="wl-wrap-foot" data-w="foot"></div>
     </div>
@@ -1703,7 +1703,7 @@ changing</b><canvas class="mx-eye" width="150" height="70" aria-hidden="true"></
       </div>
       <div class="wl-card" id="backlog-age">
         <h3>Watchlist age</h3>
-        <p class="wl-note">The list only started logging when things were added on Oct 27, 2026, so everything before that is one bucket. From here on this gets more interesting.</p>
+        <p class="wl-note">The list only started logging when things were added on 2026-10-27, so everything before that is one bucket. From here on this gets more interesting.</p>
         <div class="wl-chart wl-age"></div>
         <p class="wl-tiny wl-age-note"></p>
       </div>
@@ -1793,7 +1793,7 @@ changing</b><canvas class="mx-eye" width="150" height="70" aria-hidden="true"></
 
   <footer class="mx-foot" id="foot">
     <div><span data-draw="foot-n">01/14</span><b data-draw="foot-name">Index</b></div>
-    <div><span data-draw="foot-date">—</span></div>
+    <div><span data-draw="foot-date">–</span></div>
     <div class="big">CHI</div>
   </footer>
   <div class="mx-check" aria-hidden="true"></div>

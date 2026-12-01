@@ -18,12 +18,12 @@
     box.replaceChildren();
     const hd = dash.data('headline'), mo = M.get('moments'), tv = M.get('tv'), b = window.BK && BK(), wm = window.WLMODEL;
     const tiles = [
-      ['Music, all time', hd.status === 'ok' ? fmt(Math.round(+hd.data[0].hours)) : '—', 'hours since July 2015'],
-      [`Music, ${YEAR}`, mo && mo.years[YEAR] ? fmt(Math.round(mo.years[YEAR].mins / 60)) : '—', 'hours, through Oct 24'],
-      ['Finished watching', wm && wm.status === 'ok' ? fmt(wm.summary.finished_ytd) : '—', `titles in ${YEAR}, from my watch log`],
-      ['Books read', b ? fmt(b.books.filter((x) => x.shelf === 'read' && (x.date_read || '').startsWith(YEAR)).length) : '—', `in ${YEAR}, from my shelf`],
-      ['Apple TV app', tv ? fmt(tv.totals.hours) : '—', `hours across ${tv ? fmt(tv.totals.shows) : '—'} shows since 2019`],
-      ['Workouts with music', M.ok('wk_sport_kpi') ? fmt(d3.sum(dash.data('wk_sport_kpi').data, (r) => +r.workouts)) : '—', 'Strava sessions matched to what played'],
+      ['Music, all time', hd.status === 'ok' ? fmt(Math.round(+hd.data[0].hours)) : '–', 'hours since 2015-07'],
+      [`Music, ${YEAR}`, mo && mo.years[YEAR] ? fmt(Math.round(mo.years[YEAR].mins / 60)) : '–', 'hours, through 2026-10-24'],
+      ['Finished watching', wm && wm.status === 'ok' ? fmt(wm.summary.finished_ytd) : '–', `titles in ${YEAR}, from my watch log`],
+      ['Books read', b ? fmt(b.books.filter((x) => x.shelf === 'read' && (x.date_read || '').startsWith(YEAR)).length) : '–', `in ${YEAR}, from my shelf`],
+      ['Apple TV app', tv ? fmt(tv.totals.hours) : '–', `hours across ${tv ? fmt(tv.totals.shows) : '–'} shows since 2019`],
+      ['Workouts with music', M.ok('wk_sport_kpi') ? fmt(d3.sum(dash.data('wk_sport_kpi').data, (r) => +r.workouts)) : '–', 'Strava sessions matched to what played'],
     ];
     tiles.forEach(([l, v, s]) => { const t = el('div', 'mx-tile'); t.append(el('span', 'mx-label', l), el('span', 'mx-big', v), el('span', 'mx-sub', s)); box.append(t); });
   });

@@ -7,7 +7,7 @@
   const SZ = ['4x5', '9x16', 'square', 'poster'];
   const rows = (id) => (dash.data(id).status === 'ok' ? dash.data(id).data : null);
   const N = (v) => (v === '' || v == null ? NaN : Number(v));
-  const pace = (m) => { if (isNaN(m)) return '—'; let mm = Math.floor(m), ss = Math.round((m - mm) * 60); if (ss === 60) { mm++; ss = 0; } return `${mm}:${String(ss).padStart(2, '0')}`; };
+  const pace = (m) => { if (isNaN(m)) return '–'; let mm = Math.floor(m), ss = Math.round((m - mm) * 60); if (ss === 60) { mm++; ss = 0; } return `${mm}:${String(ss).padStart(2, '0')}`; };
   const SPORTN = { Run: 'runs', Lift: 'lifts', Ride: 'rides', Walk: 'walks', Stairs: 'stair sessions', Row: 'rows', Swim: 'swims', HYROX: 'HYROX sessions', Other: 'other sessions' };
   const vis = (o, list, keyOf) => list.filter((d) => !o.hide.has(keyOf(d)));
   const color = (K, o) => (r, i) => (o.hi ? (r.key === o.hi ? K.t.accent : K.t.ink) : i === 0 ? K.t.accent : K.t.ink);
@@ -217,8 +217,8 @@
     const rowH = Math.min(58, (bottom(K) - y) / L.length);
     L.forEach((m, i) => { const yy = y + i * rowH; const what = m.kind === 'play' ? (m.n === 1 ? 'First play' : `Play #${fmt(m.n)}`) : m.kind === 'hours' ? `Hour ${fmt(m.n)}` : `First play of my #${m.n}`;
       K.dot(K.m + 6, yy + 18, 6, m.kind === 'hours' ? K.t.accent : m.kind === 'first' ? K.t.muted : K.t.ink); K.label(m.date.replace(/-/g, '.'), K.m + 24, yy + 24, 'left', K.t.muted, 15);
-      K.text(what, K.m + 190, yy + 26, { size: 24, weight: 700, color: o.hi === m.date + m.kind + m.n ? K.t.accent : K.t.ink }); K.text(K.clip(`${m.track} — ${m.artist}`, W2(K) - 190 - K.width(what, 24, 'NHG Display', 700) - 20, 18, 'PP Editorial New'), K.m + 190 + K.width(what, 24, 'NHG Display', 700) + 16, yy + 26, { size: 18, family: 'PP Editorial New', style: 'italic', color: K.t.muted });
-      K.hit(m.date + m.kind + m.n, K.m, yy, W2(K), rowH, `${what}: ${m.track} — ${m.artist}`); });
+      K.text(what, K.m + 190, yy + 26, { size: 24, weight: 700, color: o.hi === m.date + m.kind + m.n ? K.t.accent : K.t.ink }); K.text(K.clip(`${m.track} · ${m.artist}`, W2(K) - 190 - K.width(what, 24, 'NHG Display', 700) - 20, 18, 'PP Editorial New'), K.m + 190 + K.width(what, 24, 'NHG Display', 700) + 16, yy + 26, { size: 18, family: 'PP Editorial New', style: 'italic', color: K.t.muted });
+      K.hit(m.date + m.kind + m.n, K.m, yy, W2(K), rowH, `${what}: ${m.track} · ${m.artist}`); });
     await K.finish(); } });
   T({ id: 'mu-artist', name: 'Artist file', group: 'Music', pal: 'ink', controls: [['artist', 'Artist', opts.topArtistsOpt, null]], async render(K, o) {
     const A = M.ok('artists') ? dash.raw('artists') : null; const a = A && A[o.artist]; if (!a) return;
@@ -239,8 +239,8 @@
     V.clock(K.ctx, K.m + R0 + 10, y + R0 + 24, R0, vals, K.t, { hi, font: 16 });
     const lx = K.m + R0 * 2 + 60, lw = K.W - K.m - lx; K.label('Hour · top pick', lx, y + 10);
     const show = [0, 3, 6, 9, 12, 15, 18, 21]; const rh = Math.min(50, (R0 * 2) / show.length);
-    show.forEach((h, i) => { const r = src[h]; const yy = y + 24 + i * rh; K.label(`${h === 0 ? 12 : h > 12 ? h - 12 : h}${h < 12 ? 'A' : 'P'}`, lx, yy + 22, 'left', h === hi ? K.t.accent : K.t.muted, 16); K.text(K.clip(r.artists[0] ? r.artists[0][0] : '—', lw - 60, 22, 'NHG Display', 500), lx + 50, yy + 22, { size: 22, weight: 500, color: h === hi ? K.t.accent : K.t.ink }); });
-    src.forEach((r, h) => { const a0 = -Math.PI / 2 + (h / 24) * Math.PI * 2 + Math.PI / 24; K.hit(String(h), K.m + R0 + 10 + Math.cos(a0) * R0 * 0.66 - 16, y + R0 + 24 + Math.sin(a0) * R0 * 0.66 - 16, 32, 32, `${h}:00 · ${r.artists[0] ? r.artists[0][0] : '—'} · ${fmt(r.mins)} min`); });
+    show.forEach((h, i) => { const r = src[h]; const yy = y + 24 + i * rh; K.label(`${h === 0 ? 12 : h > 12 ? h - 12 : h}${h < 12 ? 'A' : 'P'}`, lx, yy + 22, 'left', h === hi ? K.t.accent : K.t.muted, 16); K.text(K.clip(r.artists[0] ? r.artists[0][0] : '–', lw - 60, 22, 'NHG Display', 500), lx + 50, yy + 22, { size: 22, weight: 500, color: h === hi ? K.t.accent : K.t.ink }); });
+    src.forEach((r, h) => { const a0 = -Math.PI / 2 + (h / 24) * Math.PI * 2 + Math.PI / 24; K.hit(String(h), K.m + R0 + 10 + Math.cos(a0) * R0 * 0.66 - 16, y + R0 + 24 + Math.sin(a0) * R0 * 0.66 - 16, 32, 32, `${h}:00 · ${r.artists[0] ? r.artists[0][0] : '–'} · ${fmt(r.mins)} min`); });
     y = y + R0 * 2 + 70; K.rule(K.m, y, K.W - K.m, K.t.ink, 2);
     const sel = src[hi]; K.label(`${hi === 0 ? '12 AM' : hi < 12 ? hi + ' AM' : hi === 12 ? '12 PM' : (hi - 12) + ' PM'} · ${fmt(sel.mins)} minutes`, K.m, y + 34, 'left', K.t.accent);
     sel.artists.slice(0, 3).forEach(([a, m], i) => { const sz = i ? 34 : K.fit(a.toUpperCase(), W2(K), 'NHG Display', 900, 80, 30); K.text(i ? a : a.toUpperCase(), K.m, y + 54 + (i ? 80 + (i - 1) * 42 + sz : sz), { size: sz, weight: i ? 500 : 900, color: i ? K.t.ink : K.t.ink }); K.label(`${fmt(m)} min`, K.W - K.m, y + 54 + (i ? 80 + (i - 1) * 42 + sz : sz), 'right', K.t.muted, 16); });
@@ -249,7 +249,7 @@
     if (!M.ok('tracks')) return; const Tt = dash.raw('tracks').filter((t) => t.plays >= 20);
     K.ground(); const y = head(K, o, 'Record · Music', 'Love / hate', 'Every song with 20+ plays: how often I play it against how often I skip it. Orange is loved.');
     const h = Math.min(760, bottom(K) - y - 40);
-    scatter(K, o, K.m, y + 20, W2(K), h, Tt.map((t) => ({ key: `${t.t} — ${t.a}`, x: Math.log10(t.plays), y: t.skip, r: 5, accent: t.skip < 8 && t.plays > 150, tip: `${t.t} — ${t.a}: ${fmt(t.plays)} plays, skipped ${t.skip}%` })), { xLabel: 'plays (log)', yLabel: 'skipped', xFmt: (v) => fmt(Math.round(Math.pow(10, v))), yFmt: (v) => v + '%', quad: [['LOVED', K.W - K.m, y + h - 10, 'right'], ['SKIP BAIT', K.m + 60, y + 36, 'left'], ['WORN OUT', K.W - K.m, y + 36, 'right']] });
+    scatter(K, o, K.m, y + 20, W2(K), h, Tt.map((t) => ({ key: `${t.t} · ${t.a}`, x: Math.log10(t.plays), y: t.skip, r: 5, accent: t.skip < 8 && t.plays > 150, tip: `${t.t} · ${t.a}: ${fmt(t.plays)} plays, skipped ${t.skip}%` })), { xLabel: 'plays (log)', yLabel: 'skipped', xFmt: (v) => fmt(Math.round(Math.pow(10, v))), yFmt: (v) => v + '%', quad: [['LOVED', K.W - K.m, y + h - 10, 'right'], ['SKIP BAIT', K.m + 60, y + 36, 'left'], ['WORN OUT', K.W - K.m, y + 36, 'right']] });
     await K.finish(); } });
   // the race as a film: running totals month by month, bars sliding into rank
   const MEDN = { music: 'Music', tv: 'Apple TV', books: 'Books', watch: 'Watch log' };
@@ -332,7 +332,7 @@
       K.label(String(i + 1).padStart(2, '0'), K.m, yy + sz * 0.8, 'left', K.t.muted, 18);
       K.text(word, K.m + 60, yy + sz * 0.8, { size: sz, weight: 500, ls: -sz * 0.045, color: o.hi === e.genre ? K.t.accent : K.t.ink });
       const days = Math.max(1, Math.round((Date.parse(e.end) - Date.parse(e.start)) / 864e5) + 1);
-      K.label(`${M.day(e.start)} — ${M.day(e.end)}  /  ${days} days  /  ${e.n} titles  /  peak ${e.peak} in 4 weeks`, K.m + 60, yy + sz * 0.8 + 34, 'left', K.t.muted, 16);
+      K.label(`${M.day(e.start)} to ${M.day(e.end)}  /  ${days} days  /  ${e.n} titles  /  peak ${e.peak} in 4 weeks`, K.m + 60, yy + sz * 0.8 + 34, 'left', K.t.muted, 16);
       const ry = yy + sz * 0.8 + 58; K.rule(K.m + 60, ry, K.W - K.m, K.t.dim, 1);
       const s0 = Date.parse(e.start), s1 = Math.max(Date.parse(e.end), s0 + 864e5);
       e.titles.forEach((w) => { const x = K.m + 60 + (W2(K) - 60) * (Date.parse(w.date) - s0) / (s1 - s0); K.ctx.fillStyle = K.t.accent; K.ctx.fillRect(x - 1, ry - 14, 3, 14); });
@@ -357,7 +357,7 @@
   // ================= LIFETIME (Liner Notes) =================
   T({ id: 'lt-monthly', name: 'Hours per month', group: 'Lifetime', controls: [], async render(K, o) {
     const r = rows('monthly'); if (!r) return;
-    K.ground(); const y = head(K, o, 'Music · all time', 'Every month since July 2015', 'Hours of music per month. Click a bar for its most-played song.');
+    K.ground(); const y = head(K, o, 'Music · all time', 'Every month since 2015-07', 'Hours of music per month. Click a bar for its most-played song.');
     const hiRow = o.hi && r.find((d) => d.month === o.hi);
     vbars(K, o, K.m + 40, y + 10, W2(K) - 40, Math.min(620, bottom(K) - y - (hiRow ? 120 : 20)), r.map((d) => ({ k: d.month, v: N(d.hours), tip: `${M.monLong(d.month)}: ${fmt(N(d.hours))} h${d.song_of_month ? ' · ' + d.song_of_month : ''}` })), [{ v: (d) => d.v, c: K.t.ink }], { label: (d) => (d.k.endsWith('-01') ? d.k.slice(0, 4) : '') });
     if (hiRow) { K.rule(K.m, bottom(K) - 90, K.W - K.m, K.t.ink, 2); K.label(M.monLong(hiRow.month) + ` · ${fmt(N(hiRow.hours))} hours`, K.m, bottom(K) - 56, 'left', K.t.accent); K.text(K.clip(hiRow.song_of_month || '', W2(K), 30, 'NHG Display', 700), K.m, bottom(K) - 16, { size: 30, weight: 700 }); }
@@ -413,7 +413,7 @@
   T({ id: 'wa-year', name: 'Watching, this year so far', group: 'Watch', pal: 'cherry', controls: [], async render(K, o) {
     const m = WM(); if (!m) return; const s = m.summary;
     K.ground(); let y = head(K, o, 'Watch log · ' + s.year, `${s.year} so far`, `${s.finished_ytd} titles finished, ${s.finished_prev} by this date last year.`);
-    y = tiles(K, o, K.m, y, W2(K), [['Finished', fmt(s.finished_ytd)], ['Hours', fmt(s.hours_ytd)], ['Avg rating', s.avg_ytd == null ? '—' : String(s.avg_ytd)], ['Watching', fmt(s.watching)], ['Watchlist', fmt(s.watchlist)], ['Best genre', s.top_genre || '—']], 3, { big: 54 });
+    y = tiles(K, o, K.m, y, W2(K), [['Finished', fmt(s.finished_ytd)], ['Hours', fmt(s.hours_ytd)], ['Avg rating', s.avg_ytd == null ? '–' : String(s.avg_ytd)], ['Watching', fmt(s.watching)], ['Watchlist', fmt(s.watchlist)], ['Best genre', s.top_genre || '–']], 3, { big: 54 });
     K.label('My 9s and 10s', K.m, y + 36); list(K, o, K.m, y + 50, W2(K), vis(o, m.favs, (w) => w.id).slice(0, 8).map((w) => ({ key: w.id, a: w.title, b: `${w.kind} · ${w.platform}${w.date ? ' · ' + M.day(w.date) : ''}`, v: `${w.rating}/10` })), { rowH: Math.min(64, (bottom(K) - y - 60) / 8), size: 26 });
     await K.finish(); } });
   T({ id: 'wa-genres', name: 'How I rate each genre', group: 'Watch', pal: 'cherry', controls: [], async render(K, o) {
@@ -446,7 +446,7 @@
     const b = BKS(); if (!b) return; const r = b.books.filter((x) => x.shelf === 'read' && (x.date_read || '').startsWith(o.year)).sort((a, z) => z.rating - a.rating); if (!r.length) return;
     const rated = r.filter((x) => x.rating > 0);
     K.ground(); let y = head(K, o, 'Not a book club · ' + o.year, `${o.year} in books`, `${r.length} finished, ${fmt(d3.sum(r, (x) => x.pages || 0))} pages.`);
-    y = tiles(K, o, K.m, y, W2(K), [['Books', fmt(r.length)], ['Pages', fmt(d3.sum(r, (x) => x.pages || 0))], ['Avg rating', rated.length ? d3.mean(rated, (x) => x.rating).toFixed(2) : '—'], ['Top genre', d3.greatest(d3.rollups(r.filter((x) => x.genre), (v) => v.length, (x) => x.genre), (d) => d[1])?.[0] || '—'], ['Longest', `${d3.max(r, (x) => x.pages || 0)} pp`], ['Per month', (r.length / Math.max(1, new Set(r.map((x) => x.date_read.slice(0, 7))).size)).toFixed(1)]], 3, { big: 54 });
+    y = tiles(K, o, K.m, y, W2(K), [['Books', fmt(r.length)], ['Pages', fmt(d3.sum(r, (x) => x.pages || 0))], ['Avg rating', rated.length ? d3.mean(rated, (x) => x.rating).toFixed(2) : '–'], ['Top genre', d3.greatest(d3.rollups(r.filter((x) => x.genre), (v) => v.length, (x) => x.genre), (d) => d[1])?.[0] || '–'], ['Longest', `${d3.max(r, (x) => x.pages || 0)} pp`], ['Per month', (r.length / Math.max(1, new Set(r.map((x) => x.date_read.slice(0, 7))).size)).toFixed(1)]], 3, { big: 54 });
     K.label('Highest rated', K.m, y + 36); list(K, o, K.m, y + 50, W2(K), vis(o, rated, (x) => String(x.id)).slice(0, 8).map((x) => ({ key: String(x.id), a: x.title, b: x.author, v: `★ ${x.rating}` })), { rowH: Math.min(64, (bottom(K) - y - 60) / 8), size: 26 });
     await K.finish(); } });
   T({ id: 'bk-month', name: 'Books finished each month', group: 'Books', pal: 'cherry', controls: [], async render(K, o) {
@@ -540,7 +540,7 @@
     const L = vis(o, all, (d) => String(d.id)), n = o.count === 'all' ? L.length : Math.min(L.length, +o.count || 10);
     K.ground(); let y = head(K, o, 'Album of the day', 'My ranking', `${all.length} album${all.length > 1 ? 's' : ''} ranked, best first. Each one placed by "do I like it more than this?"`, M.day(AOTD.TODAY));
     const rowH = Math.max(34, Math.min(120, (bottom(K) - y) / Math.max(1, n))), size = Math.round(Math.min(44, rowH * 0.4));
-    list(K, o, K.m, y, W2(K), L.slice(0, n).map((d) => ({ key: String(d.id), n: '#' + (all.indexOf(d) + 1), a: d.album || '—', b: rowH >= 56 ? [d.artist, d.replay === 'yes' ? 'would listen again' : d.replay === 'no' ? 'once was enough' : '', ...(d.verdict || []).slice(0, 2)].filter(Boolean).join(' · ') : '', v: rowH >= 56 ? '' : (d.artist || '') })), { rowH, size });
+    list(K, o, K.m, y, W2(K), L.slice(0, n).map((d) => ({ key: String(d.id), n: '#' + (all.indexOf(d) + 1), a: d.album || '–', b: rowH >= 56 ? [d.artist, d.replay === 'yes' ? 'would listen again' : d.replay === 'no' ? 'once was enough' : '', ...(d.verdict || []).slice(0, 2)].filter(Boolean).join(' · ') : '', v: rowH >= 56 ? '' : (d.artist || '') })), { rowH, size });
     await K.finish(); } });
 
   // ================= INDEX =================

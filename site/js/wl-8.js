@@ -26,7 +26,7 @@
       if (dow === 0 && key.slice(0, 7) !== lastM) { lastM = key.slice(0, 7); if (wk - lastWk >= minWk && (weeks - wk) * step >= labW) { lastWk = wk; svg.append('text').attr('x', left + wk * step).attr('y', 11).style('font-size', 'var(--cds-font-size-caption)').attr('fill', 'var(--color-fg-muted)').text(d3.utcFormat('%b')(d)); } }
       svg.append('rect').attr('x', left + wk * step).attr('y', top + dow * step).attr('width', cell).attr('height', cell).attr('rx', Math.min(3, cell / 3))
         .attr('fill', 'var(--wl-accent)').attr('fill-opacity', v ? 0.2 + 0.8 * Math.min(1, v.h / mx) : 0.06)
-        .on('mousemove', (e) => t.show(e, d3.utcFormat('%a %b %-d, %Y')(d), v ? `${wl.fmt1(v.h)}h · ${v.titles.join(', ')}` : 'Nothing finished')).on('mouseleave', t.hide);
+        .on('mousemove', (e) => t.show(e, d3.utcFormat('%Y-%m-%d %a')(d), v ? `${wl.fmt1(v.h)}h · ${v.titles.join(', ')}` : 'Nothing finished')).on('mouseleave', t.hide);
     });
   }
 
@@ -41,7 +41,7 @@
     const x = d3.scaleBand(months, [left, W - 6]).padding(0.25);
     const every = Math.max(1, Math.ceil(60 / x.step()));
     svg.append('g').attr('transform', `translate(${left},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - left - 4))).call(wl.styleAxis).call((g) => g.select('.domain').remove());
-    svg.append('g').attr('transform', `translate(0,${H - bottom})`).call(d3.axisBottom(x).tickValues(months.filter((_, i) => i % every === 0)).tickFormat((mo) => d3.utcFormat('%b %y')(new Date(mo + '-01T00:00:00Z'))).tickSize(0).tickPadding(8)).call(wl.styleAxis);
+    svg.append('g').attr('transform', `translate(0,${H - bottom})`).call(d3.axisBottom(x).tickValues(months.filter((_, i) => i % every === 0)).tickFormat((mo) => d3.utcFormat('%Y-%m')(new Date(mo + '-01T00:00:00Z'))).tickSize(0).tickPadding(8)).call(wl.styleAxis);
     const t = wl.tip(finBox);
     const g = svg.append('g').selectAll('g').data(rows).join('g');
     g.append('rect').attr('x', (r) => x(r.month)).attr('width', x.bandwidth()).attr('y', (r) => y(r.finished)).attr('height', (r) => y(0) - y(r.finished)).attr('rx', 3).attr('fill', 'var(--wl-accent)')

@@ -18,7 +18,7 @@
   // my ranking, limited to titles that are still in my finished log
   const order = () => { const m = byId(); const seen = new Set(); return saved.filter((id) => m.has(id) && !seen.has(id) && seen.add(id)).map((id) => m.get(id)); };
   const unranked = () => { const r = new Set(saved); return finished().filter((w) => !r.has(w.id) && !S.skipped.has(w.id)); };
-  const score = (w) => (w.rating == null ? '—' : (Math.round(w.rating * 10) / 10).toString());
+  const score = (w) => (w.rating == null ? '–' : (Math.round(w.rating * 10) / 10).toString());
   const median = (a) => { if (!a.length) return null; const s = [...a].sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
   const mean = (a) => (a.length ? a.reduce((x, y) => x + y, 0) / a.length : null);
   const redraw = () => ['wr-session', 'wr-lists', 'wr-compare'].forEach((n) => dash.draw(n));
@@ -190,7 +190,7 @@
     const stand = new Map(o.map((w, i) => [w.id, N > 1 ? 100 * (1 - i / (N - 1)) : 100]));
     const st = (a) => Math.round(median(a.map((w) => stand.get(w.id))));
     const q = Math.max(1, Math.round(N / 4)); const topQ = o.slice(0, q);
-    const sc = (a) => { const r = a.filter((w) => w.rating != null).map((w) => w.rating); return r.length ? (Math.round(mean(r) * 10) / 10).toFixed(1) : '—'; };
+    const sc = (a) => { const r = a.filter((w) => w.rating != null).map((w) => w.rating); return r.length ? (Math.round(mean(r) * 10) / 10).toFixed(1) : '–'; };
     const tiles = el('div', 'mx-tiles');
     [['Typical movie sits at', String(st(mv)), `of 100 · ${mv.length} ranked · avg score ${sc(mv)}`], ['Typical show sits at', String(st(tv)), `of 100 · ${tv.length} ranked · avg score ${sc(tv)}`],
       ['My top quarter', `${Math.round(100 * topQ.filter((w) => fmtOf(w) === 'movie').length / q)}%`, `movies · they are ${Math.round(100 * mv.length / N)}% of everything ranked`], ['#1 movie · #1 show', `#${o.indexOf(mv[0]) + 1} · #${o.indexOf(tv[0]) + 1}`, `${mv[0].title} · ${tv[0].title}`]]
@@ -208,7 +208,7 @@
       box.append(el('h3', '', 'Genre by genre'), el('p', 'wl-note', 'Standing is where that genre\'s typical title sits in my combined ranking (100 = top). An edge is only called when both formats have 3 or more ranked titles in the genre and the gap is 10 points or more.'));
       const ol = el('ol', 'wr-list wr-gl'); const head = el('li', 'h'); head.append(el('span', 'n', ''), el('div', 't', 'Genre'), el('span', 's', 'Movies'), el('span', 's', 'TV'), el('span', 'v', 'Edge')); ol.append(head);
       rows.forEach(([g, e]) => {
-        const li = el('li'); const cell = (a) => (a.length ? `${st(a)} · ${a.length}` : '—');
+        const li = el('li'); const cell = (a) => (a.length ? `${st(a)} · ${a.length}` : '–');
         const both = e.movie.length >= 3 && e.tv.length >= 3; const d = both ? st(e.movie) - st(e.tv) : 0;
         const best = [...e.movie, ...e.tv].sort((x, y) => stand.get(y.id) - stand.get(x.id))[0];
         const t = el('div', 't', g); t.append(el('span', '', `Best: ${best.title}`));

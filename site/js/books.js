@@ -455,9 +455,9 @@
     const tags = d3.rollups(logsIn.flatMap((e) => e.tags || []), (v) => v.length, (t) => t).sort((a, z) => z[1] - a[1]).slice(0, 4).map((x) => x[0]);
     const best = rows[0], worst = rows.length > 1 && rows.at(-1).rating ? rows.at(-1) : null;
     const line = logsIn.find((e) => e.line);
-    const text = [`${M.monLong(m)} in books`, `${rows.length} finished · ${fmt(pages)} pages`, best ? `Best: ${best.title} by ${best.author}${best.rating ? ' (' + stars(best.rating) + ')' : ''}` : '', worst && worst !== best ? `Weakest: ${worst.title} (${stars(worst.rating)})` : '', tags.length ? `The month felt: ${tags.join(', ').toLowerCase()}` : '', line ? `Line of the month: “${line.line}” — ${line.title}` : '', '', ...rows.map((x) => `${x.title} — ${x.author}${x.rating ? ' · ' + stars(x.rating) : ''}`)].filter((s, i, a) => s !== '' || a[i - 1] !== '').join('\n');
+    const text = [`${M.monLong(m)} in books`, `${rows.length} finished · ${fmt(pages)} pages`, best ? `Best: ${best.title} by ${best.author}${best.rating ? ' (' + stars(best.rating) + ')' : ''}` : '', worst && worst !== best ? `Weakest: ${worst.title} (${stars(worst.rating)})` : '', tags.length ? `The month felt: ${tags.join(', ').toLowerCase()}` : '', line ? `Line of the month: “${line.line}” (${line.title})` : '', '', ...rows.map((x) => `${x.title} by ${x.author}${x.rating ? ' · ' + stars(x.rating) : ''}`)].filter((s, i, a) => s !== '' || a[i - 1] !== '').join('\n');
     const tiles = el('div', 'mx-tiles');
-    [['Finished', String(rows.length), rows.map((x) => x.title).slice(0, 3).join(' · ') + (rows.length > 3 ? ' · …' : '')], ['Pages', fmt(pages), `about ${fmt(Math.round(pages / Math.max(1, rows.length)))} per book`], ['Best', best ? best.title : '—', best ? `${best.author}${best.rating ? ' · ' + stars(best.rating) : ''}` : ''], ['Felt', tags.length ? tags[0] : '—', tags.slice(1).join(' · ') || 'tag books to fill this in']].forEach(([l, v, s]) => { const t = el('div', 'mx-tile'); t.append(el('span', 'mx-label', l), el('span', 'mx-big' + (v.length > 12 ? ' lg-smallbig' : ''), v), el('span', 'mx-sub', s)); tiles.append(t); });
+    [['Finished', String(rows.length), rows.map((x) => x.title).slice(0, 3).join(' · ') + (rows.length > 3 ? ' · …' : '')], ['Pages', fmt(pages), `about ${fmt(Math.round(pages / Math.max(1, rows.length)))} per book`], ['Best', best ? best.title : '–', best ? `${best.author}${best.rating ? ' · ' + stars(best.rating) : ''}` : ''], ['Felt', tags.length ? tags[0] : '–', tags.slice(1).join(' · ') || 'tag books to fill this in']].forEach(([l, v, s]) => { const t = el('div', 'mx-tile'); t.append(el('span', 'mx-label', l), el('span', 'mx-big' + (v.length > 12 ? ' lg-smallbig' : ''), v), el('span', 'mx-sub', s)); tiles.append(t); });
     const copy = el('button', 'mx-btn', 'Copy recap'); copy.type = 'button'; copy.addEventListener('click', () => { navigator.clipboard.writeText(text).then(() => M.toast('Recap copied.'), () => window.prompt('Copy:', text)); });
     const top = el('div', 'lg-actions'); top.append(sel, copy);
     const pre = el('pre', 'lg-recap'); pre.textContent = text;
@@ -470,7 +470,7 @@
     if (!tagged.length) { box.append(el('p', 'mx-note', 'The feelings I pick when I log a book will add up here.')); return; }
     const rows = d3.rollups(tagged.flatMap((e) => e.tags.map((t) => [t, e.rating])), (v) => ({ n: v.length, avg: d3.mean(v.filter((x) => x[1]), (x) => x[1]) }), (x) => x[0]).sort((a, z) => z[1].n - a[1].n || a[0].localeCompare(z[0]));
     const max = rows[0][1].n; const ol = el('ol', 'mx-bars');
-    rows.forEach(([name, v]) => { const li = el('li'); const b = el('i'); b.style.width = (100 * v.n / max) + '%'; li.append(el('span', 't', name), b, el('span', 'v', `${v.n} · ${v.avg ? '★ ' + v.avg.toFixed(2) : '—'}`)); ol.append(li); });
+    rows.forEach(([name, v]) => { const li = el('li'); const b = el('i'); b.style.width = (100 * v.n / max) + '%'; li.append(el('span', 't', name), b, el('span', 'v', `${v.n} · ${v.avg ? '★ ' + v.avg.toFixed(2) : '–'}`)); ol.append(li); });
     box.append(ol, el('p', 'mx-note', `From ${tagged.length} book${tagged.length === 1 ? '' : 's'} I've tagged. The number is how many books, then my average rating for them.`));
   });
 
@@ -534,9 +534,9 @@
     [['Read in ' + year, fmt(ytd.length), `${prev.length} by this date last year`],
       ['Pages in ' + year, fmt(pagesY), `about ${fmt(Math.round(pagesY / Math.max(1, ytd.length)))} per book`],
       ['Read, all time', fmt(r.length), `${fmt(d3.sum(r, (x) => x.pages || 0))} pages`],
-      ['Average rating', rated.length ? d3.format('.2f')(d3.mean(rated, (x) => x.rating)) : '—', `${rated.length} rated`],
-      ['To be read', fmt(tbr.length), `${fmt(d3.sum(tbr, (x) => x.pages || 0))} pages, ${pace ? (tbr.length / pace).toFixed(1) : '—'} years at this pace`],
-      ['Reading now', fmt(cur.length), cur.map((x) => x.title).join(' · ') || '—'],
+      ['Average rating', rated.length ? d3.format('.2f')(d3.mean(rated, (x) => x.rating)) : '–', `${rated.length} rated`],
+      ['To be read', fmt(tbr.length), `${fmt(d3.sum(tbr, (x) => x.pages || 0))} pages, ${pace ? (tbr.length / pace).toFixed(1) : '–'} years at this pace`],
+      ['Reading now', fmt(cur.length), cur.map((x) => x.title).join(' · ') || '–'],
     ].forEach(([l, v, s]) => { const t = el('div', 'mx-tile'); t.append(el('span', 'mx-label', l), el('span', 'mx-big', v), el('span', 'mx-sub', s)); box.append(t); });
   });
 
@@ -648,7 +648,7 @@
     box.replaceChildren(); const r = read().filter((x) => x.genre); if (!r.length) return;
     const g = d3.rollups(r, (v) => ({ n: v.length, avg: d3.mean(v.filter((x) => x.rating), (x) => x.rating) }), (x) => x.genre).sort((a, z) => z[1].n - a[1].n);
     const max = g[0][1].n; const ol = el('ol', 'mx-bars');
-    g.forEach(([name, v]) => { const li = el('li'); const b = el('i'); b.style.width = (100 * v.n / max) + '%'; li.append(el('span', 't', name), b, el('span', 'v', `${v.n} · ${v.avg ? '★ ' + v.avg.toFixed(2) : '—'}`)); ol.append(li); });
+    g.forEach(([name, v]) => { const li = el('li'); const b = el('i'); b.style.width = (100 * v.n / max) + '%'; li.append(el('span', 't', name), b, el('span', 'v', `${v.n} · ${v.avg ? '★ ' + v.avg.toFixed(2) : '–'}`)); ol.append(li); });
     box.append(ol);
   });
 
@@ -657,7 +657,7 @@
     const r = read(); const tbr = b.books.filter((x) => x.shelf === 'to-read');
     const a = d3.rollups(r, (v) => ({ n: v.length, avg: d3.mean(v.filter((x) => x.rating), (x) => x.rating), pages: d3.sum(v, (x) => x.pages || 0) }), (x) => x.author).sort((p, q) => q[1].n - p[1].n || q[1].pages - p[1].pages).slice(0, 12);
     const ol = el('ol', 'mx-list');
-    a.forEach(([name, v], i) => { const li = el('li'); const t = el('div', 't', name); const queued = tbr.filter((x) => x.author === name).length; t.append(el('span', '', `${fmt(v.pages)} pages${queued ? ` · ${queued} more on my TBR` : ''}`)); li.append(el('span', 'n', String(i + 1)), t, el('span', 'v', `${v.n} read · ${v.avg ? '★ ' + v.avg.toFixed(1) : '—'}`)); ol.append(li); });
+    a.forEach(([name, v], i) => { const li = el('li'); const t = el('div', 't', name); const queued = tbr.filter((x) => x.author === name).length; t.append(el('span', '', `${fmt(v.pages)} pages${queued ? ` · ${queued} more on my TBR` : ''}`)); li.append(el('span', 'n', String(i + 1)), t, el('span', 'v', `${v.n} read · ${v.avg ? '★ ' + v.avg.toFixed(1) : '–'}`)); ol.append(li); });
     box.append(ol);
   });
 
@@ -685,7 +685,7 @@
     const by = d3.groups(d, (x) => x.date_read.slice(0, 7)).sort((a, z) => z[0].localeCompare(a[0]));
     by.forEach(([m, v]) => {
       const s = [...v].sort((a, z) => z.rating - a.rating);
-      const tr = el('tr'); tr.append(el('td', 'dim', M.monLong(m)), el('td', '', `${s[0].title} (${stars(s[0].rating)})`), el('td', 'dim', s.length > 1 ? `${s.at(-1).title} (${stars(s.at(-1).rating)})` : '—'), el('td', 'num', String(v.length)));
+      const tr = el('tr'); tr.append(el('td', 'dim', M.monLong(m)), el('td', '', `${s[0].title} (${stars(s[0].rating)})`), el('td', 'dim', s.length > 1 ? `${s.at(-1).title} (${stars(s.at(-1).rating)})` : '–'), el('td', 'num', String(v.length)));
       tb.append(tr);
     });
   });
@@ -785,7 +785,7 @@
   let showAll = false;
   dash.draw('b-libby', (box) => {
     box.replaceChildren();
-    if (!S) { box.textContent = '—'; return; }
+    if (!S) { box.textContent = '–'; return; }
     const L = S.limits || { loans: 10, holds: 5 };
     const meter = (name, n, max) => {
       const m = el('div', 'lb-meter'); m.append(el('span', 'mx-label', name), el('span', 'mx-big', `${n}/${max}`));

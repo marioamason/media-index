@@ -56,7 +56,7 @@
       const head = el('div', 'wv-era-head'); head.append(el('span', 'wv-era-n', String(n + 1).padStart(2, '0')), el('h4', 'wv-era-word', e.genre)); li.append(head);
       const days = Math.max(1, Math.round((parse(e.end) - parse(e.start)) / DAY) + 1);
       const inWin = list.filter((w) => w.date >= e.start && w.date <= e.end).length;
-      li.append(el('p', 'wv-era-meta', [`${M.day(e.start)} — ${M.day(e.end)}`, `${days} days`, `${e.n} titles`, `${Math.round(100 * e.n / Math.max(1, inWin))}% of what I finished`, `peak ${e.peak} in 4 weeks`].join('  /  ').toUpperCase()));
+      li.append(el('p', 'wv-era-meta', [`${M.day(e.start)} to ${M.day(e.end)}`, `${days} days`, `${e.n} titles`, `${Math.round(100 * e.n / Math.max(1, inWin))}% of what I finished`, `peak ${e.peak} in 4 weeks`].join('  /  ').toUpperCase()));
       // tick ruler for the era: one tick per title
       const r = el('div', 'wv-era-ruler'); const s0 = parse(e.start), s1 = Math.max(parse(e.end), s0 + DAY);
       e.titles.forEach((w) => { const i = el('i'); i.style.left = ((parse(w.date) - s0) / (s1 - s0) * 100).toFixed(2) + '%'; i.title = `${w.title} · ${M.day(w.date)}${w.rating ? ' · ' + w.rating + '/10' : ''}`; r.append(i); }); li.append(r);

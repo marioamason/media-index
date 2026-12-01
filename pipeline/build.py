@@ -11,6 +11,7 @@ from .config import BuildConfig
 from .facts import apply_book_facts, apply_title_facts, load_matches, year_hints
 from .ingest import Collections, list_base_files, load_collections, newest_export, read_json
 from .privacy import clock_times, dates_only, load_salt, read_csv, scrub_workout_csv, surrogate_ids
+from .style import EM_DASH, no_em_dashes
 from .watch import merge_watch
 
 
@@ -36,12 +37,15 @@ def workout_id_map(config: BuildConfig) -> dict[str, str]:
     return surrogate_ids(source_ids, load_salt(config.salt_path))
 
 
-def strip_clock_times(path: Path, home_timezone: str) -> None:
-    """Rewrite one published file with dates only, and stop the build if a clock time survives."""
-    text = dates_only(path.read_text(encoding="utf-8"), home_timezone)
+def finish_file(path: Path, config: BuildConfig) -> None:
+    """Last pass over one published file: dates only, no em dashes. Stops the build if either rule is still broken."""
+    joiner = config.em_dash_sentence_joiner if path.name in config.sentence_files else config.em_dash_joiner
+    text = no_em_dashes(dates_only(path.read_text(encoding="utf-8"), config.home_timezone), joiner)
     leftovers = clock_times(text)
     if leftovers:
         raise ValueError(f"{path.name} still holds clock times, for example {leftovers[0]}")
+    if EM_DASH in text:
+        raise ValueError(f"{path.name} still holds an em dash")
     path.write_text(text, encoding="utf-8")
 
 
@@ -88,7 +92,7 @@ def build(config: BuildConfig | None = None) -> dict[str, int]:
 
     published = sorted(config.output_dir.iterdir())
     with ThreadPoolExecutor(max_workers=config.max_workers) as pool:
-        list(pool.map(lambda path: strip_clock_times(path, config.home_timezone), published))
+        list(pool.map(lambda path: finish_file(path, config), published))
 
     return {
         "files_written": len(list(config.output_dir.iterdir())),

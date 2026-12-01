@@ -4,7 +4,7 @@
   const take = document.querySelector('.wl-take');
   wl.onModel((m) => {
     const tiles = document.querySelectorAll('#headline [data-k]');
-    if (m.status !== 'ok') { take.classList.add('dash-skeleton'); take.textContent = ''; tiles.forEach((t) => { t.textContent = t.classList.contains('wl-big') ? '—' : ''; }); return; }
+    if (m.status !== 'ok') { take.classList.add('dash-skeleton'); take.textContent = ''; tiles.forEach((t) => { t.textContent = t.classList.contains('wl-big') ? '–' : ''; }); return; }
     const s = m.summary;
     take.classList.remove('dash-skeleton');
     const diff = s.finished_ytd - s.finished_prev;
@@ -13,7 +13,7 @@
     const set = (k, v) => { document.querySelector(`#headline [data-k="${k}"]`).textContent = v; };
     set('finished_ytd', d3.format(',')(s.finished_ytd));
     set('finished_prev', `${d3.format(',')(s.finished_prev)} by this date last year`);
-    set('avg_ytd', s.avg_ytd == null ? '—' : wl.fmt1(s.avg_ytd));
+    set('avg_ytd', s.avg_ytd == null ? '–' : wl.fmt1(s.avg_ytd));
     set('avg_all', `${wl.fmt1(s.avg_all)} all time`);
     set('hours_ytd', d3.format(',')(s.hours_ytd));
     set('watching', d3.format(',')(s.watching));

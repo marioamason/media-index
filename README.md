@@ -56,6 +56,7 @@ Merges what I logged by hand, then runs the privacy pass and writes `site/data/`
 - No clock times are published. Every timestamp is cut to its day, the workout start-time column is dropped, and the time-of-day word comes off default titles ("Afternoon Run" becomes "Run"). A test fails if a clock time reaches `site/data/`.
 - Workout titles I typed myself are replaced with the sport. Default titles, class names and program session names stay.
 - Only an allow-list of my saved collections is published.
+- House style: no em dashes, and dates as year-month-day. The build rewrites the data to match, and tests check the page, the scripts and the data.
 
 ## How AI was used
 

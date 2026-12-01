@@ -153,7 +153,7 @@
       K.corners('Run tracklist', w.date.replace(/-/g, '.'), `${tr.length} songs`);
       const top = K.H > 1500 ? 280 : 140;
       K.wrap(w.activity_name, K.W - K.m * 2, 54, 'NHG Display', 700, 2).forEach((l, i) => K.text(l, K.m, top + i * 58, { size: 54, weight: 700, ls: -1 }));
-      const pace = +w.pace_min_mi; const ps = pace ? `${Math.floor(pace)}:${String(Math.round((pace % 1) * 60)).padStart(2, '0')}` : '—';
+      const pace = +w.pace_min_mi; const ps = pace ? `${Math.floor(pace)}:${String(Math.round((pace % 1) * 60)).padStart(2, '0')}` : '–';
       const sy = top + 150;
       [['Miles', (+w.miles).toFixed(2)], ['Pace /mi', ps], ['Minutes', String(Math.round(+w.elapsed_sec / 60))], ['Music', w.music_pct + '%']].forEach(([l, v], i) => { const x = K.m + i * ((K.W - K.m * 2) / 4); K.label(l, x, sy); K.text(v, x, sy + 56, { size: 50, weight: 300 }); });
       const ly = sy + 120, rowH = K.H > 1500 ? 56 : 44, maxRows = Math.floor((K.H - ly - (K.H > 1500 ? 420 : 120)) / rowH);
@@ -191,7 +191,7 @@
       const sy = by + an + 70;
       [['Soundtracked', k.soundtracked_pct + '%'], ['Music hours', fmt(+k.music_hours)], ['Skip rate', (+k.skip_rate).toFixed(0) + '%']].forEach(([l, v], i) => { const x = K.m + i * ((K.W - K.m * 2) / 3); K.label(l, x, sy); K.text(v, x, sy + 64, { size: 60, weight: 300, color: i === 2 ? K.t.accent : K.t.ink }); });
       const ty = sy + 130; K.rule(K.m, ty, K.W - K.m);
-      songs.forEach((s, i) => { const y = ty + 50 + i * 46; K.typed(String(i + 1).padStart(2, '0'), K.m, y, { size: 22, color: K.t.muted }); K.text(K.clip(`${s.track} — ${s.artist}`, K.W - K.m * 2 - 180, 28, 'NHG Display', 500), K.m + 56, y, { size: 28, weight: 500 }); K.typed(`${s.plays}×`, K.W - K.m, y, { size: 22, color: K.t.muted, align: 'right' }); });
+      songs.forEach((s, i) => { const y = ty + 50 + i * 46; K.typed(String(i + 1).padStart(2, '0'), K.m, y, { size: 22, color: K.t.muted }); K.text(K.clip(`${s.track} · ${s.artist}`, K.W - K.m * 2 - 180, 28, 'NHG Display', 500), K.m + 56, y, { size: 28, weight: 500 }); K.typed(`${s.plays}×`, K.W - K.m, y, { size: 22, color: K.t.muted, align: 'right' }); });
       if (op && K.H > 1500) K.label(`Usual opener: ${op.track}`, K.m, ty + 50 + 4 * 46 + 20);
       const dust = await M.img('dust'); K.image(dust, 0, 0, K.W, K.H, { op: 'screen', alpha: 0.4 });
       await K.finish();
@@ -276,7 +276,7 @@
       K.label('My rating', K.m, ry, 'left', t.muted); const r = String(w.rating);
       K.text(r, K.m - 10, ry + 250, { size: 300, weight: 300, color: t.ink, ls: -10 }); K.text('/10', K.m + K.width(r, 300, 'NHG Display', 300) + 4, ry + 250, { size: 70, family: 'Gail Rock', color: t.muted });
       K.dot(K.W - K.m - 20, ry + 180, 20, '#FF4A1C');
-      [['runtime', w.minutes ? `${Math.round(w.minutes / 60 * 10) / 10} h` : '—'], ['platform', w.platform || '—'], ['finished', M.day(w.date)]].forEach(([l, v], i) => K.typed(`${l} ${'.'.repeat(Math.max(3, 18 - l.length))} ${v}`, K.m, ry + 320 + i * 34, { size: 24, color: t.ink }));
+      [['runtime', w.minutes ? `${Math.round(w.minutes / 60 * 10) / 10} h` : '–'], ['platform', w.platform || '–'], ['finished', M.day(w.date)]].forEach(([l, v], i) => K.typed(`${l} ${'.'.repeat(Math.max(3, 18 - l.length))} ${v}`, K.m, ry + 320 + i * 34, { size: 24, color: t.ink }));
     } });
 
   def({ id: 'earned', name: 'EARNED milestone', group: 'Social', sizes: ['4x5', '9x16'], pal: 'ink', fixedPal: true,
@@ -292,7 +292,7 @@
       const num = x.kind === 'play' ? fmt(x.n) : fmt(x.n);
       K.text(num, K.m - 6, cy + 260, { size: 220, weight: 300, ls: -8 });
       K.label(`${x.kind === 'play' ? (x.n === 1 ? 'First play' : 'Plays') : 'Hours of music'} · ${M.day(x.date)}`, K.m, cy + 320, 'left', K.t.ink);
-      K.label(`${x.track} — ${x.artist}`, K.m, cy + 360);
+      K.label(`${x.track} · ${x.artist}`, K.m, cy + 360);
       await K.finish();
     } });
 
@@ -378,7 +378,7 @@
       K.text(o.year, K.m - 12, K.m + 40 + sz * 0.78, { size: sz, weight: 900, ls: -sz * 0.05 });
       K.label('A year in music', K.m, K.m + 14); K.label('Media Index', K.W - K.m, K.m + 14, 'right'); K.label(HANDLE, K.m, K.H - K.m);
       let y = K.m + 70 + sz * 0.78;
-      const cells = [['Hours', fmt(Math.round(Y.mins / 60))], ['Plays', fmt(Y.plays)], ['#1 artist', Y.artists[0] ? Y.artists[0][0] : '—'], ['#1 song', Y.tracks[0] ? Y.tracks[0][0] : '—']];
+      const cells = [['Hours', fmt(Math.round(Y.mins / 60))], ['Plays', fmt(Y.plays)], ['#1 artist', Y.artists[0] ? Y.artists[0][0] : '–'], ['#1 song', Y.tracks[0] ? Y.tracks[0][0] : '–']];
       const cw = (K.W - K.m * 2) / 4;
       K.rule(K.m, y, K.W - K.m, K.t.ink, 3);
       cells.forEach(([l, v], i) => { const x = K.m + i * cw; K.label(l, x, y + 40); K.wrap(v, cw - 20, 40, 'NHG Display', 700, 2).forEach((ln, j) => K.text(ln, x, y + 96 + j * 44, { size: 40, weight: 700 })); });

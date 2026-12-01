@@ -64,7 +64,7 @@
   if (raceBox) { let played = false; new IntersectionObserver((es) => { if (played || !es.some((e) => e.isIntersecting)) return; const b = raceBox.querySelector('.mx-race-play'); if (b && b.textContent === 'Play') { played = true; setTimeout(() => b.click(), 500); } }, { threshold: 0.5 }).observe(raceBox); }
 
   // ---------- split-flap on the index stack, once per line ----------
-  const GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789·—/';
+  const GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789·/';
   const flipped = new Set();
   function flap(btn) {
     const final = btn.textContent; if (flipped.has(final)) return; flipped.add(final);

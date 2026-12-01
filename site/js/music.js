@@ -24,7 +24,7 @@
 
   dash.draw('m-totals', (box) => {
     box.replaceChildren();
-    const R = M.get('ranges'); if (!R) { box.textContent = '—'; return; }
+    const R = M.get('ranges'); if (!R) { box.textContent = '–'; return; }
     const r = R[range()], t = r.totals;
     const delta = (cur, prev) => {
       if (prev == null || !prev) return '';
@@ -42,7 +42,7 @@
       const d = el('div', 'mx-tile'); d.append(el('span', 'mx-label', l), el('span', 'mx-big', v), el('span', 'mx-sub', s)); box.append(d);
     });
     box.append(Object.assign(el('div', 'mx-tile mx-tile-note'), {}));
-    box.lastChild.append(el('span', 'mx-label', 'Window'), el('span', 'mx-sub', `${M.day(r.from)} to ${M.day(r.to)}`), el('span', 'mx-sub', 'My Apple export ends Oct 24, 2026.'));
+    box.lastChild.append(el('span', 'mx-label', 'Window'), el('span', 'mx-sub', `${M.day(r.from)} to ${M.day(r.to)}`), el('span', 'mx-sub', 'My Apple export ends 2026-10-24.'));
   });
 
   const move = (rank, prev) => {
@@ -86,7 +86,7 @@
     const H = Math.min(320, Math.max(240, box.clientWidth * 0.8));
     const { ctx, w } = M.canvas(box, H);
     V.clock(ctx, w / 2, H / 2, Math.min(w, H) / 2 - 22, vals, theme(), { hi });
-    const cap = el('p', 'mx-note', `${ha ? hoverArtist + ', all time — peak hour' : 'Peak hour'}: ${hi === 0 ? '12' : hi > 12 ? hi - 12 : hi}${hi < 12 ? ' AM' : ' PM'}, ${fmt(vals[hi])} minutes.`);
+    const cap = el('p', 'mx-note', `${ha ? hoverArtist + ', all time, peak hour' : 'Peak hour'}: ${hi === 0 ? '12' : hi > 12 ? hi - 12 : hi}${hi < 12 ? ' AM' : ' PM'}, ${fmt(vals[hi])} minutes.`);
     box.append(cap);
   });
   dash.draw('m-week', (box) => {
@@ -122,7 +122,7 @@
     m.milestones.forEach((x) => {
       const li = el('li', 'k-' + x.kind);
       const what = x.kind === 'play' ? (x.n === 1 ? 'First play' : `Play #${fmt(x.n)}`) : x.kind === 'hours' ? `Hour ${fmt(x.n)}` : `First play of my #${x.n} artist`;
-      li.append(el('span', 'mx-label', M.day(x.date)), el('b', '', what), el('span', '', `${x.track} — ${x.artist}`));
+      li.append(el('span', 'mx-label', M.day(x.date)), el('b', '', what), el('span', '', `${x.track} · ${x.artist}`));
       ol.append(li);
     });
     box.append(ol);
@@ -213,7 +213,7 @@
       const g = el('div', 'mx-stats');
       g.append(stat('Plays', fmt(a.plays)), stat('Minutes', fmt(a.mins), `${fmt(Math.round(a.mins / 60))} hours`), stat('Songs', fmt(a.songs)), stat('Share', a.share + '%', 'of all listening'),
         stat('First play', M.day(a.first[0]), a.first[1]), stat('Last play', M.day(a.last)), stat('Best day', `${a.best_day[1]} plays`, M.day(a.best_day[0])), stat('Peak month', M.mon(a.peak_month[0]), `${fmt(a.peak_month[1])} min`),
-        stat('Skip rate', a.skip + '%'), stat('Genre', a.genre || '—'));
+        stat('Skip rate', a.skip + '%'), stat('Genre', a.genre || '–'));
       panel.append(g);
       const mm = new Map(a.monthly); const months = monthsBetween(a.monthly[0][0], a.monthly[a.monthly.length - 1][0]);
       panel.append(el('h3', '', 'Minutes per month'));
@@ -222,7 +222,7 @@
       const two = el('div', 'mx-two');
       const c1 = el('div'); c1.append(el('h3', '', 'Around the clock')); const b2 = el('div', 'mx-chart'); c1.append(b2);
       const c2 = el('div'); c2.append(el('h3', '', 'Rank by year'));
-      const yl = el('ol', 'mx-list'); a.years.forEach(([y, m, rk]) => { const li = el('li'); li.append(el('span', 'n', String(y)), el('div', 't', rk ? `#${rk}` : '—'), el('span', 'v', `${fmt(m)} min`)); yl.append(li); }); c2.append(yl);
+      const yl = el('ol', 'mx-list'); a.years.forEach(([y, m, rk]) => { const li = el('li'); li.append(el('span', 'n', String(y)), el('div', 't', rk ? `#${rk}` : '–'), el('span', 'v', `${fmt(m)} min`)); yl.append(li); }); c2.append(yl);
       two.append(c1, c2); panel.append(two);
       requestAnimationFrame(() => { const H = 220; const { ctx, w } = M.canvas(b2, H); V.clock(ctx, w / 2, H / 2, Math.min(w, H) / 2 - 18, a.clock, theme(), { hi: d3.maxIndex(a.clock) }); });
       panel.append(el('h3', '', 'Top songs'));
@@ -323,7 +323,7 @@
     scrub.addEventListener('input', () => { if (cancel) { cancel(); cancel = null; } paint(+scrub.value); setScrub(+scrub.value); });
     const tip = M.tip(box);
     const byDay = new Map(R.rows.map((r) => [r[0], r]));
-    c.addEventListener('mousemove', (e) => { const r = look && look(e.offsetX, e.offsetY); if (!r) return tip.hide(); const full = byDay.get(r[0]); const extra = typeof r[3] === 'string' ? r[3] : (full && full[3]) || ''; tip.show(e, (r[3] && r[3].startsWith('week') ? 'Week of ' : '') + M.day(r[0]), [`${fmt(r[1])} ${R.unit}`, `${R.what}: ${r[2] || '—'}`, extra].filter(Boolean)); });
+    c.addEventListener('mousemove', (e) => { const r = look && look(e.offsetX, e.offsetY); if (!r) return tip.hide(); const full = byDay.get(r[0]); const extra = typeof r[3] === 'string' ? r[3] : (full && full[3]) || ''; tip.show(e, (r[3] && r[3].startsWith('week') ? 'Week of ' : '') + M.day(r[0]), [`${fmt(r[1])} ${R.unit}`, `${R.what}: ${r[2] || '–'}`, extra].filter(Boolean)); });
     c.addEventListener('mouseleave', () => tip.hide());
     const sr = el('div', 'mx-scrubrow'); sr.append(el('span', 'mx-label', days[0][0].slice(0, 4)), scrub, scrubL); box.append(sr);
     const lg = el('div', 'mx-legend'); keys.slice(0, 8).forEach((k) => { const s = el('span'); const i = el('i'); i.style.background = colorOf(k); s.append(i, el('span', '', k)); lg.append(s); });
@@ -460,7 +460,7 @@
       const li = el('li'); const h = r.hour;
       li.append(el('span', 'mx-label', `${h === 0 ? 12 : h > 12 ? h - 12 : h}${h < 12 ? 'a' : 'p'}`));
       const b = el('i'); b.style.width = (100 * r.mins / max) + '%'; if (h === 3) b.classList.add('hi');
-      li.append(b, el('span', 't', r.artists[0] ? r.artists[0][0] : '—'), el('span', 'v', r.artists[1] ? r.artists[1][0] : ''));
+      li.append(b, el('span', 't', r.artists[0] ? r.artists[0][0] : '–'), el('span', 'v', r.artists[1] ? r.artists[1][0] : ''));
       list.append(li);
     });
     two.append(list); box.append(two);

@@ -3,7 +3,7 @@
 (() => {
   const monthBox = document.querySelector('.wl-month');
   const avgBox = document.querySelector('.wl-avg');
-  const tick = (m) => d3.utcFormat('%b %y')(new Date(m + '-01T00:00:00Z'));
+  const tick = (m) => d3.utcFormat('%Y-%m')(new Date(m + '-01T00:00:00Z'));
 
   const drawMonths = (m) => {
     const rows = m.monthly;
@@ -13,7 +13,7 @@
       const svg = d3.select(monthBox).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`);
       const y = d3.scaleLinear([0, d3.max(rows, (r) => r.finished) || 1], [H - 28, 8]).nice();
       const left = wl.measure(svg, y.ticks(4).map(String)) + 10;
-      const hw = wl.measure(svg, ['Sep 26']) / 2 + 4;
+      const hw = wl.measure(svg, ['2026-09']) / 2 + 4;
       const x = d3.scaleBand(rows.map((r) => r.month), [Math.max(left, hw), W - hw]).padding(0.25);
       const every = Math.max(1, Math.ceil(70 / x.step()));
       svg.append('g').attr('transform', `translate(${left},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - left - 4))).call(wl.styleAxis).call((g) => g.select('.domain').remove());
@@ -32,7 +32,7 @@
       const lo = Math.floor(Math.min(4, d3.min(pts, (r) => r.avg_rating) ?? 4));
       const y = d3.scaleLinear([lo, 10], [H - 28, 8]);
       const left = wl.measure(svg, y.ticks(4).map(String)) + 10;
-      const hw = wl.measure(svg, ['Sep 26']) / 2 + 4;
+      const hw = wl.measure(svg, ['2026-09']) / 2 + 4;
       const x = d3.scalePoint(rows.map((r) => r.month), [Math.max(left + 6, hw), W - hw]);
       const every = Math.max(1, Math.ceil(70 / (x.step() || 1)));
       svg.append('g').attr('transform', `translate(${left},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - left - 4))).call(wl.styleAxis).call((g) => g.select('.domain').remove());

@@ -23,7 +23,7 @@
     wl.state.logs.filter((l) => l.added && l.at).forEach((l) => { const d = l.at.slice(0, 10); added[d] = (added[d] || 0) + 1; });
     const logIds = new Set(wl.state.logs.filter((l) => l.added).map((l) => l.id));
     const original = m.picks.filter((p) => !logIds.has(p.id)).length;
-    const data = [{ label: 'Original list', n: original }, ...Object.entries(added).sort().map(([d, n]) => ({ label: d3.utcFormat('%b %-d')(new Date(d + 'T00:00:00Z')), n }))];
+    const data = [{ label: 'Original list', n: original }, ...Object.entries(added).sort().map(([d, n]) => ({ label: d3.utcFormat('%Y-%m-%d')(new Date(d + 'T00:00:00Z')), n }))];
     const W = ageBox.clientWidth, row = 24, H = data.length * row + 8;
     const svg = d3.select(ageBox).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`);
     const left = wl.measure(svg, data.map((d) => d.label)) + 12, right = wl.measure(svg, data.map((d) => String(d.n))) + 10;

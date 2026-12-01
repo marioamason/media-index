@@ -146,7 +146,7 @@ window.wl = (() => {
   const pending = (el, st) => { if (st === 'error') { el.classList.remove('dash-skeleton'); failed(el); } else { el.replaceChildren(); el.classList.add('dash-skeleton'); } };
   const ready = (el) => { el.classList.remove('dash-skeleton'); el.replaceChildren(); };
   const styleAxis = (g) => { g.attr('font-size', null).attr('font-family', null); g.selectAll('text').style('font-size', 'var(--cds-font-size-caption)').attr('fill', 'var(--color-fg-muted)'); g.select('.domain').attr('stroke', 'var(--cds-chart-axis)'); g.selectAll('.tick line').attr('stroke', 'var(--cds-chart-grid)'); };
-  const monthName = (m) => d3.utcFormat('%b %Y')(new Date(m + '-01T00:00:00Z'));
+  const monthName = (m) => d3.utcFormat('%Y-%m')(new Date(m + '-01T00:00:00Z'));
   const td = (text, cls) => { const c = document.createElement('td'); if (cls) c.className = cls; c.textContent = text == null ? '' : String(text); return c; };
   const btn = (text, cls, fn, label) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'wl-mini' + (cls ? ' ' + cls : ''); b.textContent = text; if (label) b.setAttribute('aria-label', label); b.addEventListener('click', fn); return b; };
 

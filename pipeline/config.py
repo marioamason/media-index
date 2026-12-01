@@ -38,5 +38,10 @@ class BuildConfig:
     # Every published timestamp is cut to its day in this timezone. No clock times leave the build.
     home_timezone: str = "America/Chicago"
 
+    # Em dashes in the data are swapped out: a comma in files that hold sentences, a middle dot in names and labels.
+    em_dash_joiner: str = " \u00b7 "
+    em_dash_sentence_joiner: str = ", "
+    sentence_files: frozenset[str] = frozenset({"watchlist.json", "watched.json"})
+
     max_workers: int = 8
     extra: dict = field(default_factory=dict)

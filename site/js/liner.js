@@ -2,9 +2,9 @@
 (() => {
   const { N, fmt, pct, pace, el, gate, rows } = LN;
   const TABS = ['index', 'music', 'record', 'daily', 'overview', 'training', 'eras', 'rhythms', 'habits', 'watch', 'books', 'discover', 'playlists', 'studio', 'data'];
-  const dateFmt = d3.utcFormat('%b %-d, %Y');
-  const day = (s) => (s ? dateFmt(new Date(String(s).slice(0, 10) + 'T00:00:00Z')) : '—');
-  const hrs = (v) => (isNaN(N(v)) ? '—' : fmt(N(v)));
+  const dateFmt = d3.utcFormat('%Y-%m-%d');
+  const day = (s) => (s ? dateFmt(new Date(String(s).slice(0, 10) + 'T00:00:00Z')) : '–');
+  const hrs = (v) => (isNaN(N(v)) ? '–' : fmt(N(v)));
   const enc = (v) => encodeURIComponent(String(v));
   const sport = () => dash.params().sport || 'Run';
   const year = () => String(dash.params().year || '2024');
@@ -55,9 +55,9 @@
   function value(name, id, field, show = (v) => v, pick) {
     dash.draw(name, (node) => {
       const d = dash.data(id);
-      if (d.status !== 'ok' || !d.data.length) { node.textContent = '—'; return; }
+      if (d.status !== 'ok' || !d.data.length) { node.textContent = '–'; return; }
       const r = pick ? pick(d.data, node) : d.data[0];
-      node.textContent = r && r[field] !== '' && r[field] !== undefined ? show(r[field], r) : '—';
+      node.textContent = r && r[field] !== '' && r[field] !== undefined ? show(r[field], r) : '–';
     });
   }
   const P = (v) => pct(N(v));
@@ -120,7 +120,7 @@
       data, key: (d) => d.month, h: 240,
       parts: [{ name: 'Hours', value: (d) => N(d.hours), color: LN.accent() }],
       label: (m) => (m.endsWith('-01') ? m.slice(0, 4) : ''),
-      head: (d) => d3.utcFormat('%B %Y')(new Date(d.month + '-01T00:00:00Z')),
+      head: (d) => d3.utcFormat('%Y-%m')(new Date(d.month + '-01T00:00:00Z')),
       extra: (d) => (d.song_of_month ? [['Most played', d.song_of_month], ['Plays that month', fmt(N(d.song_plays))]] : []),
     });
   });
@@ -303,7 +303,7 @@
     LN.tbody(tb, data, (d) => d.activity_id, [
       { cls: 'dim', value: (d) => day(d.date) },
       { cls: 'wrap', value: (d) => d.activity_name },
-      { cls: 'num', value: (d) => (N(d.music_pct) > 0 ? pct(N(d.music_pct)) : d.watched ? 'TV' : '—') },
+      { cls: 'num', value: (d) => (N(d.music_pct) > 0 ? pct(N(d.music_pct)) : d.watched ? 'TV' : '–') },
       { cls: 'dim ln-hide-sm', value: (d) => d.top_artist || d.watched || '' },
     ], { onPick: (d) => dash.setParams({ workout: d.activity_id }), picked: cur && cur.activity_id });
   });
@@ -311,9 +311,9 @@
   dash.draw('tracklist', (box) => {
     box.replaceChildren();
     if (LN.errored('wk_plays', 'wk_workouts')) { gate(box, ['wk_plays', 'wk_workouts']); return; }
-    if (!LN.ready('wk_plays', 'wk_workouts')) { box.textContent = '—'; return; }
+    if (!LN.ready('wk_plays', 'wk_workouts')) { box.textContent = '–'; return; }
     const w = picked();
-    if (!w) { box.textContent = '—'; return; }
+    if (!w) { box.textContent = '–'; return; }
     const head = el('div', 'ln-trackhead');
     head.append(el('b', '', w.activity_name), el('span', 'ln-sub', `${day(w.date)} · ${fmt(Math.round(N(w.elapsed_sec) / 60))} min`));
     const facts = [];
@@ -350,7 +350,7 @@
   function splitTops(s, re) { return String(s || '').split(' | ').map((x) => x.match(re)).filter(Boolean); }
   dash.draw('y-artists', (box) => {
     box.replaceChildren();
-    if (!LN.ready('year_tops')) { box.textContent = '—'; return; }
+    if (!LN.ready('year_tops')) { box.textContent = '–'; return; }
     const r = rows('year_tops').find((d) => String(d.year) === year());
     where(box, { year: year() });
     const ul = el('ol', 'ln-list');
@@ -361,11 +361,11 @@
   });
   dash.draw('y-songs', (box) => {
     box.replaceChildren();
-    if (!LN.ready('year_tops')) { box.textContent = '—'; return; }
+    if (!LN.ready('year_tops')) { box.textContent = '–'; return; }
     const r = rows('year_tops').find((d) => String(d.year) === year());
     where(box, { year: year() });
     const ul = el('ol', 'ln-list');
-    splitTops(r?.top_songs, /^(.*) — (.*) \((\d+)\)$/).forEach((m, i) => {
+    splitTops(r?.top_songs, /^(.*) · (.*) \((\d+)\)$/).forEach((m, i) => {
       const li = el('li'); const t = el('div', 't', m[1]); t.append(el('span', '', m[2]));
       li.append(el('span', 'n', String(i + 1)), t, el('span', 'v', `${m[3]} plays`)); ul.append(li);
     });

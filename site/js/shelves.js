@@ -4,7 +4,7 @@
 (() => {
   const HANDLE = 'Mari Index';
   const SERIES = [];
-  const niceDate = (d, opt = { month: 'short', day: 'numeric', year: 'numeric' }) => { if (!d) return ''; const [y, m, dd] = d.split('-').map(Number); return new Date(y, m - 1, dd).toLocaleDateString('en-US', opt); };
+  const niceDate = (d, opt = {}) => { if (!d) return ''; if (!opt.weekday) return d; const [y, m, dd] = d.split('-').map(Number); return `${d} ${new Date(y, m - 1, dd).toLocaleDateString('en-US', { weekday: 'short' })}`; };
   const iso = (dt) => `${dt.getFullYear()}-${String(dt.getMonth() + 1).padStart(2, '0')}-${String(dt.getDate()).padStart(2, '0')}`;
   const today = () => iso(new Date());
   const slug = (s) => String(s).toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -528,7 +528,7 @@
     row.append(more, skip); box.append(row);
     body.append(box);
     const pick = async (line) => {
-      line = String(line || '').trim().replace(/[—–]/g, ','); if (!line) return;
+      line = String(line || '').trim().replace(/[\u2014\u2013]/g, ','); if (!line) return;
       if (!DESK.started) { DESK.started = Date.now(); DESK.timer = setInterval(tick, 1000); tick(); }
       DESK.busy = true; box.style.opacity = '.5';
       try { await x.sys.saveLine(x.b, line); DESK.done++; M.toast(`Saved: ${line}`); }

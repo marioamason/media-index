@@ -3,7 +3,7 @@ window.LN = (() => {
   const N = (v) => (v === '' || v === null || v === undefined ? NaN : Number(v));
   const fmt = d3.format(',');
   const fmt1 = d3.format(',.1f');
-  const pct = (v) => (isNaN(v) ? '—' : d3.format(',.1~f')(v) + '%');
+  const pct = (v) => (isNaN(v) ? '–' : d3.format(',.1~f')(v) + '%');
   const root = () => document.getElementById('dash-root') || document.body;
   const css = (name) => getComputedStyle(root()).getPropertyValue(name).trim();
   const accent = () => dash.colors[0];
@@ -13,7 +13,7 @@ window.LN = (() => {
   const ready = (...ids) => ids.every((id) => dash.data(id).status === 'ok');
   const errored = (...ids) => ids.some((id) => dash.data(id).status === 'error');
   const pace = (m) => {
-    if (isNaN(m)) return '—';
+    if (isNaN(m)) return '–';
     let mm = Math.floor(m), ss = Math.round((m - mm) * 60);
     if (ss === 60) { mm += 1; ss = 0; }
     return `${mm}:${String(ss).padStart(2, '0')}`;
