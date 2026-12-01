@@ -1,0 +1,103 @@
+cat,year,mode,workouts
+Lift,2024,Music,104
+Lift,2024,Some music,9
+Lift,2025,Music,140
+Lift,2025,Quiet,48
+Lift,2025,Some music,74
+Lift,2025,Watching,2
+Lift,2026,Music,148
+Lift,2026,Quiet,13
+Lift,2026,Some music,62
+Other,2019,Quiet,1
+Other,2020,Music,1
+Other,2020,Quiet,10
+Other,2021,Music,8
+Other,2021,Quiet,87
+Other,2021,Watching,1
+Other,2022,Quiet,27
+Other,2022,Some music,1
+Other,2023,Quiet,4
+Other,2024,Music,46
+Other,2024,Quiet,15
+Other,2024,Some music,3
+Other,2025,Music,70
+Other,2025,Quiet,49
+Other,2025,Some music,7
+Other,2025,Watching,1
+Other,2026,Music,6
+Other,2026,Quiet,35
+Other,2026,Some music,1
+Ride,2019,Music,6
+Ride,2019,Quiet,38
+Ride,2019,Watching,7
+Ride,2020,Music,52
+Ride,2020,Quiet,347
+Ride,2020,Some music,35
+Ride,2020,Watching,1
+Ride,2021,Music,11
+Ride,2021,Quiet,330
+Ride,2021,Some music,15
+Ride,2021,Watching,11
+Ride,2022,Music,9
+Ride,2022,Quiet,250
+Ride,2022,Some music,26
+Ride,2022,Watching,15
+Ride,2023,Music,75
+Ride,2023,Quiet,227
+Ride,2023,Some music,21
+Ride,2023,Watching,11
+Ride,2024,Music,319
+Ride,2024,Quiet,251
+Ride,2024,Some music,238
+Ride,2024,Watching,30
+Ride,2025,Music,41
+Ride,2025,Quiet,201
+Ride,2025,Some music,116
+Ride,2025,Watching,8
+Ride,2026,Music,94
+Ride,2026,Quiet,95
+Ride,2026,Some music,127
+Ride,2026,Watching,11
+Row,2024,Music,3
+Row,2025,Music,14
+Row,2025,Quiet,101
+Row,2025,Some music,2
+Row,2025,Watching,2
+Row,2026,Music,11
+Row,2026,Quiet,18
+Row,2026,Some music,2
+Run,2021,Quiet,7
+Run,2024,Music,75
+Run,2024,Quiet,78
+Run,2024,Some music,24
+Run,2024,Watching,10
+Run,2025,Music,153
+Run,2025,Quiet,65
+Run,2025,Some music,39
+Run,2025,Watching,4
+Run,2026,Music,165
+Run,2026,Quiet,31
+Run,2026,Some music,25
+Run,2026,Watching,1
+Stairs,2024,Quiet,2
+Stairs,2024,Some music,7
+Stairs,2024,Watching,1
+Stairs,2025,Music,3
+Stairs,2025,Quiet,2
+Stairs,2025,Some music,1
+Stairs,2026,Music,1
+Stairs,2026,Quiet,11
+Stairs,2026,Some music,15
+Stairs,2026,Watching,3
+Swim,2026,Quiet,6
+Walk,2024,Music,75
+Walk,2024,Quiet,7
+Walk,2024,Some music,54
+Walk,2025,Music,128
+Walk,2025,Quiet,462
+Walk,2025,Some music,228
+Walk,2025,Watching,10
+Walk,2026,Music,95
+Walk,2026,Quiet,166
+Walk,2026,Some music,135
+Walk,2026,Watching,9

@@ -1,0 +1,36 @@
+rid,cat,title,minutes,sessions
+Lift-1,Lift,Severance,115.0,2
+Other-1,Other,Severance,15.0,2
+Other-2,Other,For All Mankind,5.0,1
+Ride-1,Ride,Monarch: Legacy of Monsters,627.0,12
+Ride-2,Ride,See,516.0,17
+Ride-3,Ride,Silo,454.0,17
+Ride-4,Ride,For All Mankind,420.0,14
+Ride-5,Ride,Echo 3,413.0,14
+Ride-6,Ride,Foundation,395.0,12
+Ride-7,Ride,Severance,380.0,13
+Ride-8,Ride,Black Bird,363.0,7
+Ride-9,Ride,Dark Matter,356.0,13
+Ride-10,Ride,Slow Horses,246.0,8
+Ride-11,Ride,Masters of the Air,241.0,5
+Ride-12,Ride,Disclaimer,202.0,3
+Row-1,Row,Severance,53.0,2
+Run-1,Run,For All Mankind,199.0,6
+Run-2,Run,Severance,123.0,4
+Run-3,Run,Disclaimer,115.0,3
+Run-4,Run,Wolfs,72.0,2
+Run-5,Run,Cape Fear,47.0,1
+Run-6,Run,Masters of the Air,29.0,3
+Run-7,Run,Presumed Innocent,24.0,1
+Stairs-1,Stairs,Cape Fear,94.0,5
+Stairs-2,Stairs,Masters of the Air,24.0,1
+Stairs-3,Stairs,Insomnia,12.0,1
+Stairs-4,Stairs,Fallen,6.0,1
+Walk-1,Walk,Severance,514.0,11
+Walk-2,Walk,Cape Fear,159.0,4
+Walk-3,Walk,Presumed Innocent,62.0,3
+Walk-4,Walk,Fallen,50.0,3
+Walk-5,Walk,Black Bird,32.0,2
+Walk-6,Walk,Dark Matter,29.0,1
+Walk-7,Walk,Lucky,19.0,1
+Walk-8,Walk,For All Mankind,13.0,2

@@ -1,0 +1,22 @@
+cat,phase,plays,skip_rate,top_artist,top_genre,top_song
+Lift,Warm-up,2067,25.2,Drake,Hip-Hop/Rap,Ghost Town (feat. PARTYNEXTDOOR)
+Lift,Middle,7770,23.9,Drake,Hip-Hop/Rap,Otis (feat. Otis Redding)
+Lift,Finish,1795,18.1,Drake,Hip-Hop/Rap,Me (FWM) [feat. A$AP Ferg]
+Other,Warm-up,246,22.0,Drake,Hip-Hop/Rap,Ghost Town (feat. PARTYNEXTDOOR)
+Other,Middle,574,17.1,Drake,Hip-Hop/Rap,family ties
+Other,Finish,119,16.0,Drake,Hip-Hop/Rap,Back n Love (feat. Devin Malik)
+Ride,Warm-up,2419,9.4,Brent Faiyaz,Hip-Hop/Rap,Lovely
+Ride,Middle,6907,10.8,Brent Faiyaz,Hip-Hop/Rap,PRICE OF FAME
+Ride,Finish,1480,10.7,Brent Faiyaz,Hip-Hop/Rap,JACKIE BROWN
+Row,Warm-up,47,12.8,Drake,Hip-Hop/Rap,Down South (feat. Maxo Kream & Yella Beezy)
+Row,Middle,140,30.0,Meek Mill,Hip-Hop/Rap,Me (FWM) [feat. A$AP Ferg]
+Row,Finish,36,30.6,Maxo Kream,Hip-Hop/Rap,WHAT I LOOK LIKE (feat. Freddie Gibbs)
+Run,Warm-up,1412,31.2,Drake,Hip-Hop/Rap,Otis (feat. Otis Redding)
+Run,Middle,4761,33.7,Meek Mill,Hip-Hop/Rap,Otis (feat. Otis Redding)
+Run,Finish,1036,36.9,Meek Mill,Hip-Hop/Rap,II HANDS II HEAVEN
+Stairs,Warm-up,39,7.7,Jimmy Eat World,Hip-Hop/Rap,The Middle
+Stairs,Middle,48,6.2,The Killers,Hip-Hop/Rap,Mr. Brightside
+Stairs,Finish,12,8.3,Kanye West,Hip-Hop/Rap,No More Parties in LA
+Walk,Warm-up,878,5.9,Drake,Hip-Hop/Rap,II HANDS II HEAVEN
+Walk,Middle,2312,8.2,Drake,Hip-Hop/Rap,Right Above It (feat. Drake)
+Walk,Finish,480,8.5,Drake,Hip-Hop/Rap,"Cracc Era (feat. Tyler, The Creator)"
