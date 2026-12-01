@@ -1,0 +1,196 @@
+# Enrichment report
+
+Run on 2026-12-01.
+
+| | Asked | Matched | Strong |
+| --- | ---: | ---: | ---: |
+| Titles (IMDb) | 678 | 527 | 496 |
+| Books (Open Library) | 764 | 686 | |
+
+## Weak title matches to check by eye
+
+- Nemesis -> Nemesis (2026)
+- War Machine -> War Machine (2026)
+- Dark Matter -> Dark Matter (2024)
+- Eden -> Eden (2024)
+- The Hand That Rocks The Cradle -> The Hand That Rocks the Cradle (1992)
+- Superman -> Superman (2025)
+- Speak No Evil -> Speak No Evil (2024)
+- Hold Your Breath -> Hold Your Breath (2024)
+- Midway -> Midway (2019)
+- All Quiet On The Western Front -> All Quiet on the Western Front (2022)
+- Monarch -> Monarch (2019)
+- Swan Song -> Swan Song (2021)
+- Supergirl -> Supergirl (2026)
+- Wuthering Heights -> Wuthering Heights (2026)
+- The Mummy -> The Mummy (1999)
+- Frankenstein -> Frankenstein (2025)
+- Ghost In The Shell -> Ghost in the Shell (2017)
+- Ride -> Ride (2014)
+- Suspiria -> Suspiria (1977)
+- Silent Night -> Silent Night (2023)
+- The Kitchen -> The Kitchen (2019)
+- planet of the apes -> Planet of the Apes (2001)
+- Shirley -> Shirley (2020)
+- Uzumaki -> Uzumaki (2000)
+- Nosferatu -> Nosferatu (2024)
+- Lazarus -> Lazarus (2025)
+- Moonrise -> Moonrise (1948)
+- Deep Cover -> Deep Cover (2025)
+- Mother! -> Mother! (2017)
+- The Killing -> The Killing (2011)
+- Little Women -> Little Women (2019)
+
+## Titles with no match
+
+- The Whisperman
+- HotD S3
+- DMC S2
+- Punisher: One Last Kill
+- Godfather II
+- Return of the King
+- Two Towers
+- Iron Claw
+- JJK S3
+- Fellowship of the ring
+- Fellowship of the Ring
+- Night Agent S3
+- Devil In Disguise
+- Bogonia
+- Wake Up Dead Man: A Knives Out Mystery
+- Sword of The Wizard King
+- Splinter Cell: Death Watch
+- Maze Runner
+- Escape At Danemora
+- Monsters: Menendez Brothers
+- Full Metal Alchemist Brotherhood
+- F4: First Steps
+- Acolyte
+- Old Guard 2
+- Raising Kanan
+- Accountant 2
+- Gladiator 2
+- Long Legs
+- Den Of Thieves 2
+- Yellow Jackets
+- Blade Runner The Final Cut
+- A Knight of the Seven Kingdoms
+- Last kingdom
+- Last kingdom: Seven Kings Must Die
+- DiDi
+- Night Agent S2
+- Terminal List
+- Jack Ryan S1-4
+- Witcher
+- Rebel Moon 2
+- Rebel Moon 1
+- Madness
+- Squid Games
+- Carry On
+- Glass Onions
+- Master's of Air
+- Penguin
+- Special Ops Lioness
+- Mind Hunter
+- Power Book 2
+- Expendables 4
+- Furiosa
+- Mission Impossible Dead Reckoning
+- Demon slayer
+- Godzilla x Kong New Empire
+- dune 2
+- them: scare
+- them: covenant
+- fall out
+- roadhouse
+- Vikings Valhalla S1-3
+- Deadpool and Wolverine
+- Edgerunners S2
+- Handmaids Tale
+- Ladybird
+- Lioness S2-3
+- If I had Leg I'd kick you
+- Sopranos
+- Law and Order: OC
+- Beast In Me
+- F1: Drive To Survive
+- West Wing
+- Bel Air
+- Wheel of Time
+- Late Night w/ The Devil
+- Hunting Party
+- Horizon: American Saga
+- Frieren
+- Mob Psycho
+- Marvel's Echo
+- Night Manager
+- Marvel: What If
+- Underworld Endless War
+- White Lotus
+- Mandalorian
+- Bad Batch
+- Obi Wan Keonbi
+- Queens Gambit
+- Iron Blooded orphans
+- Catch 22
+- The Witch From Mercury
+- Harry Potter
+- Apocalypze Z
+- Cowboy Bepop
+- Percy Jackson
+- Fantastic Beasts
+- Sex Lives of College Girls
+- American Sports Story: Aaron Hernandez
+- Sonic 2
+- The Crisis on Infinite Earths 1
+- Spy Family
+- Card Counter
+- Indiana Jones
+- Jurassic Park Reboot
+- Rise of the Beasts
+- Terminator
+- ATLA Live Action
+- Dark Knight
+- Insurgent
+- Sonic 1
+- Vince Staples Show
+- Expat
+- alice in borderlands
+- Assassination of Gianni Versace
+- garouden
+- godzilla v kong
+- Lincoln Lawyer
+- Love, Death, Robots
+- Receiver
+- shangri la
+- Vivy
+- Windbreakers
+- wu tang
+- Rings of Power
+- Vox Machina
+- Master Chef Jr
+- The Last Czar
+- Two Popes
+- Fahrenheight 451
+- The Mistfits
+- Cabinet of Curiosities
+- Fate Series
+- Deus Ex Machina
+- Apotechary Diaries
+- Eminence in Shadows
+- Banshees of Inisherin
+- Extraordinary Ones
+- Chunking Express
+- Capsules: Hero
+- Mickey17
+- The Kiling of a Sacred Deer
+- Dodoro
+- Zone of Interest
+- Task Force
+- Lovely Bones
+- Monster: Ed Gein Story
+- 17 26
+- youjo senki
+- The Devil Wears Prada II
+- Nymphomaniac
+- Pokémon (Indigo League through Sun & Moon, plus movies)

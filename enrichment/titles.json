@@ -1,0 +1,11568 @@
+{
+"b0": {
+"directors": [
+"Allan Cubitt",
+"Jakob Verbruggen"
+],
+"episodes": 17,
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt2294189",
+"imdb_title": "The Fall",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 134938,
+"year": 2013
+},
+"b101": {
+"directors": [
+"Matt Peters",
+"Sam Liu"
+],
+"episodes": 17,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt26545355",
+"imdb_title": "Creature Commandos",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 23,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 30764,
+"year": 2024
+},
+"b102": {
+"directors": [
+"Rupert Sanders"
+],
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt1219827",
+"imdb_title": "Ghost in the Shell",
+"match": "weak",
+"rating": 6.3,
+"runtime_minutes": 107,
+"type": "movie",
+"votes": 243098,
+"year": 2017
+},
+"b103": {
+"directors": [
+"Kat Candler",
+"DeMane Davis",
+"Lauren Wolkstein",
+"Shaz Bennett",
+"Cheryl Dunye",
+"Cierra Glaude",
+"Ava DuVernay",
+"Aurora Guerrero",
+"Patricia Cardoso",
+"Stacey Muhammad",
+"Lisa France",
+"Neema Barnette",
+"Tina Mabry",
+"Salli Richardson-Whitfield",
+"Julie Dash",
+"Amanda Marsalis",
+"Ayoka Chenzira",
+"Carmen Marrón",
+"Tanya Hamilton",
+"So Yong Kim",
+"Victoria Mahoney",
+"Garrett Bradley",
+"Maryam Keshavarz",
+"Liesl Tommy",
+"Christina Alexandra Voros",
+"Christina Choe",
+"Maria Govan",
+"Nijla Mumin",
+"Rachel Raimist",
+"Lacey Duke",
+"C. Fitz",
+"Deborah Kampmeier",
+"Bola Ogun",
+"Tchaiko Omawale",
+"Pratibha Parmar",
+"Numa Perrier",
+"Heidi Saman",
+"Shari L. Carpenter",
+"Marie Jamora",
+"Bertha Bay-Sa Pan",
+"Stephanie Turner",
+"Keisha Rae Witherspoon"
+],
+"episodes": 88,
+"genres": [
+"Drama"
+],
+"imdb_id": "tt4419214",
+"imdb_title": "Queen Sugar",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 60,
+"seasons": 7,
+"type": "tvSeries",
+"votes": 6196,
+"year": 2016
+},
+"b104": {
+"directors": [
+"Patrick Tatopoulos"
+],
+"genres": [
+"Action",
+"Fantasy",
+"Thriller"
+],
+"imdb_id": "tt0834001",
+"imdb_title": "Underworld: Rise of the Lycans",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 92,
+"type": "movie",
+"votes": 177255,
+"year": 2009
+},
+"b106": {
+"directors": [
+"Måns Mårlind",
+"Björn Stein"
+],
+"genres": [
+"Action",
+"Fantasy",
+"Thriller"
+],
+"imdb_id": "tt1496025",
+"imdb_title": "Underworld: Awakening",
+"match": "strong",
+"rating": 6.3,
+"runtime_minutes": 88,
+"type": "movie",
+"votes": 169405,
+"year": 2012
+},
+"b107": {
+"directors": [
+"Anna Foerster"
+],
+"genres": [
+"Action",
+"Fantasy",
+"Thriller"
+],
+"imdb_id": "tt3717252",
+"imdb_title": "Underworld: Blood Wars",
+"match": "strong",
+"rating": 5.8,
+"runtime_minutes": 91,
+"type": "movie",
+"votes": 87947,
+"year": 2016
+},
+"b109": {
+"directors": [
+"Michael Berry"
+],
+"genres": [
+"Drama",
+"Thriller",
+"Western"
+],
+"imdb_id": "tt2510028",
+"imdb_title": "Frontera",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 103,
+"type": "movie",
+"votes": 9050,
+"year": 2014
+},
+"b11": {
+"directors": [
+"Sam Hill",
+"Gary Fleder",
+"Omar Madha",
+"Carol Banker",
+"Julian Holmes",
+"Norberto Barba",
+"MJ Bassett",
+"Christine Moore",
+"Lin Oeding",
+"Stephen Surjik",
+"Thomas Vincent"
+],
+"episodes": 34,
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt9288030",
+"imdb_title": "Reacher",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 50,
+"seasons": 6,
+"type": "tvSeries",
+"votes": 331136,
+"year": 2022
+},
+"b110": {
+"directors": [
+"Juno John Lee",
+"Ed Tadem",
+"Melchior Zwyer",
+"David Dwooman Woo",
+"Micah Gunnell",
+"Mari Yang",
+"Jae-hong Kim"
+],
+"episodes": 16,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt11680642",
+"imdb_title": "Pantheon",
+"match": "strong",
+"rating": 8.5,
+"runtime_minutes": 41,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 24832,
+"year": 2022
+},
+"b112": {
+"directors": [
+"Jon Watts",
+"David Lowery",
+"Bryce Dallas Howard",
+"Daniel Kwan",
+"Daniel Scheinert",
+"Jake Schreier",
+"Lee Isaac Chung"
+],
+"episodes": 8,
+"genres": [
+"Action",
+"Adventure",
+"Sci-Fi"
+],
+"imdb_id": "tt20600980",
+"imdb_title": "Skeleton Crew",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 40,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 47345,
+"year": 2024
+},
+"b113": {
+"directors": [
+"Toby Haynes",
+"Ariel Kleiman",
+"Benjamin Caron",
+"Susanna White",
+"Janus Metz",
+"Alonso Ruizpalacios"
+],
+"episodes": 24,
+"genres": [
+"Adventure",
+"Drama",
+"Fantasy"
+],
+"imdb_id": "tt9253284",
+"imdb_title": "Andor",
+"match": "strong",
+"rating": 8.6,
+"runtime_minutes": 60,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 291584,
+"year": 2022
+},
+"b115": {
+"directors": [
+"Dave Filoni",
+"Jennifer Getzinger",
+"Steph Green",
+"Anders Engström",
+"Bryce Dallas Howard",
+"Rick Famuyiwa",
+"Geeta Vasant Patel",
+"Peter Ramsey"
+],
+"episodes": 16,
+"genres": [
+"Action",
+"Adventure",
+"Fantasy"
+],
+"imdb_id": "tt13622776",
+"imdb_title": "Ahsoka",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 50,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 146699,
+"year": 2023
+},
+"b117": {
+"directors": [
+"Abel Gongora",
+"Touma Kimura",
+"Takayoshi Nagatomo",
+"Takuya Fujikura",
+"Kenji Maeba",
+"Rushio Moriyama",
+"Tomohisa Shimoyama",
+"Akitoshi Yokoyama"
+],
+"episodes": 8,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt16969708",
+"imdb_title": "Scott Pilgrim Takes Off",
+"match": "strong",
+"rating": 7.7,
+"runtime_minutes": 28,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 24217,
+"year": 2023
+},
+"b119": {
+"directors": [
+"Jae H. Kim",
+"Shaunt Nigoghossian",
+"Joshua Covey",
+"Jae Woo Kim"
+],
+"episodes": 24,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt10009170",
+"imdb_title": "Blood of Zeus",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 30,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 29439,
+"year": 2020
+},
+"b121": {
+"directors": [
+"Johan Renck"
+],
+"episodes": 5,
+"genres": [
+"Drama",
+"History",
+"Thriller"
+],
+"imdb_id": "tt7366338",
+"imdb_title": "Chernobyl",
+"match": "strong",
+"rating": 9.3,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 1079046,
+"year": 2019
+},
+"b122": {
+"directors": [
+"John Hyams",
+"Abram Cox"
+],
+"episodes": 16,
+"genres": [
+"Action",
+"Drama",
+"Horror"
+],
+"imdb_id": "tt8923854",
+"imdb_title": "Black Summer",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 40,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 39274,
+"year": 2019
+},
+"b124": {
+"directors": [
+"Michael Mann"
+],
+"genres": [
+"Biography",
+"Drama",
+"History"
+],
+"imdb_id": "tt3758542",
+"imdb_title": "Ferrari",
+"match": "strong",
+"rating": 6.4,
+"runtime_minutes": 130,
+"type": "movie",
+"votes": 70021,
+"year": 2023
+},
+"b125": {
+"directors": [
+"Darren Aronofsky"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt0947798",
+"imdb_title": "Black Swan",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 108,
+"type": "movie",
+"votes": 902805,
+"year": 2010
+},
+"b126": {
+"directors": [
+"David Victori",
+"Víctor Cuadrado"
+],
+"episodes": 8,
+"genres": [
+"Thriller"
+],
+"imdb_id": "tt18988142",
+"imdb_title": "You Would Do It Too",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": null,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 1880,
+"year": 2023
+},
+"b127": {
+"directors": [
+"Andrew Tamandl",
+"Tim Divar",
+"David Hartman",
+"Jay Oliva",
+"Zack Snyder"
+],
+"episodes": 8,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt10625492",
+"imdb_title": "Twilight of the Gods",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 30,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 11782,
+"year": 2024
+},
+"b128": {
+"directors": [
+"Julie Olson",
+"Giselle Rosser",
+"Cassie Urban",
+"Willis Bulliner"
+],
+"episodes": 16,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt13930822",
+"imdb_title": "Tomb Raider: The Legend of Lara Croft",
+"match": "strong",
+"rating": 5.6,
+"runtime_minutes": 30,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 9353,
+"year": 2024
+},
+"b129": {
+"directors": [
+"Michael Showalter",
+"Francesca Gregorini",
+"Erica Watson"
+],
+"episodes": 8,
+"genres": [
+"Biography",
+"Drama"
+],
+"imdb_id": "tt10166622",
+"imdb_title": "The Dropout",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 50,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 47747,
+"year": 2022
+},
+"b13": {
+"directors": [
+"David Lowery"
+],
+"genres": [
+"Drama",
+"Music",
+"Thriller"
+],
+"imdb_id": "tt27200708",
+"imdb_title": "Mother Mary",
+"match": "strong",
+"rating": 5.4,
+"runtime_minutes": 111,
+"type": "movie",
+"votes": 12814,
+"year": 2026
+},
+"b130": {
+"directors": [
+"Julian Farino",
+"Alex Gabassi",
+"Lisa Gunning",
+"Kieron Hawkes"
+],
+"episodes": 12,
+"genres": [
+"Action",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt27995113",
+"imdb_title": "Black Doves",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 55,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 83973,
+"year": 2024
+},
+"b132": {
+"directors": [
+"Kevin Hoffer",
+"Yûta Yamazaki",
+"Yûsuke Kawakami",
+"Yoshihiro Hiramine",
+"Arifumi Imai",
+"Yôko Kikuchi",
+"Yûichirô Komuro",
+"Ayako Kurata",
+"Yasushi Tomoda",
+"Midori Yui"
+],
+"episodes": 25,
+"genres": [
+"Adventure",
+"Animation",
+"Comedy"
+],
+"imdb_id": "tt27187054",
+"imdb_title": "The Elusive Samurai",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 24,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 2237,
+"year": 2024
+},
+"b133": {
+"directors": [
+"Rian Johnson"
+],
+"genres": [
+"Comedy",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt8946378",
+"imdb_title": "Knives Out",
+"match": "strong",
+"rating": 7.9,
+"runtime_minutes": 130,
+"type": "movie",
+"votes": 898765,
+"year": 2019
+},
+"b135": {
+"directors": [
+"Peter Sohn"
+],
+"genres": [
+"Adventure",
+"Animation",
+"Comedy"
+],
+"imdb_id": "tt15789038",
+"imdb_title": "Elemental",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 101,
+"type": "movie",
+"votes": 171817,
+"year": 2023
+},
+"b137": {
+"directors": [
+"Jack Bender",
+"Alexandra La Roche",
+"Jeff Renfroe",
+"Brad Turner",
+"Jennifer Liao",
+"Bruce McDonald"
+],
+"episodes": 41,
+"genres": [
+"Drama",
+"Fantasy",
+"Horror"
+],
+"imdb_id": "tt9813792",
+"imdb_title": "From",
+"match": "strong",
+"rating": 7.7,
+"runtime_minutes": 52,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 217986,
+"year": 2022
+},
+"b138": {
+"directors": [
+"Peter Sollett",
+"Clark Johnson",
+"Edward Berger",
+"Eva Sørhaug",
+"Darren Grant",
+"Carrie Preston",
+"Rosemary Rodriguez",
+"Bryan Cranston"
+],
+"episodes": 20,
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt7440726",
+"imdb_title": "Your Honor",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 60,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 81233,
+"year": 2020
+},
+"b139": {
+"directors": [
+"Pierre Morel"
+],
+"genres": [
+"Action",
+"Adventure",
+"Crime"
+],
+"imdb_id": "tt20048582",
+"imdb_title": "Canary Black",
+"match": "strong",
+"rating": 5.4,
+"runtime_minutes": 101,
+"type": "movie",
+"votes": 14713,
+"year": 2024
+},
+"b14": {
+"directors": [
+"Celine Song"
+],
+"genres": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"imdb_id": "tt30253473",
+"imdb_title": "Materialists",
+"match": "strong",
+"rating": 6.2,
+"runtime_minutes": 116,
+"type": "movie",
+"votes": 110168,
+"year": 2025
+},
+"b140": {
+"directors": [
+"Rob Reiner"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt0104257",
+"imdb_title": "A Few Good Men",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 138,
+"type": "movie",
+"votes": 325439,
+"year": 1992
+},
+"b142": {
+"directors": [
+"Mamoru Hosoda",
+"Shin'ichirō Watanabe",
+"Hirotaka Endô",
+"Sayo Yamamoto",
+"Tsuyoshi Yoshimoto",
+"Kazuto Nakazawa",
+"Masato Miyoshi",
+"Akira Yoshimura",
+"Shintarô Inokawa",
+"Shûkô Murase",
+"Keiichi Sasajima",
+"Mitsutaka Noshitani",
+"Kei Tsunematsu"
+],
+"episodes": 26,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt0423731",
+"imdb_title": "Samurai Champloo",
+"match": "strong",
+"rating": 8.5,
+"runtime_minutes": 24,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 65698,
+"year": 2004
+},
+"b143": {
+"directors": [
+"Lucy Tcherniak",
+"Colin Bucksey",
+"Dearbhla Walsh",
+"Makoto Nagahisa"
+],
+"episodes": 10,
+"genres": [
+"Comedy",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt18070898",
+"imdb_title": "Sunny",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": null,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 11808,
+"year": 2024
+},
+"b144": {
+"directors": [
+"Yūzō Satō"
+],
+"episodes": 39,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt6591446",
+"imdb_title": "Marvel Future Avengers",
+"match": "strong",
+"rating": 5.7,
+"runtime_minutes": 24,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 509,
+"year": 2017
+},
+"b146": {
+"directors": [
+"Gareth Edwards"
+],
+"genres": [
+"Action",
+"Adventure",
+"Sci-Fi"
+],
+"imdb_id": "tt3748528",
+"imdb_title": "Rogue One: A Star Wars Story",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 133,
+"type": "movie",
+"votes": 770487,
+"year": 2016
+},
+"b147": {
+"directors": [
+"Ali Selim"
+],
+"episodes": 6,
+"genres": [
+"Action",
+"Adventure",
+"Mystery"
+],
+"imdb_id": "tt13157618",
+"imdb_title": "Secret Invasion",
+"match": "strong",
+"rating": 5.8,
+"runtime_minutes": 45,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 94633,
+"year": 2023
+},
+"b149": {
+"directors": [
+"Lawrence Lamont",
+"Amy Aniobi",
+"Sadé Clacken Joseph",
+"Ava Berkofsky",
+"Calmatic",
+"Kevin Bray",
+"Jay Ellis",
+"Christian Nolan Jones"
+],
+"episodes": 16,
+"genres": [
+"Comedy",
+"Music"
+],
+"imdb_id": "tt11212198",
+"imdb_title": "Rap Sh!t",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 30,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 2715,
+"year": 2022
+},
+"b15": {
+"directors": [
+"Halina Reijn"
+],
+"genres": [
+"Drama",
+"Romance",
+"Thriller"
+],
+"imdb_id": "tt30057084",
+"imdb_title": "Babygirl",
+"match": "strong",
+"rating": 5.7,
+"runtime_minutes": 114,
+"type": "movie",
+"votes": 85871,
+"year": 2024
+},
+"b151": {
+"directors": [
+"Josef Kubota Wladyka",
+"Alan Poul",
+"Hikari",
+"Takeshi Fukunaga",
+"Eva Sørhaug",
+"Michael Mann"
+],
+"episodes": 18,
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt2887954",
+"imdb_title": "Tokyo Vice",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 60,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 57456,
+"year": 2022
+},
+"b153": {
+"directors": [
+"Ami Canaan Mann",
+"Jennifer Phang",
+"Jeff Woolnough",
+"Alex Garcia Lopez",
+"Paul A. Edwards",
+"Peter Hoar",
+"Gina Prince-Bythewood",
+"Ry Russo-Young",
+"Wayne Che Yip",
+"Jessika Borsiczky",
+"Rachel Goldberg",
+"Matthew Hastings",
+"Philip John",
+"Joe Pokaski",
+"Amanda Row",
+"Lauren Wolkstein"
+],
+"episodes": 20,
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"imdb_id": "tt5614844",
+"imdb_title": "Cloak & Dagger",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 44,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 25105,
+"year": 2018
+},
+"b154": {
+"directors": [
+"Jun'ichi Wada"
+],
+"episodes": 25,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt25275610",
+"imdb_title": "High Card",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 24,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 707,
+"year": 2023
+},
+"b155": {
+"directors": [
+"Jamie Babbit",
+"John Hoffman",
+"Cherien Dabis",
+"Chris Koch",
+"Shari Springer Berman",
+"Robert Pulcini",
+"Jessica Yu",
+"Gillian Robespierre",
+"Don Scardino",
+"Chris Teague",
+"Jude Weng",
+"Adam Shankman"
+],
+"episodes": 61,
+"genres": [
+"Comedy",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt11691774",
+"imdb_title": "Only Murders in the Building",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 30,
+"seasons": 7,
+"type": "tvSeries",
+"votes": 209163,
+"year": 2021
+},
+"b157": {
+"directors": [
+"Tara Nicole Weyr",
+"Ernest Dickerson",
+"Anthony Hemingway",
+"Tim Andrew",
+"Clark Johnson",
+"Nina Lopez-Corrado",
+"Michael Nankin",
+"Julius Ramsay",
+"David Von Ancken",
+"Darren Grant",
+"Jessica Lowrey",
+"Patrick Lussier",
+"Jen McGowan",
+"Jaime Reynoso",
+"Gigi Saul Guerrero",
+"Christoph Schrewe"
+],
+"episodes": 20,
+"genres": [
+"Action",
+"Drama",
+"Horror"
+],
+"imdb_id": "tt6110648",
+"imdb_title": "The Purge",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 42,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 22295,
+"year": 2018
+},
+"b158": {
+"directors": [
+"Park Hoon-jung"
+],
+"episodes": 4,
+"genres": [
+"Action",
+"Drama",
+"Sci-Fi"
+],
+"imdb_id": "tt26009468",
+"imdb_title": "The Tyrant",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 1698,
+"year": 2024
+},
+"b159": {
+"directors": [
+"Helen Hunt"
+],
+"genres": [
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt1930463",
+"imdb_title": "Ride",
+"match": "weak",
+"rating": 5.7,
+"runtime_minutes": 93,
+"type": "movie",
+"votes": 4562,
+"year": 2014
+},
+"b162": {
+"directors": [
+"Marco Kreuzpaintner",
+"Haolu Wang"
+],
+"episodes": 8,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt18347622",
+"imdb_title": "Bodies",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 70818,
+"year": 2023
+},
+"b164": {
+"directors": [
+"Craig Gillespie"
+],
+"genres": [
+"Biography",
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt13957560",
+"imdb_title": "Dumb Money",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 105,
+"type": "movie",
+"votes": 65175,
+"year": 2023
+},
+"b165": {
+"directors": [
+"Phillip Noyce"
+],
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt6722400",
+"imdb_title": "Fast Charlie",
+"match": "strong",
+"rating": 6.0,
+"runtime_minutes": 90,
+"type": "movie",
+"votes": 31486,
+"year": 2023
+},
+"b168": {
+"directors": [
+"John Hillcoat"
+],
+"genres": [
+"Biography",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt1212450",
+"imdb_title": "Lawless",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 116,
+"type": "movie",
+"votes": 265366,
+"year": 2012
+},
+"b169": {
+"directors": [
+"Christina Alexandra Voros",
+"Damian Marcano"
+],
+"episodes": 8,
+"genres": [
+"Biography",
+"Drama",
+"Western"
+],
+"imdb_id": "tt15399640",
+"imdb_title": "Lawmen: Bass Reeves",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 45,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 16885,
+"year": 2023
+},
+"b17": {
+"directors": [
+"Paolo Sorrentino"
+],
+"genres": [
+"Drama",
+"Fantasy"
+],
+"imdb_id": "tt23853982",
+"imdb_title": "Parthenope",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 137,
+"type": "movie",
+"votes": 22402,
+"year": 2024
+},
+"b170": {
+"directors": [
+"Solvan Naim",
+"Mohammed Amer"
+],
+"episodes": 16,
+"genres": [
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt15875168",
+"imdb_title": "Mo",
+"match": "strong",
+"rating": 7.9,
+"runtime_minutes": 27,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 19843,
+"year": 2022
+},
+"b171": {
+"directors": [
+"Ridley Scott"
+],
+"genres": [
+"Action",
+"Adventure",
+"Biography"
+],
+"imdb_id": "tt13287846",
+"imdb_title": "Napoleon",
+"match": "strong",
+"rating": 6.3,
+"runtime_minutes": 158,
+"type": "movie",
+"votes": 193389,
+"year": 2023
+},
+"b173": {
+"directors": [
+"Thomas Vincent"
+],
+"genres": [
+"Action",
+"Comedy",
+"Romance"
+],
+"imdb_id": "tt12964320",
+"imdb_title": "Role Play",
+"match": "strong",
+"rating": 5.5,
+"runtime_minutes": 100,
+"type": "movie",
+"votes": 21275,
+"year": 2024
+},
+"b174": {
+"directors": [
+"Dario Argento"
+],
+"genres": [
+"Horror"
+],
+"imdb_id": "tt0076786",
+"imdb_title": "Suspiria",
+"match": "weak",
+"rating": 7.3,
+"runtime_minutes": 92,
+"type": "movie",
+"votes": 117927,
+"year": 1977
+},
+"b176": {
+"directors": [
+"Alex Graves",
+"Liza Johnson",
+"Tucker Gates",
+"Andrew Bernstein",
+"Simon Cellan Jones"
+],
+"episodes": 31,
+"genres": [
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt17491088",
+"imdb_title": "The Diplomat",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 50,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 110647,
+"year": 2023
+},
+"b177": {
+"directors": [
+"Nia DaCosta"
+],
+"genres": [
+"Action",
+"Adventure",
+"Sci-Fi"
+],
+"imdb_id": "tt10676048",
+"imdb_title": "The Marvels",
+"match": "strong",
+"rating": 5.4,
+"runtime_minutes": 105,
+"type": "movie",
+"votes": 175063,
+"year": 2023
+},
+"b178": {
+"directors": [
+"Michael Fimognari",
+"Mike Flanagan"
+],
+"episodes": 8,
+"genres": [
+"Drama",
+"Horror",
+"Mystery"
+],
+"imdb_id": "tt15567174",
+"imdb_title": "The Fall of the House of Usher",
+"match": "strong",
+"rating": 7.9,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 141142,
+"year": 2023
+},
+"b179": {
+"directors": [
+"Mary Harron"
+],
+"genres": [
+"Crime",
+"Drama",
+"Horror"
+],
+"imdb_id": "tt0144084",
+"imdb_title": "American Psycho",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 102,
+"type": "movie",
+"votes": 866868,
+"year": 2000
+},
+"b18": {
+"directors": [
+"David Michôd"
+],
+"genres": [
+"Biography",
+"Drama",
+"History"
+],
+"imdb_id": "tt32323252",
+"imdb_title": "Christy",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 135,
+"type": "movie",
+"votes": 19952,
+"year": 2025
+},
+"b181": {
+"directors": [
+"Tetsuaki Watanabe"
+],
+"episodes": 38,
+"genres": [
+"Animation",
+"Sport",
+"Thriller"
+],
+"imdb_id": "tt15222080",
+"imdb_title": "Blue Lock",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 22,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 35938,
+"year": 2022
+},
+"b182": {
+"directors": [
+"Lesean Thomas"
+],
+"episodes": 12,
+"genres": [
+"Animation",
+"Fantasy"
+],
+"imdb_id": "tt5066664",
+"imdb_title": "Cannon Busters",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": null,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 1559,
+"year": 2019
+},
+"b185": {
+"directors": [
+"Ludovic Bernard",
+"Hugo Gélin",
+"Louis Leterrier",
+"Xavier Gens",
+"Daniel Grou",
+"Everardo Gout",
+"Edouard Salier",
+"Marcela Said"
+],
+"episodes": 25,
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt2531336",
+"imdb_title": "Lupin",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 45,
+"seasons": 4,
+"type": "tvSeries",
+"votes": 167221,
+"year": 2021
+},
+"b186": {
+"directors": [
+"Hideaki Anno",
+"Kazuya Tsurumaki",
+"Hiroyuki Ishidô",
+"Masayuki",
+"Tensai Okamura",
+"Tsuyoshi Kaga",
+"Keiichi Sugiyama",
+"Masahiko Ôtsuka",
+"Seiji Mizushima",
+"Tetsuya Watanabe",
+"Ken Andô",
+"Naoyasu Habu",
+"Shôichi Masuo",
+"Akira Takamura",
+"Minoru Ôhara"
+],
+"episodes": 26,
+"genres": [
+"Action",
+"Animation",
+"Drama"
+],
+"imdb_id": "tt0112159",
+"imdb_title": "Neon Genesis Evangelion",
+"match": "strong",
+"rating": 8.5,
+"runtime_minutes": 24,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 117466,
+"year": 1995
+},
+"b187": {
+"directors": [
+"John Woo"
+],
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt15799866",
+"imdb_title": "Silent Night",
+"match": "weak",
+"rating": 5.3,
+"runtime_minutes": 104,
+"type": "movie",
+"votes": 28921,
+"year": 2023
+},
+"b189": {
+"directors": [
+"Andrea Berloff"
+],
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt5822564",
+"imdb_title": "The Kitchen",
+"match": "weak",
+"rating": 5.6,
+"runtime_minutes": 102,
+"type": "movie",
+"votes": 24637,
+"year": 2019
+},
+"b19": {
+"directors": [
+"Emerald Fennell"
+],
+"genres": [
+"Drama",
+"Romance"
+],
+"imdb_id": "tt32897959",
+"imdb_title": "Wuthering Heights",
+"match": "weak",
+"rating": 6.1,
+"runtime_minutes": 136,
+"type": "movie",
+"votes": 97934,
+"year": 2026
+},
+"b190": {
+"directors": [
+"Lisa Cholodenko",
+"Michael Dinner",
+"Susannah Grant"
+],
+"episodes": 8,
+"genres": [
+"Crime",
+"Drama"
+],
+"imdb_id": "tt7909970",
+"imdb_title": "Unbelievable",
+"match": "strong",
+"rating": 8.3,
+"runtime_minutes": 48,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 140853,
+"year": 2019
+},
+"b192": {
+"directors": [
+"Silver Tree",
+"Marcos Siega",
+"John Scott",
+"Harry Jierjian",
+"Lee Toland Krieger",
+"Pete Chatmon",
+"Penn Badgley",
+"Rachel Leiterman",
+"Marta Cunningham",
+"Kellie Cyrus",
+"Erin Feeley",
+"Victoria Mahoney",
+"Martha Mitchell",
+"DeMane Davis",
+"Shannon Kohli",
+"Meera Menon",
+"Cherie Nowlan",
+"Kevin Rodney Sullivan",
+"Sasha Alexander",
+"Shamim Sarif",
+"Maggie Carey",
+"Gaby Dellal",
+"Erica Dunton",
+"Cheryl Dunye",
+"So Yong Kim"
+],
+"episodes": 50,
+"genres": [
+"Crime",
+"Drama",
+"Romance"
+],
+"imdb_id": "tt7335184",
+"imdb_title": "You",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 45,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 379404,
+"year": 2018
+},
+"b193": {
+"directors": [
+"Christopher Nolan"
+],
+"genres": [
+"Biography",
+"Drama",
+"History"
+],
+"imdb_id": "tt15398776",
+"imdb_title": "Oppenheimer",
+"match": "strong",
+"rating": 8.2,
+"runtime_minutes": 180,
+"type": "movie",
+"votes": 1115857,
+"year": 2023
+},
+"b194": {
+"directors": [
+"Matt Peters",
+"Christina Sotta",
+"Christopher Berkeley"
+],
+"episodes": 20,
+"genres": [
+"Action",
+"Animation",
+"Crime"
+],
+"imdb_id": "tt14681596",
+"imdb_title": "Batman: Caped Crusader",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 25,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 19478,
+"year": 2024
+},
+"b196": {
+"directors": [
+"Vivienne Medrano"
+],
+"episodes": 29,
+"genres": [
+"Animation",
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt7216636",
+"imdb_title": "Hazbin Hotel",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 32,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 39143,
+"year": 2019
+},
+"b197": {
+"directors": [
+"Adamma Ebo",
+"Ibra Ake",
+"Donald Glover",
+"Stephen Glover"
+],
+"episodes": 7,
+"genres": [
+"Comedy",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt14961048",
+"imdb_title": "Swarm",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 34,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 17925,
+"year": 2023
+},
+"b198": {
+"directors": [
+"Eagle Egilsson",
+"Rachel Morrison",
+"Michael Offer",
+"David Rodriguez",
+"Radium Cheung",
+"Rebecca Perry Cutter",
+"Monica Raymund",
+"Antonio Negret",
+"Brandon Sonnier",
+"Laura Belsey",
+"Jason Hellmann"
+],
+"episodes": 25,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt7718110",
+"imdb_title": "Hightown",
+"match": "strong",
+"rating": 6.9,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 10217,
+"year": 2020
+},
+"b199": {
+"directors": [
+"Hayao Miyazaki"
+],
+"genres": [
+"Adventure",
+"Animation",
+"Drama"
+],
+"imdb_id": "tt6587046",
+"imdb_title": "The Boy and the Heron",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 124,
+"type": "movie",
+"votes": 153200,
+"year": 2023
+},
+"b2": {
+"directors": [
+"Darius Marder"
+],
+"genres": [
+"Drama",
+"Music"
+],
+"imdb_id": "tt5363618",
+"imdb_title": "Sound of Metal",
+"match": "strong",
+"rating": 7.7,
+"runtime_minutes": 120,
+"type": "movie",
+"votes": 190821,
+"year": 2019
+},
+"b20": {
+"directors": [
+"Jeremy Podeswa",
+"Helen Shaver",
+"Hiro Murai",
+"Lucy Tcherniak"
+],
+"episodes": 10,
+"genres": [
+"Adventure",
+"Drama",
+"Fantasy"
+],
+"imdb_id": "tt10574236",
+"imdb_title": "Station Eleven",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 51,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 45478,
+"year": 2021
+},
+"b200": {
+"directors": [
+"Gabe Polsky"
+],
+"genres": [
+"Adventure",
+"Drama",
+"Western"
+],
+"imdb_id": "tt1462759",
+"imdb_title": "Butcher's Crossing",
+"match": "strong",
+"rating": 5.6,
+"runtime_minutes": 105,
+"type": "movie",
+"votes": 7946,
+"year": 2022
+},
+"b201": {
+"directors": [
+"Matt Bettinelli-Olpin",
+"Tyler Gillett"
+],
+"genres": [
+"Action",
+"Comedy",
+"Crime"
+],
+"imdb_id": "tt27489557",
+"imdb_title": "Abigail",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 109,
+"type": "movie",
+"votes": 126098,
+"year": 2024
+},
+"b202": {
+"directors": [
+"James Gray"
+],
+"genres": [
+"Adventure",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt2935510",
+"imdb_title": "Ad Astra",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 123,
+"type": "movie",
+"votes": 287295,
+"year": 2019
+},
+"b204": {
+"directors": [
+"Justine Triet"
+],
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt17009710",
+"imdb_title": "Anatomy of a Fall",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 151,
+"type": "movie",
+"votes": 240931,
+"year": 2023
+},
+"b205": {
+"directors": [
+"Seiji Kishi",
+"Ryota Ito"
+],
+"episodes": 50,
+"genres": [
+"Action",
+"Animation",
+"Comedy"
+],
+"imdb_id": "tt3837246",
+"imdb_title": "Assassination Classroom",
+"match": "strong",
+"rating": 7.9,
+"runtime_minutes": 23,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 30800,
+"year": 2013
+},
+"b207": {
+"directors": [
+"Weronika Tofilska",
+"Josephine Bornebusch"
+],
+"episodes": 7,
+"genres": [
+"Biography",
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt13649112",
+"imdb_title": "Baby Reindeer",
+"match": "strong",
+"rating": 7.7,
+"runtime_minutes": 30,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 199114,
+"year": 2024
+},
+"b208": {
+"directors": [
+"Toby Haynes",
+"Owen Harris",
+"Carl Tibbetts",
+"James Hawes",
+"David Slade",
+"Ally Pankiw",
+"Otto Bathurst",
+"Euros Lyn",
+"Brian Welsh",
+"Bryn Higgins",
+"Dan Trachtenberg",
+"Jakob Verbruggen",
+"James Watkins",
+"Joe Wright",
+"Jodie Foster",
+"John Hillcoat",
+"Colm McCarthy",
+"Timothy Van Patten",
+"Anne Sewitsky",
+"Uta Briesewitz",
+"John Crowley",
+"Sam Miller",
+"Christopher Barrett",
+"Luke Taylor",
+"Haolu Wang"
+],
+"episodes": 34,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt2085059",
+"imdb_title": "Black Mirror",
+"match": "strong",
+"rating": 8.7,
+"runtime_minutes": 60,
+"seasons": 8,
+"type": "tvSeries",
+"votes": 755670,
+"year": 2011
+},
+"b209": {
+"directors": [
+"Asif Akbar"
+],
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt10993078",
+"imdb_title": "Boneyard",
+"match": "strong",
+"rating": 4.2,
+"runtime_minutes": 96,
+"type": "movie",
+"votes": 6791,
+"year": 2024
+},
+"b21": {
+"directors": [
+"Deepa Mehta",
+"Tze Chun",
+"Stephen Dunn",
+"Aurora Guerrero",
+"Sian Heder",
+"Bharat Nalluri",
+"Chioke Nassor",
+"Nima Nourizadeh",
+"Aron Gaudet",
+"Sunu Gonera",
+"Tara Miele",
+"Diane Paragas",
+"Gita Pullapilly",
+"Patricia Riggen",
+"Tinge",
+"Darya Zhuk"
+],
+"episodes": 16,
+"genres": [
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt8000674",
+"imdb_title": "Little America",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": null,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 4340,
+"year": 2020
+},
+"b210": {
+"directors": [
+"Ethan Coen",
+"Joel Coen"
+],
+"genres": [
+"Comedy",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt0887883",
+"imdb_title": "Burn After Reading",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 96,
+"type": "movie",
+"votes": 382563,
+"year": 2008
+},
+"b211": {
+"directors": [
+"Robert Rodriguez"
+],
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt0112851",
+"imdb_title": "Desperado",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 104,
+"type": "movie",
+"votes": 212159,
+"year": 1995
+},
+"b213": {
+"directors": [
+"Takashi Yamazaki"
+],
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"imdb_id": "tt23289160",
+"imdb_title": "Godzilla Minus One",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 124,
+"type": "movie",
+"votes": 243781,
+"year": 2023
+},
+"b215": {
+"directors": [
+"Max Winkler",
+"Alexis Martin Woodall",
+"Elegance Bratton",
+"Ryan Murphy"
+],
+"episodes": 10,
+"genres": [
+"Crime",
+"Drama",
+"Horror"
+],
+"imdb_id": "tt31458276",
+"imdb_title": "Grotesquerie",
+"match": "strong",
+"rating": 6.1,
+"runtime_minutes": 50,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 12358,
+"year": 2024
+},
+"b216": {
+"directors": [
+"Dimitri Logothetis"
+],
+"genres": [
+"Action",
+"Adventure",
+"Thriller"
+],
+"imdb_id": "tt12598606",
+"imdb_title": "Gunner",
+"match": "strong",
+"rating": 3.2,
+"runtime_minutes": 106,
+"type": "movie",
+"votes": 3733,
+"year": 2024
+},
+"b217": {
+"directors": [
+"Hiroyuki Imaishi",
+"Masahiko Ôtsuka",
+"Katsuichi Nakayama",
+"Hiroshi Kurimoto",
+"Shôji Saeki",
+"Yasuhiro Geshi",
+"Hiroshi Ikehata",
+"Hiroshi Iketomi",
+"Shin Itagaki",
+"Tarô Iwasaki",
+"Ryûichi Kimura",
+"Osamu Kobayashi",
+"Ayumu Kotake",
+"Takayoshi Morimiya",
+"Toshiya Shinohara",
+"Seung Hui Son",
+"Hiroaki Tomita",
+"Hiroyuki Yamaga",
+"Yorifusa Yamaguchi",
+"Akitoshi Yokoyama",
+"Tôru Yoshida"
+],
+"episodes": 28,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt0948103",
+"imdb_title": "Gurren Lagann",
+"match": "strong",
+"rating": 8.3,
+"runtime_minutes": 24,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 28403,
+"year": 2007
+},
+"b218": {
+"directors": [
+"David Frankel",
+"Ellen Kuras",
+"Nzingha Stewart",
+"Tom Verica",
+"Daisy von Scherler Mayer"
+],
+"episodes": 9,
+"genres": [
+"Biography",
+"Drama"
+],
+"imdb_id": "tt8740976",
+"imdb_title": "Inventing Anna",
+"match": "strong",
+"rating": 6.9,
+"runtime_minutes": 65,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 92367,
+"year": 2022
+},
+"b219": {
+"directors": [
+"Shunsuke Tada",
+"Yoshiaki Kyôgoku",
+"Kôji Komurakata",
+"Kenichi Matsuzawa",
+"Takatoshi Suzuki",
+"Yûsuke Sunouchi",
+"Yukina Hiiro",
+"Naotaka Hayashi",
+"Yoshiyuki Ichihashi",
+"Toshiharu Kudô",
+"Ken'ichirô Komaya",
+"Kanta Kamei",
+"Izumi Seguchi",
+"Yutaka Hirata",
+"Shintarô Itoga",
+"Makoto Aitsu",
+"Takayuki Hamana",
+"Shigetaka Ikeda",
+"Itsuki Imazaki",
+"Takao Kato",
+"Yasuhiro Minami",
+"Hazuki Mizumoto",
+"Masahiro Mukai",
+"Toshiya Niidome",
+"Kumiko Habara",
+"Tsuyoshi Nagasawa",
+"Yoshinori Odaka"
+],
+"episodes": 78,
+"genres": [
+"Animation",
+"Comedy",
+"Sport"
+],
+"imdb_id": "tt2348803",
+"imdb_title": "Kuroko's Basketball",
+"match": "strong",
+"rating": 8.2,
+"runtime_minutes": 24,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 17125,
+"year": 2012
+},
+"b22": {
+"directors": [
+"Stephen Sommers"
+],
+"genres": [
+"Action",
+"Adventure",
+"Fantasy"
+],
+"imdb_id": "tt0120616",
+"imdb_title": "The Mummy",
+"match": "weak",
+"rating": 7.1,
+"runtime_minutes": 124,
+"type": "movie",
+"votes": 513156,
+"year": 1999
+},
+"b221": {
+"directors": [
+"Jack Bender",
+"Stephen Williams",
+"Paul A. Edwards",
+"Tucker Gates",
+"Eric Laneuville",
+"Greg Yaitanes",
+"Bobby Roth",
+"Kevin Hooks",
+"J.J. Abrams",
+"Daniel Attias",
+"Rod Holcomb",
+"Karen Gaviola",
+"Stephen Semel",
+"Marita Grabiak",
+"Michael Zinberg",
+"Adam Davidson",
+"David Grossman",
+"Robert Mandel",
+"Alan Taylor",
+"Matt Earl Beesley",
+"Roxann Dawson",
+"Deran Sarafian",
+"Paris Barclay",
+"Frederick E.O. Toye",
+"Mark J. Goldman",
+"Mario Van Peebles"
+],
+"episodes": 121,
+"genres": [
+"Adventure",
+"Drama",
+"Fantasy"
+],
+"imdb_id": "tt0411008",
+"imdb_title": "Lost",
+"match": "strong",
+"rating": 8.3,
+"runtime_minutes": 45,
+"seasons": 6,
+"type": "tvSeries",
+"votes": 687006,
+"year": 2004
+},
+"b223": {
+"directors": [
+"Shane Dax Taylor"
+],
+"genres": [
+"Action",
+"War"
+],
+"imdb_id": "tt29685033",
+"imdb_title": "Murder Company",
+"match": "strong",
+"rating": 3.7,
+"runtime_minutes": 86,
+"type": "movie",
+"votes": 1862,
+"year": 2024
+},
+"b224": {
+"directors": [
+"Jason Bateman",
+"Alik Sakharov",
+"Andrew Bernstein",
+"Amanda Marsalis",
+"Ellen Kuras",
+"Daniel Sackheim",
+"Ben Semanoff",
+"Phil Abraham",
+"Cherien Dabis",
+"Robin Wright",
+"Melissa Hickey",
+"Laura Linney"
+],
+"episodes": 44,
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt5071412",
+"imdb_title": "Ozark",
+"match": "strong",
+"rating": 8.4,
+"runtime_minutes": 60,
+"seasons": 4,
+"type": "tvSeries",
+"votes": 403514,
+"year": 2017
+},
+"b225": {
+"directors": [
+"Tim Burton"
+],
+"genres": [
+"Action",
+"Adventure",
+"Sci-Fi"
+],
+"imdb_id": "tt0133152",
+"imdb_title": "Planet of the Apes",
+"match": "weak",
+"rating": 5.7,
+"runtime_minutes": 120,
+"type": "movie",
+"votes": 244110,
+"year": 2001
+},
+"b226": {
+"directors": [
+"Anton Cropper",
+"Pete Chatmon",
+"Carl Seaton",
+"Julie Dash",
+"Numa Perrier",
+"Amy Aniobi",
+"Jade Holmes Christian",
+"Terri J. Vaughn",
+"Neema Barnette",
+"Darren Grant",
+"Kerry Washington",
+"Sylvain White",
+"Rob Hardy",
+"Maurice Marable",
+"Geary McLeod",
+"Crystle Roberson Dorsey",
+"Nijla Mumin",
+"Cierra Glaude",
+"Stacey Muhammad",
+"Ryan Richmond"
+],
+"episodes": 40,
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt11231226",
+"imdb_title": "Reasonable Doubt",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 53,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 4639,
+"year": 2022
+},
+"b228": {
+"directors": [
+"John Woo"
+],
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"imdb_id": "tt0425637",
+"imdb_title": "Red Cliff",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 148,
+"type": "movie",
+"votes": 50847,
+"year": 2008
+},
+"b23": {
+"directors": [
+"John Patton Ford"
+],
+"genres": [
+"Comedy",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt4357198",
+"imdb_title": "How to Make a Killing",
+"match": "strong",
+"rating": 6.4,
+"runtime_minutes": 105,
+"type": "movie",
+"votes": 50257,
+"year": 2026
+},
+"b230": {
+"directors": [
+"Daina Reid",
+"Michelle MacLaren",
+"Elisabeth Moss"
+],
+"episodes": 8,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt2953250",
+"imdb_title": "Shining Girls",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 54,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 25224,
+"year": 2022
+},
+"b231": {
+"directors": [
+"Josephine Decker"
+],
+"genres": [
+"Biography",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt8430598",
+"imdb_title": "Shirley",
+"match": "weak",
+"rating": 6.1,
+"runtime_minutes": 107,
+"type": "movie",
+"votes": 14485,
+"year": 2020
+},
+"b232": {
+"directors": [
+"Mark Mylod",
+"Andrij Parekh",
+"Shari Springer Berman",
+"Robert Pulcini",
+"Lorene Scafaria",
+"Adam Arkin",
+"Becky Martin",
+"Kevin Bray",
+"Miguel Arteta",
+"S.J. Clarkson",
+"Adam McKay",
+"Matt Shakman",
+"Cathy Yan"
+],
+"episodes": 39,
+"genres": [
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt7660850",
+"imdb_title": "Succession",
+"match": "strong",
+"rating": 8.8,
+"runtime_minutes": 60,
+"seasons": 4,
+"type": "tvSeries",
+"votes": 374252,
+"year": 2018
+},
+"b233": {
+"directors": [
+"Mamoru Hosoda"
+],
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt1474276",
+"imdb_title": "Summer Wars",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 114,
+"type": "movie",
+"votes": 34780,
+"year": 2009
+},
+"b234": {
+"directors": [
+"Ella Jones"
+],
+"episodes": 12,
+"genres": [
+"Comedy",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt11218290",
+"imdb_title": "Sweetpea",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 45,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 24005,
+"year": 2024
+},
+"b235": {
+"directors": [
+"Spenser Cohen",
+"Anna Halberg"
+],
+"genres": [
+"Horror",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt14088510",
+"imdb_title": "Tarot",
+"match": "strong",
+"rating": 4.8,
+"runtime_minutes": 92,
+"type": "movie",
+"votes": 41890,
+"year": 2024
+},
+"b236": {
+"directors": [
+"Susanne Bier"
+],
+"episodes": 7,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt11514868",
+"imdb_title": "The Perfect Couple",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 60,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 74912,
+"year": 2024
+},
+"b237": {
+"directors": [
+"Bryan Bertino"
+],
+"genres": [
+"Horror",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt0482606",
+"imdb_title": "The Strangers",
+"match": "strong",
+"rating": 6.1,
+"runtime_minutes": 86,
+"type": "movie",
+"votes": 160484,
+"year": 2008
+},
+"b238": {
+"directors": [
+"Park Chan-wook",
+"Marc Munden",
+"Fernando Meirelles"
+],
+"episodes": 7,
+"genres": [
+"Comedy",
+"Drama",
+"History"
+],
+"imdb_id": "tt14404618",
+"imdb_title": "The Sympathizer",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 9936,
+"year": 2024
+},
+"b239": {
+"directors": [
+"Louise Friedberg",
+"So Yong Kim",
+"Cate Shortland",
+"Lisa Brühlmann",
+"Ekwa Msangi",
+"Nathalie Álvarez Mesén"
+],
+"episodes": 10,
+"genres": [
+"Drama"
+],
+"imdb_id": "tt10732048",
+"imdb_title": "Three Women",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 2829,
+"year": 2023
+},
+"b24": {
+"directors": [
+"Kirill Sokolov"
+],
+"genres": [
+"Action",
+"Comedy",
+"Horror"
+],
+"imdb_id": "tt31728330",
+"imdb_title": "They Will Kill You",
+"match": "strong",
+"rating": 6.3,
+"runtime_minutes": 94,
+"type": "movie",
+"votes": 58056,
+"year": 2026
+},
+"b240": {
+"directors": [
+"Kevin Phillips",
+"Quinn Shephard",
+"Catherine Hardwicke",
+"Nimisha Mukerji",
+"Geeta Vasant Patel",
+"Dinh Thai"
+],
+"episodes": 8,
+"genres": [
+"Biography",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt1640719",
+"imdb_title": "Under the Bridge",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 47,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 22751,
+"year": 2024
+},
+"b241": {
+"directors": [
+"Higuchinsky"
+],
+"genres": [
+"Drama",
+"Fantasy",
+"Horror"
+],
+"imdb_id": "tt0244870",
+"imdb_title": "Uzumaki",
+"match": "weak",
+"rating": 6.0,
+"runtime_minutes": 90,
+"type": "movie",
+"votes": 10202,
+"year": 2000
+},
+"b243": {
+"directors": [
+"Ava DuVernay"
+],
+"episodes": 4,
+"genres": [
+"Biography",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt7137906",
+"imdb_title": "When They See Us",
+"match": "strong",
+"rating": 8.8,
+"runtime_minutes": 75,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 163367,
+"year": 2019
+},
+"b245": {
+"directors": [
+"Jack Cox",
+"Mitsuru Hongô"
+],
+"episodes": 99,
+"genres": [
+"Action",
+"Animation",
+"Sci-Fi"
+],
+"imdb_id": "tt3950102",
+"imdb_title": "World Trigger",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 24,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 1718,
+"year": 2014
+},
+"b249": {
+"directors": [
+"Bridget Savage Cole",
+"Danielle Krudy"
+],
+"genres": [
+"Drama",
+"Horror",
+"Thriller"
+],
+"imdb_id": "tt21830836",
+"imdb_title": "House of Spoils",
+"match": "strong",
+"rating": 5.1,
+"runtime_minutes": 101,
+"type": "movie",
+"votes": 4684,
+"year": 2024
+},
+"b25": {
+"directors": [
+"Chase Conley",
+"Emi Yonemura",
+"Jake Castorena"
+],
+"episodes": 21,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt16026746",
+"imdb_title": "X-Men '97",
+"match": "strong",
+"rating": 8.7,
+"runtime_minutes": 22,
+"seasons": 4,
+"type": "tvSeries",
+"votes": 61541,
+"year": 2024
+},
+"b250": {
+"directors": [
+"Hugo Blick"
+],
+"episodes": 6,
+"genres": [
+"Drama",
+"Western"
+],
+"imdb_id": "tt11771270",
+"imdb_title": "The English",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 51,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 34244,
+"year": 2022
+},
+"b251": {
+"directors": [
+"Guy Ferland",
+"Kevin Dowling",
+"Craig Zisk",
+"Jim McKay",
+"Joe Chappelle",
+"Allen Coulter",
+"Ben Semanoff",
+"Lodge Kerrigan",
+"Joshua Marston",
+"David Semel",
+"Aron Gaudet",
+"Gita Pullapilly",
+"Ben Richardson"
+],
+"episodes": 40,
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt16358384",
+"imdb_title": "Tulsa King",
+"match": "strong",
+"rating": 7.9,
+"runtime_minutes": 40,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 125787,
+"year": 2022
+},
+"b252": {
+"directors": [
+"Ben Affleck"
+],
+"genres": [
+"Drama",
+"Sport"
+],
+"imdb_id": "tt16419074",
+"imdb_title": "Air",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 111,
+"type": "movie",
+"votes": 201236,
+"year": 2023
+},
+"b253": {
+"directors": [
+"Joseph Cedar",
+"Oliver Hirschbiegel",
+"Michelle MacLaren"
+],
+"episodes": 8,
+"genres": [
+"Sci-Fi",
+"Thriller"
+],
+"imdb_id": "tt19395018",
+"imdb_title": "Constellation",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 53,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 22702,
+"year": 2024
+},
+"b254": {
+"directors": [
+"Amber Templemore",
+"Michael Dinner",
+"Aric Avelino",
+"Adam Bernstein",
+"Morten Tyldum",
+"Bertie Ellwood",
+"David Semel",
+"Alrick Riley"
+],
+"episodes": 40,
+"genres": [
+"Adventure",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt14688458",
+"imdb_title": "Silo",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 49,
+"seasons": 4,
+"type": "tvSeries",
+"votes": 256854,
+"year": 2023
+},
+"b255": {
+"directors": [
+"Roxann Dawson",
+"Alex Graves",
+"David S. Goyer",
+"Christopher J. Byrne",
+"Jennifer Phang",
+"Mark Tonderai",
+"Tim Southam",
+"Andrew Bernstein",
+"Rupert Sanders"
+],
+"episodes": 40,
+"genres": [
+"Drama",
+"Sci-Fi"
+],
+"imdb_id": "tt0804484",
+"imdb_title": "Foundation",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 60,
+"seasons": 4,
+"type": "tvSeries",
+"votes": 130779,
+"year": 2021
+},
+"b256": {
+"directors": [
+"Helen Shaver",
+"Julia Ducournau",
+"Todd A. Kessler",
+"Jeremy Podeswa"
+],
+"episodes": 10,
+"genres": [
+"Biography",
+"Drama",
+"History"
+],
+"imdb_id": "tt18177528",
+"imdb_title": "The New Look",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": null,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 9715,
+"year": 2024
+},
+"b257": {
+"directors": [
+"Shaun James Grant",
+"Jim Loach",
+"Joelle Mae David",
+"Ben A. Williams"
+],
+"episodes": 16,
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt21088136",
+"imdb_title": "Criminal Record",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 50,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 16291,
+"year": 2024
+},
+"b258": {
+"directors": [
+"Brady Corbet",
+"Mona Fastvold",
+"Kornél Mundruczó",
+"Alan Taylor"
+],
+"episodes": 10,
+"genres": [
+"Biography",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt14417718",
+"imdb_title": "The Crowded Room",
+"match": "strong",
+"rating": 7.7,
+"runtime_minutes": 47,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 47090,
+"year": 2023
+},
+"b259": {
+"directors": [
+"Ishana Shyamalan",
+"Nimród Antal",
+"M. Night Shyamalan",
+"Dylan Holmes Williams",
+"Logan George",
+"Celine Held",
+"Alexis Ostrander",
+"Daniel Sackheim",
+"Lisa Brühlmann",
+"Julia Ducournau",
+"Isabella Eklöf",
+"Severin Fiala",
+"Veronika Franz",
+"Kitty Green",
+"Carlo Mirabella-Davis",
+"John Dahl"
+],
+"episodes": 40,
+"genres": [
+"Drama",
+"Horror",
+"Mystery"
+],
+"imdb_id": "tt8068860",
+"imdb_title": "Servant",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 30,
+"seasons": 4,
+"type": "tvSeries",
+"votes": 54785,
+"year": 2019
+},
+"b26": {
+"directors": [
+"John Carney",
+"Tom Hall",
+"Sharon Horgan",
+"Emmy Rossum",
+"John Crowley",
+"Marta Cunningham",
+"Logan George",
+"Celine Held",
+"Jesse Peretz",
+"Andrew Rannells"
+],
+"episodes": 16,
+"genres": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"imdb_id": "tt8543390",
+"imdb_title": "Modern Love",
+"match": "strong",
+"rating": 7.9,
+"runtime_minutes": 30,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 41185,
+"year": 2019
+},
+"b260": {
+"directors": [
+"Clio Barnard"
+],
+"episodes": 6,
+"genres": [
+"Drama",
+"Fantasy",
+"Mystery"
+],
+"imdb_id": "tt12976224",
+"imdb_title": "The Essex Serpent",
+"match": "strong",
+"rating": 6.3,
+"runtime_minutes": 48,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 9025,
+"year": 2022
+},
+"b261": {
+"directors": [
+"J.C. Chandor"
+],
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt2937898",
+"imdb_title": "A Most Violent Year",
+"match": "strong",
+"rating": 6.9,
+"runtime_minutes": 125,
+"type": "movie",
+"votes": 82829,
+"year": 2014
+},
+"b262": {
+"directors": [
+"Johnny Allan",
+"Shaun James Grant",
+"Isabelle Sieb",
+"Tom Moran"
+],
+"episodes": 16,
+"genres": [
+"Drama",
+"Mystery",
+"Sci-Fi"
+],
+"imdb_id": "tt14379784",
+"imdb_title": "The Devil's Hour",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 34997,
+"year": 2022
+},
+"b263": {
+"directors": [
+"Jesús Colmenar",
+"Alex Rodrigo",
+"Koldo Serra",
+"Alejandro Bazzano",
+"Javier Quintas",
+"Miguel Ángel Vivas",
+"Albert Pintó"
+],
+"episodes": 41,
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt6468322",
+"imdb_title": "Money Heist",
+"match": "strong",
+"rating": 8.2,
+"runtime_minutes": 60,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 624716,
+"year": 2017
+},
+"b264": {
+"directors": [
+"Philip Martin",
+"Juan José Campanella",
+"Shari Springer Berman",
+"Sara Colangelo",
+"Jessica Lowrey",
+"Victoria Mahoney",
+"Robert Pulcini"
+],
+"episodes": 8,
+"genres": [
+"Adventure",
+"Drama",
+"Fantasy"
+],
+"imdb_id": "tt13361448",
+"imdb_title": "Night Sky",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 55,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 27196,
+"year": 2022
+},
+"b265": {
+"directors": [
+"David Weil",
+"Sam Taylor-Johnson",
+"Zach Braff",
+"Tiffany Johnson"
+],
+"episodes": 7,
+"genres": [
+"Drama",
+"Fantasy",
+"Sci-Fi"
+],
+"imdb_id": "tt13356646",
+"imdb_title": "Solos",
+"match": "strong",
+"rating": 6.0,
+"runtime_minutes": 26,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 6432,
+"year": 2021
+},
+"b266": {
+"directors": [
+"Ed Lilly",
+"Tyne Rafaeli",
+"Sam Boyd",
+"Erin Feeley",
+"Isabel Sandoval",
+"Daniel Attias",
+"Eva Vives",
+"Larysa Kondracki",
+"Jonathan Levine",
+"Robin Wright"
+],
+"episodes": 26,
+"genres": [
+"Drama"
+],
+"imdb_id": "tt13018148",
+"imdb_title": "Tell Me Lies",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 49,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 21562,
+"year": 2022
+},
+"b268": {
+"directors": [
+"Stephanie Laing",
+"John Lee",
+"Pete Chatmon",
+"Jaffar Mahmood",
+"Ben Sinclair",
+"Anu Valia",
+"Taika Waititi",
+"Alice Wu"
+],
+"episodes": 10,
+"genres": [
+"Comedy",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt13354972",
+"imdb_title": "Interior Chinatown",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 45,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 6250,
+"year": 2024
+},
+"b269": {
+"directors": [
+"Kiyoshi Kurosawa"
+],
+"genres": [
+"Crime",
+"Horror",
+"Mystery"
+],
+"imdb_id": "tt0123948",
+"imdb_title": "Cure",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 111,
+"type": "movie",
+"votes": 43167,
+"year": 1997
+},
+"b27": {
+"directors": [
+"Ashley Walters",
+"Dionne Edwards",
+"Katrin Gebbe",
+"Nick Murphy",
+"Tinge",
+"Coky Giedroyc"
+],
+"episodes": 12,
+"genres": [
+"Crime",
+"Drama",
+"History"
+],
+"imdb_id": "tt21874900",
+"imdb_title": "A Thousand Blows",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 60,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 13408,
+"year": 2024
+},
+"b270": {
+"directors": [
+"Gabriela Cowperthwaite"
+],
+"genres": [
+"Sci-Fi",
+"Thriller"
+],
+"imdb_id": "tt13655120",
+"imdb_title": "I.S.S.",
+"match": "strong",
+"rating": 5.3,
+"runtime_minutes": 95,
+"type": "movie",
+"votes": 16099,
+"year": 2023
+},
+"b271": {
+"directors": [
+"Renny Harlin"
+],
+"genres": [
+"Horror"
+],
+"imdb_id": "tt22050754",
+"imdb_title": "The Strangers: Chapter 1",
+"match": "strong",
+"rating": 4.7,
+"runtime_minutes": 91,
+"type": "movie",
+"votes": 32015,
+"year": 2024
+},
+"b272": {
+"directors": [
+"Emre Sahin"
+],
+"episodes": 12,
+"genres": [
+"Documentary",
+"Drama",
+"History"
+],
+"imdb_id": "tt9244578",
+"imdb_title": "Rise of Empires: Ottoman",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 45,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 48353,
+"year": 2020
+},
+"b273": {
+"directors": [
+"Tina Gharavi"
+],
+"episodes": 4,
+"genres": [
+"Documentary",
+"Drama",
+"History"
+],
+"imdb_id": "tt27528139",
+"imdb_title": "Queen Cleopatra",
+"match": "strong",
+"rating": 1.2,
+"runtime_minutes": 45,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 88332,
+"year": 2023
+},
+"b275": {
+"directors": [
+"Florian Cossen",
+"Katrin Gebbe",
+"Maximilian Erlenwein",
+"Julia Langhof",
+"Barbara Ott",
+"Katharina Eyssen"
+],
+"episodes": 18,
+"genres": [
+"Drama",
+"History",
+"Romance"
+],
+"imdb_id": "tt13720112",
+"imdb_title": "The Empress",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 23456,
+"year": 2022
+},
+"b276": {
+"directors": [
+"Brandon Espy"
+],
+"genres": [
+"Horror"
+],
+"imdb_id": "tt32916093",
+"imdb_title": "Mr. Crocket",
+"match": "strong",
+"rating": 5.4,
+"runtime_minutes": 88,
+"type": "movie",
+"votes": 6251,
+"year": 2024
+},
+"b277": {
+"directors": [
+"Stephen Frears",
+"Jessica Hobbs"
+],
+"episodes": 6,
+"genres": [
+"Drama"
+],
+"imdb_id": "tt21375036",
+"imdb_title": "The Regime",
+"match": "strong",
+"rating": 6.0,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 15374,
+"year": 2024
+},
+"b278": {
+"directors": [
+"Paolo Sorrentino"
+],
+"episodes": 10,
+"genres": [
+"Drama"
+],
+"imdb_id": "tt3655448",
+"imdb_title": "The Young Pope",
+"match": "strong",
+"rating": 8.3,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 52639,
+"year": 2016
+},
+"b28": {
+"directors": [
+"Kate Herron",
+"Justin Benson",
+"Aaron Moorhead",
+"Dan DeLeeuw",
+"Kasra Farahani"
+],
+"episodes": 12,
+"genres": [
+"Action",
+"Adventure",
+"Fantasy"
+],
+"imdb_id": "tt9140554",
+"imdb_title": "Loki",
+"match": "strong",
+"rating": 8.2,
+"runtime_minutes": 50,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 499181,
+"year": 2021
+},
+"b281": {
+"directors": [
+"Jim Sheridan"
+],
+"genres": [
+"Drama",
+"Thriller",
+"War"
+],
+"imdb_id": "tt0765010",
+"imdb_title": "Brothers",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 105,
+"type": "movie",
+"votes": 179788,
+"year": 2009
+},
+"b282": {
+"directors": [
+"Carol Banker",
+"Boris Mojsovski",
+"Nick Copus",
+"Nick Gomez",
+"Millicent Shelton",
+"Larnell Stovall",
+"Akiva Goldsman",
+"Alex Kalymnios",
+"Kevin Rodney Sullivan",
+"Glen Winter",
+"Brad Anderson",
+"Jen McGowan",
+"Greg Walker",
+"John Fawcett",
+"David Frazee",
+"Meera Menon",
+"Maja Vrvilo",
+"Toa Fraser",
+"Nathan Hope",
+"Kevin Tancharoen",
+"Chad Lowe",
+"Eric Dean Seaton",
+"Jesse Warn"
+],
+"episodes": 49,
+"genres": [
+"Action",
+"Adventure",
+"Crime"
+],
+"imdb_id": "tt1043813",
+"imdb_title": "Titans",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 45,
+"seasons": 4,
+"type": "tvSeries",
+"votes": 121744,
+"year": 2018
+},
+"b283": {
+"directors": [
+"Lulu Wang"
+],
+"genres": [
+"Comedy",
+"Drama",
+"Family"
+],
+"imdb_id": "tt8637428",
+"imdb_title": "The Farewell",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 100,
+"type": "movie",
+"votes": 76467,
+"year": 2019
+},
+"b284": {
+"directors": [
+"John Strickland",
+"Thomas Vincent"
+],
+"episodes": 6,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt7493974",
+"imdb_title": "Bodyguard",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 175209,
+"year": 2018
+},
+"b285": {
+"directors": [
+"Hugo Fregonese"
+],
+"genres": [
+"Drama",
+"War",
+"Western"
+],
+"imdb_id": "tt0047388",
+"imdb_title": "The Raid",
+"match": "strong",
+"rating": 6.9,
+"runtime_minutes": 83,
+"type": "movie",
+"votes": 1210,
+"year": 1954
+},
+"b286": {
+"directors": [
+"Ang Lee"
+],
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"imdb_id": "tt0190332",
+"imdb_title": "Crouching Tiger, Hidden Dragon",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 120,
+"type": "movie",
+"votes": 298962,
+"year": 2000
+},
+"b287": {
+"directors": [
+"John Patrick Shanley"
+],
+"genres": [
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt0918927",
+"imdb_title": "Doubt",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 104,
+"type": "movie",
+"votes": 149415,
+"year": 2008
+},
+"b288": {
+"directors": [
+"Denis Villeneuve"
+],
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt1392214",
+"imdb_title": "Prisoners",
+"match": "strong",
+"rating": 8.2,
+"runtime_minutes": 153,
+"type": "movie",
+"votes": 971855,
+"year": 2013
+},
+"b289": {
+"directors": [
+"Shawn Levy"
+],
+"episodes": 4,
+"genres": [
+"Drama",
+"History",
+"War"
+],
+"imdb_id": "tt15320362",
+"imdb_title": "All the Light We Cannot See",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 54762,
+"year": 2023
+},
+"b29": {
+"directors": [
+"Tomas Alfredson"
+],
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt1340800",
+"imdb_title": "Tinker Tailor Soldier Spy",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 127,
+"type": "movie",
+"votes": 229556,
+"year": 2011
+},
+"b290": {
+"directors": [
+"Juel Taylor"
+],
+"genres": [
+"Comedy",
+"Mystery",
+"Sci-Fi"
+],
+"imdb_id": "tt9873892",
+"imdb_title": "They Cloned Tyrone",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 122,
+"type": "movie",
+"votes": 49601,
+"year": 2023
+},
+"b291": {
+"directors": [
+"Phil Alden Robinson"
+],
+"genres": [
+"Action",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt0164184",
+"imdb_title": "The Sum of All Fears",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 124,
+"type": "movie",
+"votes": 136131,
+"year": 2002
+},
+"b292": {
+"directors": [
+"David Mackenzie"
+],
+"genres": [
+"Action",
+"Biography",
+"Drama"
+],
+"imdb_id": "tt6679794",
+"imdb_title": "Outlaw King",
+"match": "strong",
+"rating": 6.9,
+"runtime_minutes": 121,
+"type": "movie",
+"votes": 90205,
+"year": 2018
+},
+"b293": {
+"directors": [
+"Jon S. Baird"
+],
+"genres": [
+"Action",
+"Comedy",
+"Crime"
+],
+"imdb_id": "tt1450321",
+"imdb_title": "Filth",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 97,
+"type": "movie",
+"votes": 123794,
+"year": 2013
+},
+"b295": {
+"directors": [
+"Steven Soderbergh"
+],
+"genres": [
+"Action",
+"Comedy",
+"Crime"
+],
+"imdb_id": "tt5439796",
+"imdb_title": "Logan Lucky",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 118,
+"type": "movie",
+"votes": 179549,
+"year": 2017
+},
+"b296": {
+"directors": [
+"Richard Linklater"
+],
+"genres": [
+"Comedy",
+"Crime",
+"Romance"
+],
+"imdb_id": "tt20215968",
+"imdb_title": "Hit Man",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 115,
+"type": "movie",
+"votes": 136170,
+"year": 2023
+},
+"b297": {
+"directors": [
+"J.A. Bayona"
+],
+"genres": [
+"Adventure",
+"Biography",
+"Drama"
+],
+"imdb_id": "tt16277242",
+"imdb_title": "Society of the Snow",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 144,
+"type": "movie",
+"votes": 180305,
+"year": 2023
+},
+"b298": {
+"directors": [
+"Carlo Mirabella-Davis"
+],
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt8372298",
+"imdb_title": "Swallow",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 94,
+"type": "movie",
+"votes": 33235,
+"year": 2019
+},
+"b299": {
+"directors": [
+"Jeremy Saulnier"
+],
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt5057140",
+"imdb_title": "Hold the Dark",
+"match": "strong",
+"rating": 5.6,
+"runtime_minutes": 125,
+"type": "movie",
+"votes": 44010,
+"year": 2018
+},
+"b3": {
+"directors": [
+"Stephen Kay",
+"Taylor Sheridan",
+"Christina Alexandra Voros",
+"Guy Ferland",
+"John Dahl",
+"Ed Bianchi",
+"Ben Richardson",
+"Michael Friedman"
+],
+"episodes": 53,
+"genres": [
+"Drama",
+"Western"
+],
+"imdb_id": "tt4236770",
+"imdb_title": "Yellowstone",
+"match": "strong",
+"rating": 8.6,
+"runtime_minutes": 60,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 326621,
+"year": 2018
+},
+"b30": {
+"directors": [
+"Weronika Tofilska",
+"Lisa Brühlmann",
+"Axelle Carolyn"
+],
+"episodes": 8,
+"genres": [
+"Drama",
+"Horror",
+"Thriller"
+],
+"imdb_id": "tt32937780",
+"imdb_title": "Something Very Bad Is Going to Happen",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 45,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 40575,
+"year": 2026
+},
+"b300": {
+"directors": [
+"Mahalia Belo"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt21810682",
+"imdb_title": "The End We Start From",
+"match": "strong",
+"rating": 5.8,
+"runtime_minutes": 102,
+"type": "movie",
+"votes": 9748,
+"year": 2023
+},
+"b301": {
+"directors": [
+"Chris Eyre",
+"Michael Nankin",
+"Sanford Bookstaver",
+"Billy Luther",
+"Steven Paul Judd",
+"Erica Tremblay",
+"Jim Chory",
+"Zahn McClarnon",
+"Craig Zisk"
+],
+"episodes": 36,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt15017118",
+"imdb_title": "Dark Winds",
+"match": "strong",
+"rating": 7.7,
+"runtime_minutes": 60,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 36193,
+"year": 2022
+},
+"b302": {
+"directors": [
+"Henry Blake",
+"Lisa Siwe",
+"Ramón Salazar"
+],
+"episodes": 8,
+"genres": [
+"Drama",
+"Horror",
+"Thriller"
+],
+"imdb_id": "tt19788500",
+"imdb_title": "Red Rose",
+"match": "strong",
+"rating": 6.3,
+"runtime_minutes": 45,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 10226,
+"year": 2022
+},
+"b303": {
+"directors": [
+"Baltasar Kormákur",
+"Börkur Sigþórsson",
+"Thora Hilmarsdottir"
+],
+"episodes": 8,
+"genres": [
+"Drama",
+"Fantasy",
+"Mystery"
+],
+"imdb_id": "tt11102190",
+"imdb_title": "Katla",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": null,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 19962,
+"year": 2021
+},
+"b304": {
+"directors": [
+"Baran bo Odar"
+],
+"episodes": 26,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt5753856",
+"imdb_title": "Dark",
+"match": "strong",
+"rating": 8.7,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 570185,
+"year": 2017
+},
+"b305": {
+"directors": [
+"Peter Segal",
+"Jessica Lowrey",
+"Michael Lehmann"
+],
+"episodes": 16,
+"genres": [
+"Drama",
+"Sport"
+],
+"imdb_id": "tt6554240",
+"imdb_title": "Heels",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 60,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 11547,
+"year": 2021
+},
+"b307": {
+"directors": [
+"Ki-Yong Bae",
+"Mairghread Scott"
+],
+"episodes": 6,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt21031054",
+"imdb_title": "Dragon Age: Absolution",
+"match": "strong",
+"rating": 6.4,
+"runtime_minutes": 30,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 4815,
+"year": 2022
+},
+"b308": {
+"directors": [
+"Robert Eggers"
+],
+"genres": [
+"Fantasy",
+"Horror",
+"Mystery"
+],
+"imdb_id": "tt5040012",
+"imdb_title": "Nosferatu",
+"match": "weak",
+"rating": 7.1,
+"runtime_minutes": 132,
+"type": "movie",
+"votes": 284766,
+"year": 2024
+},
+"b309": {
+"directors": [
+"Goran Stolevski"
+],
+"genres": [
+"Drama",
+"Fantasy",
+"Horror"
+],
+"imdb_id": "tt8296030",
+"imdb_title": "You Won't Be Alone",
+"match": "strong",
+"rating": 6.4,
+"runtime_minutes": 108,
+"type": "movie",
+"votes": 14429,
+"year": 2022
+},
+"b31": {
+"directors": [
+"Takuya Igarashi",
+"Yasuhiro Irie",
+"Tensai Okamura",
+"Takefumi Anzai",
+"Shin Matsuo",
+"Ikurô Satô",
+"Daisuke Chiba",
+"Shingo Kaneko",
+"Yoshiyuki Asai",
+"Toshinori Narita",
+"Ken Andô",
+"Mitsuhiro Yoneda",
+"Makoto Fuchigami",
+"Hiroshi Ikehata",
+"Shin'ichi Tôkairin"
+],
+"episodes": 51,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt1214085",
+"imdb_title": "Soul Eater",
+"match": "strong",
+"rating": 7.7,
+"runtime_minutes": 24,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 17656,
+"year": 2008
+},
+"b310": {
+"directors": [
+"Ron Howard"
+],
+"genres": [
+"Biography",
+"Drama",
+"Sport"
+],
+"imdb_id": "tt1979320",
+"imdb_title": "Rush",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 123,
+"type": "movie",
+"votes": 570894,
+"year": 2013
+},
+"b311": {
+"directors": [
+"Ben Richardson",
+"Guy Ferland"
+],
+"episodes": 15,
+"genres": [
+"Drama",
+"Western"
+],
+"imdb_id": "tt18335752",
+"imdb_title": "1923",
+"match": "strong",
+"rating": 8.3,
+"runtime_minutes": 60,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 109195,
+"year": 2022
+},
+"b312": {
+"directors": [
+"Bennett Miller"
+],
+"genres": [
+"Biography",
+"Drama",
+"Sport"
+],
+"imdb_id": "tt1210166",
+"imdb_title": "Moneyball",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 133,
+"type": "movie",
+"votes": 521004,
+"year": 2011
+},
+"b313": {
+"directors": [
+"Patricia Riggen"
+],
+"genres": [
+"Action",
+"Thriller"
+],
+"imdb_id": "tt23476986",
+"imdb_title": "G20",
+"match": "strong",
+"rating": 5.1,
+"runtime_minutes": 108,
+"type": "movie",
+"votes": 27223,
+"year": 2025
+},
+"b314": {
+"directors": [
+"Daniel O'Hara",
+"Nicole Volavka",
+"Wayne Che Yip"
+],
+"episodes": 6,
+"genres": [
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt31186865",
+"imdb_title": "Lazarus",
+"match": "weak",
+"rating": 6.3,
+"runtime_minutes": 50,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 7972,
+"year": 2025
+},
+"b315": {
+"directors": [
+"Xiaofeng He",
+"Weifeng He"
+],
+"episodes": 54,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt10384610",
+"imdb_title": "Scissor Seven",
+"match": "strong",
+"rating": 8.4,
+"runtime_minutes": 13,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 6609,
+"year": 2018
+},
+"b319": {
+"directors": [
+"Satoshi Nishimura"
+],
+"episodes": 26,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt0251439",
+"imdb_title": "Trigun",
+"match": "strong",
+"rating": 8.2,
+"runtime_minutes": 24,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 27070,
+"year": 1998
+},
+"b32": {
+"directors": [
+"Ilya Naishuller"
+],
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt7888964",
+"imdb_title": "Nobody",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 92,
+"type": "movie",
+"votes": 410482,
+"year": 2021
+},
+"b321": {
+"directors": [
+"Justin Kurzel"
+],
+"episodes": 5,
+"genres": [
+"Drama",
+"Romance",
+"War"
+],
+"imdb_id": "tt11389652",
+"imdb_title": "The Narrow Road to the Deep North",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 45,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 4842,
+"year": 2025
+},
+"b322": {
+"directors": [
+"Frank Borzage"
+],
+"genres": [
+"Crime",
+"Drama",
+"Film-Noir"
+],
+"imdb_id": "tt0040607",
+"imdb_title": "Moonrise",
+"match": "weak",
+"rating": 7.0,
+"runtime_minutes": 90,
+"type": "movie",
+"votes": 3529,
+"year": 1948
+},
+"b323": {
+"directors": [
+"Gus Van Sant"
+],
+"genres": [
+"Drama",
+"Romance"
+],
+"imdb_id": "tt0119217",
+"imdb_title": "Good Will Hunting",
+"match": "strong",
+"rating": 8.4,
+"runtime_minutes": 126,
+"type": "movie",
+"votes": 1256256,
+"year": 1997
+},
+"b324": {
+"directors": [
+"Luca Guadagnino"
+],
+"genres": [
+"Drama",
+"Romance"
+],
+"imdb_id": "tt5726616",
+"imdb_title": "Call Me by Your Name",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 132,
+"type": "movie",
+"votes": 367308,
+"year": 2017
+},
+"b326": {
+"directors": [
+"Peter Weir"
+],
+"genres": [
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt0097165",
+"imdb_title": "Dead Poets Society",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 128,
+"type": "movie",
+"votes": 678141,
+"year": 1989
+},
+"b327": {
+"directors": [
+"Mel Gibson"
+],
+"genres": [
+"Biography",
+"Drama",
+"History"
+],
+"imdb_id": "tt2119532",
+"imdb_title": "Hacksaw Ridge",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 139,
+"type": "movie",
+"votes": 704676,
+"year": 2016
+},
+"b328": {
+"directors": [
+"Wei Tianxing"
+],
+"episodes": 12,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt28197251",
+"imdb_title": "Super Cube",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 15,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 1653,
+"year": 2025
+},
+"b33": {
+"directors": [
+"Timo Tjahjanto"
+],
+"genres": [
+"Action",
+"Comedy",
+"Crime"
+],
+"imdb_id": "tt28996126",
+"imdb_title": "Nobody 2",
+"match": "strong",
+"rating": 6.3,
+"runtime_minutes": 89,
+"type": "movie",
+"votes": 108301,
+"year": 2025
+},
+"b330": {
+"directors": [
+"Yoshifumi Kondō"
+],
+"genres": [
+"Animation",
+"Drama",
+"Family"
+],
+"imdb_id": "tt0113824",
+"imdb_title": "Whisper of the Heart",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 111,
+"type": "movie",
+"votes": 85823,
+"year": 1995
+},
+"b331": {
+"directors": [
+"Tom Kingsley"
+],
+"genres": [
+"Action",
+"Comedy",
+"Crime"
+],
+"imdb_id": "tt31121295",
+"imdb_title": "Deep Cover",
+"match": "weak",
+"rating": 6.7,
+"runtime_minutes": 100,
+"type": "movie",
+"votes": 48152,
+"year": 2025
+},
+"b332": {
+"directors": [
+"Jonathan Krisel",
+"Anu Valia",
+"Jason Woliner",
+"Paul Briganti",
+"Oz Rodriguez",
+"Nick Kroll",
+"Stefani Robinson",
+"Alexander Buono",
+"Maggie Carey"
+],
+"episodes": 33,
+"genres": [
+"Comedy"
+],
+"imdb_id": "tt33049767",
+"imdb_title": "Adults",
+"match": "strong",
+"rating": 7.7,
+"runtime_minutes": 22,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 15248,
+"year": 2025
+},
+"b333": {
+"directors": [
+"Leslie Hope",
+"Stephanie Laing",
+"Dawn Wilkinson",
+"Craig Gillespie",
+"Azazel Jacobs"
+],
+"episodes": 8,
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt32260680",
+"imdb_title": "The Better Sister",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 22803,
+"year": 2025
+},
+"b334": {
+"directors": [
+"Desiree Akhavan",
+"Daniel Gray Longino"
+],
+"episodes": 16,
+"genres": [
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt23488694",
+"imdb_title": "Overcompensating",
+"match": "strong",
+"rating": 7.7,
+"runtime_minutes": 35,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 17518,
+"year": 2025
+},
+"b335": {
+"directors": [
+"Samantha Bailey",
+"Angela Barnes"
+],
+"episodes": 6,
+"genres": [
+"Action",
+"Adventure",
+"Fantasy"
+],
+"imdb_id": "tt13623126",
+"imdb_title": "Ironheart",
+"match": "strong",
+"rating": 4.5,
+"runtime_minutes": 50,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 72089,
+"year": 2025
+},
+"b339": {
+"directors": [
+"Stanley Kubrick"
+],
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt0120663",
+"imdb_title": "Eyes Wide Shut",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 159,
+"type": "movie",
+"votes": 446665,
+"year": 1999
+},
+"b34": {
+"directors": [
+"Janicza Bravo"
+],
+"genres": [
+"Comedy",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt5439812",
+"imdb_title": "Zola",
+"match": "strong",
+"rating": 6.4,
+"runtime_minutes": 86,
+"type": "movie",
+"votes": 21022,
+"year": 2020
+},
+"b341": {
+"directors": [
+"Darren Aronofsky"
+],
+"genres": [
+"Drama",
+"Horror",
+"Mystery"
+],
+"imdb_id": "tt5109784",
+"imdb_title": "Mother!",
+"match": "weak",
+"rating": 6.6,
+"runtime_minutes": 121,
+"type": "movie",
+"votes": 272892,
+"year": 2017
+},
+"b342": {
+"directors": [
+"David Fincher"
+],
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt0119174",
+"imdb_title": "The Game",
+"match": "strong",
+"rating": 7.7,
+"runtime_minutes": 129,
+"type": "movie",
+"votes": 481641,
+"year": 1997
+},
+"b343": {
+"directors": [
+"Lars von Trier"
+],
+"genres": [
+"Crime",
+"Drama",
+"Horror"
+],
+"imdb_id": "tt4003440",
+"imdb_title": "The House That Jack Built",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 152,
+"type": "movie",
+"votes": 109211,
+"year": 2018
+},
+"b344": {
+"directors": [
+"Shin Ônuma",
+"Ken Takahashi"
+],
+"episodes": 24,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt28685470",
+"imdb_title": "Ragna Crimson",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 24,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 3021,
+"year": 2023
+},
+"b345": {
+"directors": [
+"Wong Kar-Wai"
+],
+"genres": [
+"Drama",
+"Romance"
+],
+"imdb_id": "tt0118694",
+"imdb_title": "In the Mood for Love",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 98,
+"type": "movie",
+"votes": 193386,
+"year": 2000
+},
+"b346": {
+"directors": [
+"Eugene Ashe"
+],
+"genres": [
+"Drama",
+"Music",
+"Romance"
+],
+"imdb_id": "tt9827834",
+"imdb_title": "Sylvie's Love",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 116,
+"type": "movie",
+"votes": 7029,
+"year": 2020
+},
+"b347": {
+"directors": [
+"Elem Klimov"
+],
+"genres": [
+"Drama",
+"Thriller",
+"War"
+],
+"imdb_id": "tt0091251",
+"imdb_title": "Come and See",
+"match": "strong",
+"rating": 8.3,
+"runtime_minutes": 142,
+"type": "movie",
+"votes": 128599,
+"year": 1985
+},
+"b348": {
+"directors": [
+"Joe Chappelle",
+"Ernest Dickerson",
+"Clark Johnson",
+"Ed Bianchi",
+"Steve Shill",
+"Daniel Attias",
+"Timothy Van Patten",
+"Agnieszka Holland",
+"Brad Anderson",
+"Clement Virgo",
+"Rob Bailey",
+"Elodie Keene",
+"Christine Moore",
+"Alex Zakrzewski",
+"Anthony Hemingway",
+"Seith Mann",
+"Milcho Manchevski",
+"Peter Medak",
+"Gloria Muzio",
+"Robert F. Colesberry",
+"Thomas J. Wright",
+"Leslie Libman",
+"Jim McKay",
+"David Platt",
+"Joy Kecken",
+"Scott Kecken",
+"Dominic West"
+],
+"episodes": 60,
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt0306414",
+"imdb_title": "The Wire",
+"match": "strong",
+"rating": 9.3,
+"runtime_minutes": 60,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 445125,
+"year": 2002
+},
+"b349": {
+"directors": [
+"Charlotte Wells"
+],
+"genres": [
+"Drama"
+],
+"imdb_id": "tt19770238",
+"imdb_title": "Aftersun",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 102,
+"type": "movie",
+"votes": 135731,
+"year": 2022
+},
+"b350": {
+"directors": [
+"Jesse Eisenberg"
+],
+"genres": [
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt21823606",
+"imdb_title": "A Real Pain",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 90,
+"type": "movie",
+"votes": 168317,
+"year": 2024
+},
+"b351": {
+"directors": [
+"Paul Thomas Anderson"
+],
+"genres": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"imdb_id": "tt11271038",
+"imdb_title": "Licorice Pizza",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 133,
+"type": "movie",
+"votes": 165063,
+"year": 2021
+},
+"b352": {
+"directors": [
+"Luca Guadagnino"
+],
+"genres": [
+"Drama",
+"Horror",
+"Romance"
+],
+"imdb_id": "tt10168670",
+"imdb_title": "Bones and All",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 131,
+"type": "movie",
+"votes": 77003,
+"year": 2022
+},
+"b353": {
+"directors": [
+"Charlie Kaufman"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt7939766",
+"imdb_title": "I'm Thinking of Ending Things",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 134,
+"type": "movie",
+"votes": 113221,
+"year": 2020
+},
+"b354": {
+"directors": [
+"Daniel Percival",
+"Thomas Bezucha",
+"Neasa Hardiman",
+"Nick Murphy"
+],
+"episodes": 12,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt31710822",
+"imdb_title": "Untamed",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 50,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 75759,
+"year": 2025
+},
+"b355": {
+"directors": [
+"Katsuhiro Ōtomo"
+],
+"genres": [
+"Action",
+"Animation",
+"Drama"
+],
+"imdb_id": "tt0094625",
+"imdb_title": "Akira",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 124,
+"type": "movie",
+"votes": 234570,
+"year": 1988
+},
+"b356": {
+"directors": [
+"Satoshi Kon"
+],
+"genres": [
+"Animation",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt0156887",
+"imdb_title": "Perfect Blue",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 82,
+"type": "movie",
+"votes": 129853,
+"year": 1997
+},
+"b358": {
+"directors": [
+"Yūichirō Hayashi",
+"Nobuyoshi Arai",
+"Kazuo Miyake",
+"Hiroko Komatsu",
+"Atsushi Nakagawa",
+"Yukie Yamamoto",
+"Hidekazu Hara",
+"Jutaro Sekino",
+"Parako Shinohara",
+"Kenji Takahashi",
+"Daisuke Tokudo",
+"Tarô Kubo",
+"Shingo Uchida"
+],
+"episodes": 24,
+"genres": [
+"Action",
+"Animation",
+"Comedy"
+],
+"imdb_id": "tt11147852",
+"imdb_title": "Dorohedoro",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 25,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 17333,
+"year": 2020
+},
+"b359": {
+"directors": [
+"Toshimasa Ishii",
+"Ryô Andô",
+"Ryûta Kawahara",
+"Satsuki Takahashi",
+"Takaaki Ishiyama",
+"Tomohiko Itô",
+"Toshihiro Maeya",
+"Kuniyasu Nishina",
+"Haru Shinomiya",
+"Yoshinobu Tokumoto",
+"Takashi Yasui"
+],
+"episodes": 24,
+"genres": [
+"Action",
+"Animation",
+"Drama"
+],
+"imdb_id": "tt13718450",
+"imdb_title": "86",
+"match": "strong",
+"rating": 8.3,
+"runtime_minutes": 24,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 17846,
+"year": 2021
+},
+"b36": {
+"directors": [
+"Marc Munden"
+],
+"episodes": 4,
+"genres": [
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt27557666",
+"imdb_title": "Lord of the Flies",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 58,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 10331,
+"year": 2026
+},
+"b360": {
+"directors": [
+"Sam Zvibleman",
+"Andrew DeYoung",
+"Daniel Gray Longino",
+"Anna Konkle",
+"Maya Erskine"
+],
+"episodes": 25,
+"genres": [
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt8324422",
+"imdb_title": "PEN15",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 30,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 17041,
+"year": 2019
+},
+"b361": {
+"directors": [
+"Jonah Hill"
+],
+"genres": [
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt5613484",
+"imdb_title": "Mid90s",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 85,
+"type": "movie",
+"votes": 90526,
+"year": 2018
+},
+"b363": {
+"directors": [
+"Maurice Marable",
+"Wanuri Kahiu",
+"Rob Seidenglanz"
+],
+"episodes": 8,
+"genres": [
+"Adventure",
+"Drama",
+"History"
+],
+"imdb_id": "tt10059166",
+"imdb_title": "Washington Black",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 45,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 2428,
+"year": 2025
+},
+"b364": {
+"directors": [
+"David Yarovesky"
+],
+"genres": [
+"Thriller"
+],
+"imdb_id": "tt26671996",
+"imdb_title": "Locked",
+"match": "strong",
+"rating": 5.7,
+"runtime_minutes": 95,
+"type": "movie",
+"votes": 28243,
+"year": 2025
+},
+"b365": {
+"directors": [
+"David Frankel",
+"Mikael Salomon",
+"Tom Hanks",
+"David Leland",
+"Richard Loncraine",
+"David Nutter",
+"Phil Alden Robinson",
+"Tony To"
+],
+"episodes": 10,
+"genres": [
+"Action",
+"Drama",
+"History"
+],
+"imdb_id": "tt0185906",
+"imdb_title": "Band of Brothers",
+"match": "strong",
+"rating": 9.4,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 614462,
+"year": 2001
+},
+"b367": {
+"directors": [
+"Michael Weaver",
+"David Stassen",
+"Thembi Banks",
+"James Ponsoldt",
+"Erica Oyama",
+"Kate Hudson"
+],
+"episodes": 21,
+"genres": [
+"Comedy",
+"Sport"
+],
+"imdb_id": "tt14879018",
+"imdb_title": "Running Point",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 30,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 29927,
+"year": 2025
+},
+"b368": {
+"directors": [
+"Chinonye Chukwu"
+],
+"genres": [
+"Biography",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt4960748",
+"imdb_title": "Till",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 130,
+"type": "movie",
+"votes": 18349,
+"year": 2022
+},
+"b369": {
+"directors": [
+"Ed Bianchi",
+"Nicole Kassell",
+"Phil Abraham",
+"Daniel Attias",
+"Keith Gordon",
+"Agnieszka Holland",
+"Lodge Kerrigan",
+"Brad Anderson",
+"Patty Jenkins",
+"Jonathan Demme",
+"Jennifer Getzinger",
+"Gwyneth Horder-Payton",
+"Kevin Bray",
+"Veena Sud",
+"Tricia Brock",
+"Michael Rymer",
+"Kari Skogland",
+"Coky Giedroyc",
+"Gregory Middleton"
+],
+"episodes": 44,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt1637727",
+"imdb_title": "The Killing",
+"match": "weak",
+"rating": 8.3,
+"runtime_minutes": 45,
+"seasons": 4,
+"type": "tvSeries",
+"votes": 136759,
+"year": 2011
+},
+"b37": {
+"directors": [
+"Justin Chon",
+"Kogonada",
+"Arvin Chen",
+"Sang-il Lee",
+"Leanne Welham"
+],
+"episodes": 16,
+"genres": [
+"Drama"
+],
+"imdb_id": "tt8888462",
+"imdb_title": "Pachinko",
+"match": "strong",
+"rating": 8.4,
+"runtime_minutes": 55,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 18904,
+"year": 2022
+},
+"b370": {
+"directors": [
+"Andrew Bernstein",
+"Jason Bateman",
+"Charlotte Brändström",
+"J.D. Dillard",
+"Karyn Kusama",
+"Igor Martinovic",
+"Daina Reid"
+],
+"episodes": 10,
+"genres": [
+"Crime",
+"Drama",
+"Horror"
+],
+"imdb_id": "tt8550800",
+"imdb_title": "The Outsider",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 121572,
+"year": 2020
+},
+"b371": {
+"directors": [
+"Genndy Tartakovsky"
+],
+"episodes": 30,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt10332508",
+"imdb_title": "Primal",
+"match": "strong",
+"rating": 8.6,
+"runtime_minutes": 22,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 31614,
+"year": 2019
+},
+"b372": {
+"directors": [
+"Benjy Brooke",
+"Vincent Tsui",
+"Jonathan Djob Nkondo",
+"Diego Porral",
+"Rachel Reid",
+"Christine Jie-Eun Shin",
+"Joseph Bennett",
+"Charles Huettner"
+],
+"episodes": 12,
+"genres": [
+"Adventure",
+"Animation",
+"Drama"
+],
+"imdb_id": "tt21056886",
+"imdb_title": "Scavengers Reign",
+"match": "strong",
+"rating": 8.6,
+"runtime_minutes": 24,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 38622,
+"year": 2023
+},
+"b374": {
+"directors": [
+"Mimi Leder",
+"Carl Franklin",
+"Keith Gordon",
+"Craig Zobel",
+"Daniel Sackheim",
+"Peter Berg",
+"Nicole Kassell",
+"Lesli Linka Glatter",
+"Michelle MacLaren",
+"Tom Shankland"
+],
+"episodes": 28,
+"genres": [
+"Drama",
+"Fantasy",
+"Mystery"
+],
+"imdb_id": "tt2699128",
+"imdb_title": "The Leftovers",
+"match": "strong",
+"rating": 8.3,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 136451,
+"year": 2014
+},
+"b375": {
+"directors": [
+"Tom Harper"
+],
+"episodes": 8,
+"genres": [
+"Drama",
+"History",
+"Romance"
+],
+"imdb_id": "tt3910804",
+"imdb_title": "War & Peace",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 63,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 30544,
+"year": 2016
+},
+"b376": {
+"directors": [
+"Simon Stone"
+],
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt7130300",
+"imdb_title": "The Woman in Cabin 10",
+"match": "strong",
+"rating": 5.8,
+"runtime_minutes": 92,
+"type": "movie",
+"votes": 77905,
+"year": 2025
+},
+"b377": {
+"directors": [
+"Joel David Moore"
+],
+"genres": [
+"Thriller"
+],
+"imdb_id": "tt15091524",
+"imdb_title": "Some Other Woman",
+"match": "strong",
+"rating": 4.3,
+"runtime_minutes": 85,
+"type": "movie",
+"votes": 1397,
+"year": 2023
+},
+"b378": {
+"directors": [
+"Phil Abraham",
+"Kyle Patrick Alvarez",
+"Silas Howard",
+"Tanya Hamilton",
+"Peter Hoar"
+],
+"episodes": 8,
+"genres": [
+"Comedy",
+"Drama",
+"History"
+],
+"imdb_id": "tt27987047",
+"imdb_title": "Boots",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 28464,
+"year": 2025
+},
+"b38": {
+"directors": [
+"Len Wiseman"
+],
+"genres": [
+"Action",
+"Fantasy",
+"Thriller"
+],
+"imdb_id": "tt0401855",
+"imdb_title": "Underworld: Evolution",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 106,
+"type": "movie",
+"votes": 220388,
+"year": 2006
+},
+"b380": {
+"directors": [
+"Chris Appelhans",
+"Maggie Kang"
+],
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt14205554",
+"imdb_title": "KPop Demon Hunters",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 95,
+"type": "movie",
+"votes": 146901,
+"year": 2025
+},
+"b381": {
+"directors": [
+"Park Chan-wook"
+],
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt12477480",
+"imdb_title": "Decision to Leave",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 139,
+"type": "movie",
+"votes": 72403,
+"year": 2022
+},
+"b382": {
+"directors": [
+"Tony Scott"
+],
+"genres": [
+"Action",
+"Crime",
+"Thriller"
+],
+"imdb_id": "tt0266987",
+"imdb_title": "Spy Game",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 126,
+"type": "movie",
+"votes": 179659,
+"year": 2001
+},
+"b383": {
+"directors": [
+"Ari Aster"
+],
+"genres": [
+"Comedy",
+"Drama",
+"Western"
+],
+"imdb_id": "tt31176520",
+"imdb_title": "Eddington",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 148,
+"type": "movie",
+"votes": 67916,
+"year": 2025
+},
+"b384": {
+"directors": [
+"Erik Leijonborg",
+"Bálint Szentgyörgyi",
+"Nikolaj Coster-Waldau",
+"Baltasar Kormákur"
+],
+"episodes": 8,
+"genres": [
+"Drama",
+"Fantasy",
+"History"
+],
+"imdb_id": "tt30221531",
+"imdb_title": "King & Conqueror",
+"match": "strong",
+"rating": 6.0,
+"runtime_minutes": null,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 7234,
+"year": 2025
+},
+"b386": {
+"directors": [
+"Satoshi Kon",
+"Shōgo Furuya"
+],
+"genres": [
+"Adventure",
+"Animation",
+"Comedy"
+],
+"imdb_id": "tt0388473",
+"imdb_title": "Tokyo Godfathers",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 92,
+"type": "movie",
+"votes": 56416,
+"year": 2003
+},
+"b387": {
+"directors": [
+"Tony Oliver",
+"Yûki Yase",
+"Katsuichi Nakayama"
+],
+"episodes": 25,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt21927720",
+"imdb_title": "Undead Unluck",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 24,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 3603,
+"year": 2023
+},
+"b388": {
+"directors": [
+"Matt Ross"
+],
+"episodes": 4,
+"genres": [
+"Biography",
+"Drama",
+"History"
+],
+"imdb_id": "tt31121364",
+"imdb_title": "Death by Lightning",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 50,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 20889,
+"year": 2025
+},
+"b389": {
+"directors": [
+"Christopher Nolan"
+],
+"genres": [
+"Adventure",
+"Sci-Fi"
+],
+"imdb_id": "tt0816692",
+"imdb_title": "Interstellar",
+"match": "strong",
+"rating": 8.7,
+"runtime_minutes": 169,
+"type": "movie",
+"votes": 2640748,
+"year": 2014
+},
+"b39": {
+"directors": [
+"Gordon Smith",
+"Vince Gilligan",
+"Adam Bernstein",
+"Melissa Bernstein",
+"Zetna Fuentes",
+"Gandja Monteiro"
+],
+"episodes": 10,
+"genres": [
+"Drama",
+"Sci-Fi"
+],
+"imdb_id": "tt22202452",
+"imdb_title": "Pluribus",
+"match": "strong",
+"rating": 7.9,
+"runtime_minutes": 60,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 186131,
+"year": 2025
+},
+"b390": {
+"directors": [
+"Hiroshi Kaburagi",
+"Yasuhiro Akamatsu"
+],
+"episodes": 25,
+"genres": [
+"Adventure",
+"Animation",
+"Comedy"
+],
+"imdb_id": "tt11680468",
+"imdb_title": "Great Pretender",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 23,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 8642,
+"year": 2020
+},
+"b391": {
+"directors": [
+"Charlotte Brändström",
+"David Gordon Green",
+"John Polson",
+"Ellen Kuras"
+],
+"episodes": 16,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt14786934",
+"imdb_title": "Scarpetta",
+"match": "strong",
+"rating": 6.1,
+"runtime_minutes": 50,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 21235,
+"year": 2026
+},
+"b392": {
+"directors": [
+"Hirokazu Koreeda"
+],
+"genres": [
+"Drama"
+],
+"imdb_id": "tt1087578",
+"imdb_title": "Still Walking",
+"match": "strong",
+"rating": 7.9,
+"runtime_minutes": 115,
+"type": "movie",
+"votes": 21653,
+"year": 2008
+},
+"b393": {
+"directors": [
+"Kogonada"
+],
+"genres": [
+"Drama"
+],
+"imdb_id": "tt5990474",
+"imdb_title": "Columbus",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 100,
+"type": "movie",
+"votes": 25153,
+"year": 2017
+},
+"b394": {
+"directors": [
+"Toa Fraser",
+"David Petrarca",
+"Rebecca Rodriguez",
+"John Fawcett",
+"Daniel Minahan",
+"James Strong",
+"Loren Yaconelli"
+],
+"episodes": 22,
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt35707374",
+"imdb_title": "Memory of a Killer",
+"match": "strong",
+"rating": 6.9,
+"runtime_minutes": null,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 8236,
+"year": 2026
+},
+"b395": {
+"directors": [
+"Newton Thomas Sigel",
+"Joe Russo",
+"Jessica Yu",
+"Greg Yaitanes",
+"David Weil"
+],
+"episodes": 13,
+"genres": [
+"Action",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt9794044",
+"imdb_title": "Citadel",
+"match": "strong",
+"rating": 6.2,
+"runtime_minutes": 41,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 42919,
+"year": 2023
+},
+"b397": {
+"directors": [
+"Richard Gray"
+],
+"genres": [
+"Action",
+"Adventure",
+"Crime"
+],
+"imdb_id": "tt6300910",
+"imdb_title": "The Unholy Trinity",
+"match": "strong",
+"rating": 5.5,
+"runtime_minutes": 95,
+"type": "movie",
+"votes": 7695,
+"year": 2024
+},
+"b398": {
+"directors": [
+"John Cameron",
+"Noah Hawley",
+"Tim Mielants",
+"Michael Uppendahl",
+"Dana Gonzales",
+"Dennie Gordon",
+"Larysa Kondracki",
+"Hiro Murai",
+"Ana Lily Amirpour",
+"Keith Gordon",
+"Ellen Kuras",
+"Charlie McDowell",
+"Sarah Adina Smith",
+"Jeremy Webb",
+"Daniel Kwan",
+"Carlos López Estrada",
+"Andrew Stanton",
+"Arkasha Stevenson"
+],
+"episodes": 27,
+"genres": [
+"Action",
+"Sci-Fi",
+"Thriller"
+],
+"imdb_id": "tt5114356",
+"imdb_title": "Legion",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 105373,
+"year": 2017
+},
+"b399": {
+"directors": [
+"Amit Gupta",
+"Neasa Hardiman",
+"Thomas Kail"
+],
+"episodes": 8,
+"genres": [
+"Drama",
+"History",
+"War"
+],
+"imdb_id": "tt9114512",
+"imdb_title": "We Were the Lucky Ones",
+"match": "strong",
+"rating": 7.7,
+"runtime_minutes": 56,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 8190,
+"year": 2024
+},
+"b4": {
+"directors": [
+"Stacey Muhammad",
+"Craig Siebels",
+"Nzingha Stewart",
+"R.T. Thorne",
+"Director X",
+"Carl Seaton",
+"Tiffany K. Guillen",
+"Edward Ornelas"
+],
+"episodes": 24,
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt11794812",
+"imdb_title": "Cross",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 37066,
+"year": 2024
+},
+"b40": {
+"directors": [
+"Kate Dennis",
+"Minkie Spiro"
+],
+"episodes": 8,
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt31314751",
+"imdb_title": "All Her Fault",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 53716,
+"year": 2025
+},
+"b400": {
+"directors": [
+"Christoph Schrewe",
+"Leslie Hope",
+"James Hawes",
+"Sam Miller",
+"Helen Shaver",
+"Frederick E.O. Toye",
+"David Frazee",
+"Clare Kilner",
+"Rebecca Rodriguez",
+"Erica Watson",
+"Joe Menendez",
+"Everardo Gout",
+"Scott Derrickson"
+],
+"episodes": 41,
+"genres": [
+"Action",
+"Drama",
+"Sci-Fi"
+],
+"imdb_id": "tt6156584",
+"imdb_title": "Snowpiercer",
+"match": "strong",
+"rating": 6.9,
+"runtime_minutes": 60,
+"seasons": 4,
+"type": "tvSeries",
+"votes": 76917,
+"year": 2020
+},
+"b401": {
+"directors": [
+"Destin Daniel Cretton",
+"Tiffany Johnson",
+"Stella Meghie",
+"James Ponsoldt"
+],
+"episodes": 8,
+"genres": [
+"Action",
+"Adventure",
+"Comedy"
+],
+"imdb_id": "tt21066182",
+"imdb_title": "Wonder Man",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 30,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 42447,
+"year": 2026
+},
+"b402": {
+"directors": [
+"Fleur Fortune"
+],
+"genres": [
+"Drama",
+"Sci-Fi"
+],
+"imdb_id": "tt32768323",
+"imdb_title": "The Assessment",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 114,
+"type": "movie",
+"votes": 26438,
+"year": 2024
+},
+"b403": {
+"directors": [
+"Kleber Mendonça Filho"
+],
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt27847051",
+"imdb_title": "The Secret Agent",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 161,
+"type": "movie",
+"votes": 66085,
+"year": 2025
+},
+"b405": {
+"directors": [
+"Greta Gerwig"
+],
+"genres": [
+"Drama",
+"Romance"
+],
+"imdb_id": "tt3281548",
+"imdb_title": "Little Women",
+"match": "weak",
+"rating": 7.7,
+"runtime_minutes": 135,
+"type": "movie",
+"votes": 291542,
+"year": 2019
+},
+"b406": {
+"directors": [
+"Frank Darabont"
+],
+"genres": [
+"Horror",
+"Sci-Fi",
+"Thriller"
+],
+"imdb_id": "tt0884328",
+"imdb_title": "The Mist",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 126,
+"type": "movie",
+"votes": 384317,
+"year": 2007
+},
+"b407": {
+"directors": [
+"Jang Hang-jun"
+],
+"genres": [
+"Crime",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt7057496",
+"imdb_title": "Forgotten",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 108,
+"type": "movie",
+"votes": 65987,
+"year": 2017
+},
+"b408": {
+"directors": [
+"Oriol Paulo"
+],
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt4857264",
+"imdb_title": "The Invisible Guest",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 106,
+"type": "movie",
+"votes": 219857,
+"year": 2016
+},
+"b409": {
+"directors": [
+"James Mangold"
+],
+"genres": [
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt0309698",
+"imdb_title": "Identity",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 90,
+"type": "movie",
+"votes": 300761,
+"year": 2003
+},
+"b41": {
+"directors": [
+"Isabella Eklöf",
+"Mickey Down",
+"Konrad Kay",
+"Ed Lilly",
+"Tinge",
+"Caleb Femi",
+"Birgitte Stærmose",
+"Zoé Wittock",
+"Michelle Savill",
+"Luke Snellin",
+"Lena Dunham",
+"Mary Nighy"
+],
+"episodes": 35,
+"genres": [
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt7671070",
+"imdb_title": "Industry",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 50,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 29927,
+"year": 2020
+},
+"b410": {
+"directors": [
+"Lars von Trier"
+],
+"genres": [
+"Drama",
+"Horror",
+"Thriller"
+],
+"imdb_id": "tt0870984",
+"imdb_title": "Antichrist",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 108,
+"type": "movie",
+"votes": 147026,
+"year": 2009
+},
+"b411": {
+"directors": [
+"Lars von Trier"
+],
+"genres": [
+"Drama",
+"Sci-Fi"
+],
+"imdb_id": "tt1527186",
+"imdb_title": "Melancholia",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 135,
+"type": "movie",
+"votes": 211138,
+"year": 2011
+},
+"b413": {
+"directors": [
+"Benny Safdie",
+"Josh Safdie"
+],
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt4846232",
+"imdb_title": "Good Time",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 102,
+"type": "movie",
+"votes": 161646,
+"year": 2017
+},
+"b42": {
+"directors": [
+"Vince Gilligan",
+"Thomas Schnauz",
+"Peter Gould",
+"Michael Morris",
+"Adam Bernstein",
+"Michelle MacLaren",
+"Colin Bucksey",
+"John Shiban",
+"Larysa Kondracki",
+"Terry McDonough",
+"Daniel Sackheim",
+"Minkie Spiro",
+"Jim McKay",
+"Melissa Bernstein",
+"Gordon Smith",
+"Nicole Kassell",
+"Michael Slovis",
+"Scott Winant",
+"Keith Gordon",
+"Deborah Chow",
+"Andrew Stanton",
+"Norberto Barba",
+"Bronwen Hughes",
+"Giancarlo Esposito",
+"Rhea Seehorn"
+],
+"episodes": 63,
+"genres": [
+"Crime",
+"Drama"
+],
+"imdb_id": "tt3032476",
+"imdb_title": "Better Call Saul",
+"match": "strong",
+"rating": 9.0,
+"runtime_minutes": 45,
+"seasons": 6,
+"type": "tvSeries",
+"votes": 880103,
+"year": 2015
+},
+"b43": {
+"directors": [
+"Greg Kwedar"
+],
+"genres": [
+"Drama"
+],
+"imdb_id": "tt28479262",
+"imdb_title": "Sing Sing",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 107,
+"type": "movie",
+"votes": 31396,
+"year": 2023
+},
+"b44": {
+"directors": [
+"Ronan Day-Lewis"
+],
+"genres": [
+"Drama"
+],
+"imdb_id": "tt33549447",
+"imdb_title": "Anemone",
+"match": "strong",
+"rating": 5.6,
+"runtime_minutes": 125,
+"type": "movie",
+"votes": 8901,
+"year": 2025
+},
+"b45": {
+"directors": [
+"Daniel Percival",
+"John Fawcett",
+"Nelson McCormick",
+"Karyn Kusama",
+"Alex Zakrzewski",
+"Brad Anderson",
+"Ken Olin",
+"Michael Rymer",
+"David Semel",
+"Michael Slovis",
+"Bryan Spicer",
+"Colin Bucksey",
+"Paul Holahan",
+"Chris Long",
+"David Petrarca",
+"Daniel Sackheim",
+"Deborah Chow",
+"Ernest Dickerson",
+"Jennifer Getzinger",
+"Steph Green",
+"Meera Menon",
+"Charlotte Brändström",
+"Richard Heus",
+"Julie Hébert",
+"Rachel Leiterman",
+"Frederick E.O. Toye"
+],
+"episodes": 40,
+"genres": [
+"Drama",
+"Sci-Fi",
+"Thriller"
+],
+"imdb_id": "tt1740299",
+"imdb_title": "The Man in the High Castle",
+"match": "strong",
+"rating": 7.9,
+"runtime_minutes": 60,
+"seasons": 4,
+"type": "tvSeries",
+"votes": 127739,
+"year": 2015
+},
+"b46": {
+"directors": [
+"Madeleine Rotzler"
+],
+"genres": [
+"Drama"
+],
+"imdb_id": "tt7897102",
+"imdb_title": "O.G.",
+"match": "strong",
+"rating": 6.2,
+"runtime_minutes": 113,
+"type": "movie",
+"votes": 3316,
+"year": 2018
+},
+"b47": {
+"directors": [
+"James Mangold"
+],
+"genres": [
+"Biography",
+"Drama",
+"Music"
+],
+"imdb_id": "tt11563598",
+"imdb_title": "A Complete Unknown",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 141,
+"type": "movie",
+"votes": 124527,
+"year": 2024
+},
+"b48": {
+"directors": [
+"Stephanie Allynne",
+"Tig Notaro"
+],
+"genres": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"imdb_id": "tt11225626",
+"imdb_title": "Am I OK?",
+"match": "strong",
+"rating": 6.1,
+"runtime_minutes": 86,
+"type": "movie",
+"votes": 16358,
+"year": 2022
+},
+"b49": {
+"directors": [
+"Lesli Linka Glatter",
+"Clark Johnson"
+],
+"episodes": 7,
+"genres": [
+"Biography",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt14586350",
+"imdb_title": "Love & Death",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 56762,
+"year": 2023
+},
+"b5": {
+"directors": [
+"Sergio Mimica-Gezzan",
+"Dan Liu",
+"Meera Menon",
+"Sylvain White",
+"Andrew Stanton",
+"Sarah Boyd",
+"Allen Coulter",
+"John Dahl",
+"Seth Gordon",
+"Dennie Gordon",
+"Michael Morris",
+"Wendey Stanzler",
+"Craig Zisk",
+"Lukas Ettlin",
+"Maja Vrvilo"
+],
+"episodes": 58,
+"genres": [
+"Drama",
+"Sci-Fi"
+],
+"imdb_id": "tt7772588",
+"imdb_title": "For All Mankind",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 60,
+"seasons": 6,
+"type": "tvSeries",
+"votes": 95169,
+"year": 2019
+},
+"b50": {
+"directors": [
+"Tom Verica",
+"Tricia Brock",
+"Jaffar Mahmood",
+"Sheree Folkson",
+"Alrick Riley",
+"Julie Anne Robinson",
+"Cheryl Dunye",
+"Alex Pillai",
+"Andrew Ahn",
+"Bille Woodruff",
+"Anya Adams",
+"Gia-Rayne Harris",
+"Amy McIntyre"
+],
+"episodes": 41,
+"genres": [
+"Drama",
+"Romance"
+],
+"imdb_id": "tt8740790",
+"imdb_title": "Bridgerton",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 60,
+"seasons": 6,
+"type": "tvSeries",
+"votes": 235489,
+"year": 2020
+},
+"b53": {
+"directors": [
+"Frederick E.O. Toye",
+"Jonathan Nolan",
+"Clare Kilner",
+"Liz Friedlander",
+"Stephen Williams",
+"Daniel Gray Longino",
+"Wayne Che Yip",
+"Lisa Joy"
+],
+"episodes": 17,
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"imdb_id": "tt12637874",
+"imdb_title": "Fallout",
+"match": "strong",
+"rating": 8.3,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 408776,
+"year": 2024
+},
+"b54": {
+"directors": [
+"Oded Ruskin"
+],
+"episodes": 16,
+"genres": [
+"Drama"
+],
+"imdb_id": "tt6867482",
+"imdb_title": "Drops of God",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": null,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 18856,
+"year": 2023
+},
+"b56": {
+"directors": [
+"Scott Cooper"
+],
+"genres": [
+"Biography",
+"Drama",
+"Music"
+],
+"imdb_id": "tt31923069",
+"imdb_title": "Springsteen: Deliver Me from Nowhere",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 119,
+"type": "movie",
+"votes": 30132,
+"year": 2025
+},
+"b57": {
+"directors": [
+"Noriyuki Abe",
+"Jun'ya Koshiba",
+"Shigeki Hatakeyama",
+"Kazunori Mizuno",
+"Kōji Aritomi",
+"Takuji Kimura",
+"Akira Shimizu",
+"Mitsutaka Noshitani",
+"Kumi Ichiguchi",
+"Hodaka Kuramoto",
+"Akira Iwanaga",
+"Chiaki Kon",
+"Keizō Kusakawa",
+"Ryô Miyata",
+"Yoshinori Odaka",
+"Kazunobu Shimizu",
+"Tomoko Hiramuki",
+"Yasuto Nishikata",
+"Yoshifumi Sueda",
+"Yuzuru Tachikawa"
+],
+"episodes": 369,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt0434665",
+"imdb_title": "Bleach",
+"match": "strong",
+"rating": 8.3,
+"runtime_minutes": 24,
+"seasons": 16,
+"type": "tvSeries",
+"votes": 102067,
+"year": 2004
+},
+"b58": {
+"directors": [
+"David Fincher"
+],
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt0443706",
+"imdb_title": "Zodiac",
+"match": "strong",
+"rating": 7.7,
+"runtime_minutes": 157,
+"type": "movie",
+"votes": 699490,
+"year": 2007
+},
+"b59": {
+"directors": [
+"Dan Duncan",
+"Shaun O'Neil",
+"Jeff Allen",
+"Sol Choi",
+"Ian Abando",
+"Jason Zurek",
+"Tanner Johnson",
+"Haylee Herrick",
+"Paul Furminger",
+"Stephanie Gonzaga",
+"Jay Baker",
+"Cory Evans",
+"Jae Harm",
+"Vinton Heuck",
+"William Ruzicka",
+"Robert Valley"
+],
+"episodes": 34,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt6741278",
+"imdb_title": "Invincible",
+"match": "strong",
+"rating": 8.7,
+"runtime_minutes": 50,
+"seasons": 6,
+"type": "tvSeries",
+"votes": 357431,
+"year": 2021
+},
+"b6": {
+"directors": [
+"Jonathan van Tulleken",
+"Jet Wilkinson",
+"Greg Yaitanes"
+],
+"episodes": 7,
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt34866681",
+"imdb_title": "Lucky",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 45,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 20983,
+"year": 2026
+},
+"b60": {
+"directors": [
+"Olivier Assayas"
+],
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt6760876",
+"imdb_title": "Wasp Network",
+"match": "strong",
+"rating": 5.9,
+"runtime_minutes": 127,
+"type": "movie",
+"votes": 13243,
+"year": 2019
+},
+"b61": {
+"directors": [
+"Lenny Abrahamson",
+"Hettie Macdonald"
+],
+"episodes": 12,
+"genres": [
+"Drama",
+"Romance"
+],
+"imdb_id": "tt9059760",
+"imdb_title": "Normal People",
+"match": "strong",
+"rating": 8.4,
+"runtime_minutes": 28,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 121003,
+"year": 2020
+},
+"b63": {
+"directors": [
+"Breck Eisner",
+"Jeff Woolnough",
+"Terry McDonough",
+"Robert Lieberman",
+"Kenneth Fink",
+"David Grossman",
+"Thor Freudenthal",
+"Bill Johnson",
+"Mikael Salomon",
+"Jennifer Phang",
+"Sarah Harding",
+"David Petrarca",
+"Anya Adams",
+"Marisol Adler",
+"Simon Cellan Jones",
+"Nick Gomez",
+"Thomas Jane"
+],
+"episodes": 62,
+"genres": [
+"Drama",
+"Mystery",
+"Sci-Fi"
+],
+"imdb_id": "tt3230854",
+"imdb_title": "The Expanse",
+"match": "strong",
+"rating": 8.5,
+"runtime_minutes": 60,
+"seasons": 6,
+"type": "tvSeries",
+"votes": 196760,
+"year": 2015
+},
+"b64": {
+"directors": [
+"Jeff Nichols"
+],
+"genres": [
+"Crime",
+"Drama"
+],
+"imdb_id": "tt21454134",
+"imdb_title": "The Bikeriders",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 116,
+"type": "movie",
+"votes": 80830,
+"year": 2023
+},
+"b65": {
+"directors": [
+"Jane Wu",
+"Federico D'Alessandro",
+"Ryan O'Loughlin",
+"Earl A. Hibbert",
+"Michael Green",
+"Sunny Sun",
+"Alan Taylor",
+"Alan Wan",
+"Paulette Victor Lifton"
+],
+"episodes": 15,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt13309742",
+"imdb_title": "Blue Eye Samurai",
+"match": "strong",
+"rating": 8.7,
+"runtime_minutes": 45,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 109150,
+"year": 2023
+},
+"b66": {
+"directors": [
+"Eduardo Sánchez",
+"David Boyd",
+"Ben Hernandez Bray",
+"David Rodriguez",
+"Rebecca Rodriguez",
+"Matthew Penn",
+"Scott Peters",
+"Nick Copus",
+"Laura Belsey",
+"Darren Grant",
+"Steve Acevedo",
+"Leon Ichaso",
+"Jessica Lowrey",
+"Zetna Fuentes",
+"Constantine Makris",
+"Jamie Payne",
+"David Platt",
+"T.J. Scott",
+"Charlotte Sieling",
+"Nick Gomez",
+"Bronwen Hughes",
+"Tina Mabry",
+"Ami Canaan Mann",
+"Joe Menendez",
+"Loni Peristere",
+"David Grossman",
+"Meera Menon",
+"Tawnia McKiernan",
+"Batan Silva",
+"Benjamin Daniel Lobato"
+],
+"episodes": 62,
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt1064899",
+"imdb_title": "Queen of the South",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 40,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 38769,
+"year": 2016
+},
+"b67": {
+"directors": [
+"Guillermo del Toro"
+],
+"genres": [
+"Drama",
+"Fantasy",
+"Horror"
+],
+"imdb_id": "tt1312221",
+"imdb_title": "Frankenstein",
+"match": "weak",
+"rating": 7.4,
+"runtime_minutes": 149,
+"type": "movie",
+"votes": 349915,
+"year": 2025
+},
+"b68": {
+"directors": [
+"Destin Daniel Cretton"
+],
+"genres": [
+"Biography",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt4916630",
+"imdb_title": "Just Mercy",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 137,
+"type": "movie",
+"votes": 86551,
+"year": 2019
+},
+"b7": {
+"directors": [
+"Mohamed Diab",
+"Justin Benson",
+"Aaron Moorhead"
+],
+"episodes": 6,
+"genres": [
+"Action",
+"Adventure",
+"Fantasy"
+],
+"imdb_id": "tt10234724",
+"imdb_title": "Moon Knight",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 50,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 324487,
+"year": 2022
+},
+"b70": {
+"directors": [
+"James Gunn",
+"Alethea Jones",
+"Greg Mottola",
+"Brad Anderson",
+"Jody Hill",
+"Rosemary Rodriguez",
+"Peter Sollett"
+],
+"episodes": 16,
+"genres": [
+"Action",
+"Adventure",
+"Comedy"
+],
+"imdb_id": "tt13146488",
+"imdb_title": "Peacemaker",
+"match": "strong",
+"rating": 8.2,
+"runtime_minutes": 40,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 203130,
+"year": 2022
+},
+"b72": {
+"directors": [
+"Otto Bathurst",
+"Jonathan Liebesman",
+"Roel Reiné",
+"Dennie Gordon",
+"Debs Paterson",
+"Craig Zisk",
+"Jessica Lowrey"
+],
+"episodes": 17,
+"genres": [
+"Action",
+"Adventure",
+"Sci-Fi"
+],
+"imdb_id": "tt2934286",
+"imdb_title": "Halo",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 60,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 112349,
+"year": 2022
+},
+"b73": {
+"directors": [
+"Christopher Nolan"
+],
+"genres": [
+"Action",
+"Drama",
+"History"
+],
+"imdb_id": "tt5013056",
+"imdb_title": "Dunkirk",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 106,
+"type": "movie",
+"votes": 834392,
+"year": 2017
+},
+"b74": {
+"directors": [
+"Anthony Byrne",
+"Colm McCarthy",
+"Tim Mielants",
+"David Caffrey",
+"Otto Bathurst",
+"Tom Harper"
+],
+"episodes": 36,
+"genres": [
+"Crime",
+"Drama"
+],
+"imdb_id": "tt2442560",
+"imdb_title": "Peaky Blinders",
+"match": "strong",
+"rating": 8.7,
+"runtime_minutes": 60,
+"seasons": 6,
+"type": "tvSeries",
+"votes": 800823,
+"year": 2013
+},
+"b75": {
+"directors": [
+"Scott Frank"
+],
+"episodes": 7,
+"genres": [
+"Action",
+"Drama",
+"Western"
+],
+"imdb_id": "tt5516154",
+"imdb_title": "Godless",
+"match": "strong",
+"rating": 8.2,
+"runtime_minutes": 65,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 93433,
+"year": 2017
+},
+"b76": {
+"directors": [
+"Heather A. Maxwell",
+"Michael Chang",
+"Alex Soto",
+"Ben Jones",
+"Ciro Nieli",
+"Matt Youngberg",
+"Christopher Berkeley"
+],
+"episodes": 66,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt0343314",
+"imdb_title": "Teen Titans",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 23,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 44784,
+"year": 2003
+},
+"b77": {
+"directors": [
+"Ciarán Foy",
+"Liam Gavin",
+"Ben Howling",
+"Yolanda Ramke",
+"Axelle Carolyn",
+"Mike Flanagan",
+"E.L. Katz"
+],
+"episodes": 9,
+"genres": [
+"Drama",
+"Horror",
+"Mystery"
+],
+"imdb_id": "tt10970552",
+"imdb_title": "The Haunting of Bly Manor",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 149943,
+"year": 2020
+},
+"b78": {
+"directors": [
+"Alan Poul",
+"Greg Mottola",
+"Anthony Hemingway",
+"Lesli Linka Glatter",
+"Jeremy Podeswa",
+"Alex Graves",
+"Joshua Marston",
+"Daniel Minahan",
+"Jason Ensler",
+"Julian Farino",
+"Carl Franklin",
+"Paul Lieberstein"
+],
+"episodes": 25,
+"genres": [
+"Drama"
+],
+"imdb_id": "tt1870479",
+"imdb_title": "The Newsroom",
+"match": "strong",
+"rating": 8.6,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 137589,
+"year": 2012
+},
+"b79": {
+"directors": [
+"Isabelle Sieb",
+"Amy Neil"
+],
+"episodes": 5,
+"genres": [
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt31407004",
+"imdb_title": "Hostage",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 45,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 18877,
+"year": 2025
+},
+"b8": {
+"directors": [
+"Molly Manners",
+"Luke Snellin",
+"John Hardwick",
+"Kate Hewitt"
+],
+"episodes": 14,
+"genres": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"imdb_id": "tt16283804",
+"imdb_title": "One Day",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 30,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 68709,
+"year": 2024
+},
+"b80": {
+"directors": [
+"S.J. Clarkson"
+],
+"episodes": 4,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt6729080",
+"imdb_title": "Collateral",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 58,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 24746,
+"year": 2018
+},
+"b81": {
+"directors": [
+"Adam Randall",
+"Saul Metzstein",
+"James Hawes",
+"Jeremy Lovering",
+"Robert McKillop"
+],
+"episodes": 50,
+"genres": [
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt5875444",
+"imdb_title": "Slow Horses",
+"match": "strong",
+"rating": 8.4,
+"runtime_minutes": 50,
+"seasons": 10,
+"type": "tvSeries",
+"votes": 173146,
+"year": 2022
+},
+"b82": {
+"directors": [
+"Benjamin Caron",
+"Philip Martin",
+"Christian Schwochow",
+"Jessica Hobbs",
+"Stephen Daldry",
+"Julian Jarrold",
+"May el-Toukhy",
+"Alex Gabassi",
+"Erik Richter Strand",
+"Paul Whittington",
+"Philippa Lowthorpe",
+"Samuel Donovan"
+],
+"episodes": 60,
+"genres": [
+"Biography",
+"Drama",
+"History"
+],
+"imdb_id": "tt4786824",
+"imdb_title": "The Crown",
+"match": "strong",
+"rating": 8.6,
+"runtime_minutes": 60,
+"seasons": 6,
+"type": "tvSeries",
+"votes": 287038,
+"year": 2016
+},
+"b84": {
+"directors": [
+"Sean Baker"
+],
+"genres": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"imdb_id": "tt28607951",
+"imdb_title": "Anora",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 139,
+"type": "movie",
+"votes": 316101,
+"year": 2024
+},
+"b9": {
+"directors": [
+"Tony Tost"
+],
+"genres": [
+"Comedy",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt17676734",
+"imdb_title": "Americana",
+"match": "strong",
+"rating": 6.0,
+"runtime_minutes": 107,
+"type": "movie",
+"votes": 10749,
+"year": 2023
+},
+"b90": {
+"directors": [
+"Tony Scott"
+],
+"genres": [
+"Action",
+"Thriller"
+],
+"imdb_id": "tt0477080",
+"imdb_title": "Unstoppable",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 98,
+"type": "movie",
+"votes": 221938,
+"year": 2010
+},
+"b92": {
+"directors": [
+"Damián Szifron"
+],
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt10275534",
+"imdb_title": "To Catch a Killer",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 119,
+"type": "movie",
+"votes": 58819,
+"year": 2023
+},
+"b93": {
+"directors": [
+"Susumu Nishizawa",
+"Tensai Okamura",
+"Jôji Furuta",
+"Tomokazu Tokoro",
+"Toshimasa Ishii"
+],
+"episodes": 101,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt3909224",
+"imdb_title": "The Seven Deadly Sins",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 24,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 48675,
+"year": 2014
+},
+"b94": {
+"directors": [
+"Anders Engström",
+"Kristoffer Nyholm"
+],
+"episodes": 8,
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt3647998",
+"imdb_title": "Taboo",
+"match": "strong",
+"rating": 8.3,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 166409,
+"year": 2017
+},
+"b95": {
+"directors": [
+"Greta Gerwig"
+],
+"genres": [
+"Adventure",
+"Comedy",
+"Fantasy"
+],
+"imdb_id": "tt1517268",
+"imdb_title": "Barbie",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 114,
+"type": "movie",
+"votes": 712091,
+"year": 2023
+},
+"b96": {
+"directors": [
+"Kaori Makita",
+"Yasuhiro Geshi",
+"Kayona Yamada",
+"Masahiro Mukai",
+"Ai Yoshimura",
+"Hajime Ôtani",
+"Tarô Kubo",
+"Yuki Nishihata",
+"Yamamoto Ryuuta",
+"Kento Shintani",
+"Tetsuya Wakano",
+"Shuu Watanabe",
+"Fumito Yamada",
+"Teruyuki Ômine",
+"Yuuka Fujiwara",
+"Iho Ishikawa",
+"Ryôta Kitsunai"
+],
+"episodes": 25,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt13911284",
+"imdb_title": "Hell's Paradise",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 25,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 34629,
+"year": 2023
+},
+"b97": {
+"directors": [
+"George Samilski",
+"Villads Spangsberg",
+"Meruan Salim",
+"Carlyle Wilson",
+"Lih Liau",
+"Giancarlo Volpe"
+],
+"episodes": 63,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt8688814",
+"imdb_title": "The Dragon Prince",
+"match": "strong",
+"rating": 8.2,
+"runtime_minutes": 26,
+"seasons": 7,
+"type": "tvSeries",
+"votes": 32362,
+"year": 2018
+},
+"b98": {
+"directors": [
+"Satoshi Nishimura",
+"Saburo Hashimoto",
+"Ken'ichi Kawamura",
+"Hitoshi Nanba",
+"Masayuki Kojima"
+],
+"episodes": 76,
+"genres": [
+"Action",
+"Animation",
+"Comedy"
+],
+"imdb_id": "tt0481256",
+"imdb_title": "Fighting Spirit",
+"match": "strong",
+"rating": 8.8,
+"runtime_minutes": 30,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 20514,
+"year": 2000
+},
+"b99": {
+"directors": [
+"Anna Kendrick"
+],
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt7737800",
+"imdb_title": "Woman of the Hour",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 95,
+"type": "movie",
+"votes": 77943,
+"year": 2023
+},
+"h0": {
+"directors": [
+"James Hawes",
+"Geeta Vasant Patel",
+"Alik Sakharov",
+"Stephen Williams"
+],
+"episodes": 8,
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt26545992",
+"imdb_title": "Lanterns",
+"match": "strong",
+"rating": 7.7,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 95351,
+"year": 2026
+},
+"h1": {
+"directors": [
+"Kane Parsons"
+],
+"genres": [
+"Horror",
+"Sci-Fi",
+"Thriller"
+],
+"imdb_id": "tt26657236",
+"imdb_title": "Backrooms",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 110,
+"type": "movie",
+"votes": 258545,
+"year": 2026
+},
+"h10": {
+"directors": [
+"Michael Mohan"
+],
+"genres": [
+"Horror",
+"Thriller"
+],
+"imdb_id": "tt23137390",
+"imdb_title": "Immaculate",
+"match": "strong",
+"rating": 5.7,
+"runtime_minutes": 89,
+"type": "movie",
+"votes": 64769,
+"year": 2024
+},
+"h102": {
+"directors": [
+"Sam Esmail",
+"Jim McKay",
+"Tricia Brock",
+"Deborah Chow",
+"Nisha Ganatra",
+"Niels Arden Oplev",
+"Christoph Schrewe"
+],
+"episodes": 45,
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt4158110",
+"imdb_title": "Mr. Robot",
+"match": "strong",
+"rating": 8.5,
+"runtime_minutes": 45,
+"seasons": 4,
+"type": "tvSeries",
+"votes": 478522,
+"year": 2015
+},
+"h103": {
+"directors": [
+"James Gunn"
+],
+"genres": [
+"Action",
+"Adventure",
+"Sci-Fi"
+],
+"imdb_id": "tt5950044",
+"imdb_title": "Superman",
+"match": "weak",
+"rating": 7.0,
+"runtime_minutes": 129,
+"type": "movie",
+"votes": 456828,
+"year": 2025
+},
+"h104": {
+"directors": [
+"Ben Affleck"
+],
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt0840361",
+"imdb_title": "The Town",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 125,
+"type": "movie",
+"votes": 458677,
+"year": 2010
+},
+"h105": {
+"directors": [
+"Joseph Kosinski"
+],
+"genres": [
+"Drama",
+"Sport"
+],
+"imdb_id": "tt16311594",
+"imdb_title": "F1: The Movie",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 155,
+"type": "movie",
+"votes": 404470,
+"year": 2025
+},
+"h106": {
+"directors": [
+"Yûki Yase",
+"Tatsuma Minamikawa",
+"Shuntaro Tozawa",
+"Daisuke Chiba",
+"Ryota Aikei",
+"Shô Sugawara",
+"Yûji Tokuno",
+"Fumihiro Ueno",
+"Aya Kobayashi",
+"Eiichi Kuboyama",
+"Mineya Mori",
+"Yûshi Ibe",
+"Hideya Itô",
+"Takahiro Kamei",
+"Sho Kitamura",
+"Kazuomi Koga",
+"Shûji Miyazaki",
+"Shinji Osada",
+"Makoto Katô",
+"Yuki Iwasaki",
+"Yuka Aoki",
+"Kento Fukuda",
+"Takanari Hirayama"
+],
+"episodes": 73,
+"genres": [
+"Action",
+"Animation",
+"Drama"
+],
+"imdb_id": "tt9307686",
+"imdb_title": "Fire Force",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 23,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 22722,
+"year": 2019
+},
+"h109": {
+"directors": [
+"Justin Benson",
+"Aaron Moorhead",
+"David Boyd",
+"Michael Cuesta",
+"Jeffrey Nachmanoff",
+"Angela Barnes",
+"Iain B. MacDonald",
+"Solvan Naim"
+],
+"episodes": 18,
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt18923754",
+"imdb_title": "Daredevil: Born Again",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 120188,
+"year": 2025
+},
+"h111": {
+"directors": [
+"Christopher Storer",
+"Joanna Calo",
+"Duccio Fabbri",
+"Ramy Youssef",
+"Ayo Edebiri",
+"Janicza Bravo"
+],
+"episodes": 47,
+"genres": [
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt14452776",
+"imdb_title": "The Bear",
+"match": "strong",
+"rating": 8.5,
+"runtime_minutes": 1611,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 331073,
+"year": 2022
+},
+"h112": {
+"directors": [
+"Shûhei Yabuta",
+"Kazuya Murata",
+"Yoji Sato",
+"Michiru Itabisashi",
+"Yôsuke Yamamoto",
+"Tadahito Matsubayashi",
+"Iho Ishikawa",
+"Kento Matsui",
+"Tomoko Hiramuki",
+"Shingo Uchida",
+"Yûsuke Sunouchi",
+"Kôki Aoshima",
+"Shûjirô Ami",
+"Takashi Andô",
+"Yasuo Ejima",
+"Atsushi Kobayashi",
+"Tomoaki Koshida",
+"Daisuke Kurose",
+"Aiko Sakuraba",
+"Shigatsu Yoshikawa",
+"Nobuyoshi Arai",
+"Shige Fukase",
+"Tokio Igarashi",
+"Takafumi Ishida",
+"Takahiro Kaneko",
+"Tarô Kubo",
+"Hiromi Nishiyama"
+],
+"episodes": 48,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt10233448",
+"imdb_title": "Vinland Saga",
+"match": "strong",
+"rating": 8.9,
+"runtime_minutes": 24,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 156818,
+"year": 2019
+},
+"h113": {
+"directors": [
+"Craig Mazin",
+"Neil Druckmann",
+"Peter Hoar",
+"Ali Abbasi",
+"Jeremy Webb",
+"Liza Johnson",
+"Jasmila Zbanic",
+"Kate Herron",
+"Nina Lopez-Corrado",
+"Mark Mylod",
+"Stephen Williams",
+"David Petrarca"
+],
+"episodes": 18,
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"imdb_id": "tt3581920",
+"imdb_title": "The Last of Us",
+"match": "strong",
+"rating": 8.4,
+"runtime_minutes": 50,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 757327,
+"year": 2023
+},
+"h114": {
+"directors": [
+"Dan Trachtenberg",
+"Joshua Wassung"
+],
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt36463894",
+"imdb_title": "Predator: Killer of Killers",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 85,
+"type": "movie",
+"votes": 64362,
+"year": 2025
+},
+"h116": {
+"directors": [
+"Han Ji-won"
+],
+"genres": [
+"Animation",
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt28664733",
+"imdb_title": "Lost in Starlight",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 96,
+"type": "movie",
+"votes": 6611,
+"year": 2025
+},
+"h117": {
+"directors": [
+"Albert Hughes",
+"Charlotte Brändström"
+],
+"episodes": 3,
+"genres": [
+"Action",
+"Crime",
+"Thriller"
+],
+"imdb_id": "tt6486762",
+"imdb_title": "The Continental",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 90,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 47888,
+"year": 2023
+},
+"h118": {
+"directors": [
+"Steven Soderbergh"
+],
+"genres": [
+"Drama",
+"Mystery",
+"Romance"
+],
+"imdb_id": "tt30988739",
+"imdb_title": "Black Bag",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 93,
+"type": "movie",
+"votes": 101438,
+"year": 2025
+},
+"h12": {
+"directors": [
+"Kristoffer Borgli"
+],
+"genres": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"imdb_id": "tt33071426",
+"imdb_title": "The Drama",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 105,
+"type": "movie",
+"votes": 149609,
+"year": 2026
+},
+"h120": {
+"directors": [
+"Martin Scorsese"
+],
+"genres": [
+"Biography",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt0099685",
+"imdb_title": "GoodFellas",
+"match": "strong",
+"rating": 8.7,
+"runtime_minutes": 145,
+"type": "movie",
+"votes": 1425840,
+"year": 1990
+},
+"h121": {
+"directors": [
+"Ryan Coogler"
+],
+"genres": [
+"Horror"
+],
+"imdb_id": "tt31193180",
+"imdb_title": "Sinners",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 137,
+"type": "movie",
+"votes": 546815,
+"year": 2025
+},
+"h122": {
+"directors": [
+"Hagar Ben-Asher",
+"Gwyneth Horder-Payton",
+"Mona Fastvold",
+"Meera Menon",
+"Nikki Toscano",
+"Jessica Yu"
+],
+"episodes": 8,
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt8332798",
+"imdb_title": "Long Bright River",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 13060,
+"year": 2025
+},
+"h123": {
+"directors": [
+"Toby Haynes",
+"Owen Harris",
+"Carl Tibbetts",
+"James Hawes",
+"David Slade",
+"Ally Pankiw",
+"Otto Bathurst",
+"Euros Lyn",
+"Brian Welsh",
+"Bryn Higgins",
+"Dan Trachtenberg",
+"Jakob Verbruggen",
+"James Watkins",
+"Joe Wright",
+"Jodie Foster",
+"John Hillcoat",
+"Colm McCarthy",
+"Timothy Van Patten",
+"Anne Sewitsky",
+"Uta Briesewitz",
+"John Crowley",
+"Sam Miller",
+"Christopher Barrett",
+"Luke Taylor",
+"Haolu Wang"
+],
+"episodes": 34,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt2085059",
+"imdb_title": "Black Mirror",
+"match": "strong",
+"rating": 8.7,
+"runtime_minutes": 60,
+"seasons": 8,
+"type": "tvSeries",
+"votes": 755670,
+"year": 2011
+},
+"h124": {
+"directors": [
+"Behrang Tofighi"
+],
+"episodes": 23,
+"genres": [
+"Drama",
+"Romance"
+],
+"imdb_id": "tt37939547",
+"imdb_title": "Jackal",
+"match": "strong",
+"rating": 3.3,
+"runtime_minutes": null,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 319,
+"year": 2025
+},
+"h125": {
+"directors": [
+"Philip Barantini"
+],
+"episodes": 4,
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt31806037",
+"imdb_title": "Adolescence",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 322683,
+"year": 2025
+},
+"h126": {
+"directors": [
+"Lawrence Lamont"
+],
+"genres": [
+"Comedy"
+],
+"imdb_id": "tt32221196",
+"imdb_title": "One of Them Days",
+"match": "strong",
+"rating": 6.4,
+"runtime_minutes": 97,
+"type": "movie",
+"votes": 21319,
+"year": 2025
+},
+"h127": {
+"directors": [
+"Celine Song"
+],
+"genres": [
+"Drama",
+"Romance"
+],
+"imdb_id": "tt13238346",
+"imdb_title": "Past Lives",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 105,
+"type": "movie",
+"votes": 180758,
+"year": 2023
+},
+"h128": {
+"directors": [
+"Drew Hancock"
+],
+"genres": [
+"Sci-Fi",
+"Thriller"
+],
+"imdb_id": "tt26584495",
+"imdb_title": "Companion",
+"match": "strong",
+"rating": 6.9,
+"runtime_minutes": 97,
+"type": "movie",
+"votes": 197927,
+"year": 2025
+},
+"h129": {
+"directors": [
+"Seung Woo Han",
+"So Young Park",
+"Mathieu Corbin",
+"Jee Young Hong",
+"Sun-Min Kim"
+],
+"episodes": 24,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt15716776",
+"imdb_title": "Devil May Cry",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 30,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 35039,
+"year": 2025
+},
+"h13": {
+"directors": [
+"Elijah Bynum"
+],
+"genres": [
+"Drama"
+],
+"imdb_id": "tt13652142",
+"imdb_title": "Magazine Dreams",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 123,
+"type": "movie",
+"votes": 9144,
+"year": 2023
+},
+"h130": {
+"directors": [
+"Roland Emmerich",
+"Marco Kreuzpaintner"
+],
+"episodes": 10,
+"genres": [
+"Action",
+"Drama",
+"History"
+],
+"imdb_id": "tt10569934",
+"imdb_title": "Those About to Die",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 56,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 23445,
+"year": 2024
+},
+"h132": {
+"directors": [
+"Shunsuke Nakashige",
+"Yuya Horiuchi",
+"Takayuki Kikuchi",
+"Makiko Hayase",
+"Hirotaka Tokuda",
+"Hiromu Ôshiro",
+"Takashi Sakuma",
+"Tatsuya Sasaki",
+"Kento Toya",
+"Tôru Hamasaki",
+"Kouji Furukuwa",
+"Ryutaro Suzuki"
+],
+"episodes": 26,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt21209876",
+"imdb_title": "Solo Leveling",
+"match": "strong",
+"rating": 8.5,
+"runtime_minutes": null,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 125227,
+"year": 2024
+},
+"h133": {
+"directors": [
+"Robin Pront"
+],
+"genres": [
+"Action",
+"Crime",
+"Mystery"
+],
+"imdb_id": "tt7149730",
+"imdb_title": "The Silencing",
+"match": "strong",
+"rating": 6.3,
+"runtime_minutes": 93,
+"type": "movie",
+"votes": 39292,
+"year": 2020
+},
+"h134": {
+"directors": [
+"David Koepp"
+],
+"genres": [
+"Horror",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt8201852",
+"imdb_title": "You Should Have Left",
+"match": "strong",
+"rating": 5.4,
+"runtime_minutes": 93,
+"type": "movie",
+"votes": 32465,
+"year": 2020
+},
+"h135": {
+"directors": [
+"George Nolfi"
+],
+"genres": [
+"Action",
+"Mystery",
+"Sci-Fi"
+],
+"imdb_id": "tt23558280",
+"imdb_title": "Elevation",
+"match": "strong",
+"rating": 5.7,
+"runtime_minutes": 91,
+"type": "movie",
+"votes": 33154,
+"year": 2024
+},
+"h136": {
+"directors": [
+"Sam Hill",
+"Gary Fleder",
+"Omar Madha",
+"Carol Banker",
+"Julian Holmes",
+"Norberto Barba",
+"MJ Bassett",
+"Christine Moore",
+"Lin Oeding",
+"Stephen Surjik",
+"Thomas Vincent"
+],
+"episodes": 34,
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt9288030",
+"imdb_title": "Reacher",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 50,
+"seasons": 6,
+"type": "tvSeries",
+"votes": 331136,
+"year": 2022
+},
+"h137": {
+"directors": [
+"Parker Finn"
+],
+"genres": [
+"Horror",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt15474916",
+"imdb_title": "Smile",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 115,
+"type": "movie",
+"votes": 255525,
+"year": 2022
+},
+"h14": {
+"directors": [
+"Curry Barker"
+],
+"genres": [
+"Fantasy",
+"Horror",
+"Thriller"
+],
+"imdb_id": "tt37287335",
+"imdb_title": "Obsession",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 109,
+"type": "movie",
+"votes": 444945,
+"year": 2025
+},
+"h140": {
+"directors": [
+"J.C. Chandor"
+],
+"genres": [
+"Action",
+"Adventure",
+"Sci-Fi"
+],
+"imdb_id": "tt8790086",
+"imdb_title": "Kraven the Hunter",
+"match": "strong",
+"rating": 5.5,
+"runtime_minutes": 127,
+"type": "movie",
+"votes": 90588,
+"year": 2024
+},
+"h141": {
+"directors": [
+"James Watkins"
+],
+"genres": [
+"Drama",
+"Horror",
+"Thriller"
+],
+"imdb_id": "tt27534307",
+"imdb_title": "Speak No Evil",
+"match": "weak",
+"rating": 6.8,
+"runtime_minutes": 110,
+"type": "movie",
+"votes": 152901,
+"year": 2024
+},
+"h142": {
+"directors": [
+"Edward Berger"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt20215234",
+"imdb_title": "Conclave",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 120,
+"type": "movie",
+"votes": 291997,
+"year": 2024
+},
+"h143": {
+"directors": [
+"Masaki Watanabe"
+],
+"episodes": 23,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt17069148",
+"imdb_title": "Sakamoto Days",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 24,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 18847,
+"year": 2025
+},
+"h144": {
+"directors": [
+"William Eubank"
+],
+"genres": [
+"Action",
+"Thriller"
+],
+"imdb_id": "tt19864802",
+"imdb_title": "Land of Bad",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 113,
+"type": "movie",
+"votes": 61604,
+"year": 2024
+},
+"h146": {
+"directors": [
+"David Michôd"
+],
+"genres": [
+"Biography",
+"Drama",
+"History"
+],
+"imdb_id": "tt7984766",
+"imdb_title": "The King",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 140,
+"type": "movie",
+"votes": 185412,
+"year": 2019
+},
+"h147": {
+"directors": [
+"Scott Derrickson"
+],
+"genres": [
+"Action",
+"Adventure",
+"Horror"
+],
+"imdb_id": "tt13654226",
+"imdb_title": "The Gorge",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 128,
+"type": "movie",
+"votes": 185318,
+"year": 2025
+},
+"h148": {
+"directors": [
+"Karrie Crouse",
+"William Joines"
+],
+"genres": [
+"Drama",
+"Horror",
+"Mystery"
+],
+"imdb_id": "tt12573480",
+"imdb_title": "Hold Your Breath",
+"match": "weak",
+"rating": 5.3,
+"runtime_minutes": 94,
+"type": "movie",
+"votes": 10450,
+"year": 2024
+},
+"h149": {
+"directors": [
+"Glenn Ficarra",
+"John Requa",
+"Hanelle M. Culpepper",
+"Gandja Monteiro",
+"Liza Johnson",
+"Ken Olin",
+"Paris Barclay"
+],
+"episodes": 20,
+"genres": [
+"Action",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt27444205",
+"imdb_title": "Paradise",
+"match": "strong",
+"rating": 7.9,
+"runtime_minutes": null,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 94025,
+"year": 2025
+},
+"h15": {
+"directors": [
+"Ridley Scott"
+],
+"genres": [
+"Drama",
+"History",
+"Thriller"
+],
+"imdb_id": "tt4244994",
+"imdb_title": "The Last Duel",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 152,
+"type": "movie",
+"votes": 212739,
+"year": 2021
+},
+"h150": {
+"directors": [
+"Neill Blomkamp"
+],
+"genres": [
+"Action",
+"Drama",
+"Sci-Fi"
+],
+"imdb_id": "tt1535108",
+"imdb_title": "Elysium",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 109,
+"type": "movie",
+"votes": 497403,
+"year": 2013
+},
+"h151": {
+"directors": [
+"Chloe Okuno"
+],
+"genres": [
+"Drama",
+"Horror",
+"Mystery"
+],
+"imdb_id": "tt12004038",
+"imdb_title": "Watcher",
+"match": "strong",
+"rating": 6.3,
+"runtime_minutes": 96,
+"type": "movie",
+"votes": 63353,
+"year": 2022
+},
+"h152": {
+"directors": [
+"Greg Jardin"
+],
+"genres": [
+"Comedy",
+"Mystery",
+"Sci-Fi"
+],
+"imdb_id": "tt14577874",
+"imdb_title": "It's What's Inside",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 103,
+"type": "movie",
+"votes": 55607,
+"year": 2024
+},
+"h153": {
+"directors": [
+"Nathaniel Martello-White"
+],
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt16437278",
+"imdb_title": "The Strays",
+"match": "strong",
+"rating": 4.9,
+"runtime_minutes": 100,
+"type": "movie",
+"votes": 13810,
+"year": 2023
+},
+"h155": {
+"directors": [
+"Ashley Walters",
+"Dionne Edwards",
+"Katrin Gebbe",
+"Nick Murphy",
+"Tinge",
+"Coky Giedroyc"
+],
+"episodes": 12,
+"genres": [
+"Crime",
+"Drama",
+"History"
+],
+"imdb_id": "tt21874900",
+"imdb_title": "A Thousand Blows",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 60,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 13408,
+"year": 2024
+},
+"h156": {
+"directors": [
+"Kelly Marcel"
+],
+"genres": [
+"Action",
+"Fantasy",
+"Horror"
+],
+"imdb_id": "tt16366836",
+"imdb_title": "Venom: The Last Dance",
+"match": "strong",
+"rating": 6.0,
+"runtime_minutes": 110,
+"type": "movie",
+"votes": 168459,
+"year": 2024
+},
+"h157": {
+"directors": [
+"Lesli Linka Glatter"
+],
+"episodes": 6,
+"genres": [
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt23872886",
+"imdb_title": "Zero Day",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 50,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 67143,
+"year": 2025
+},
+"h16": {
+"directors": [
+"James Cameron"
+],
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"imdb_id": "tt1757678",
+"imdb_title": "Avatar: Fire and Ash",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 197,
+"type": "movie",
+"votes": 221167,
+"year": 2025
+},
+"h160": {
+"directors": [
+"Zoë Kravitz"
+],
+"genres": [
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt14858658",
+"imdb_title": "Blink Twice",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 102,
+"type": "movie",
+"votes": 136501,
+"year": 2024
+},
+"h163": {
+"directors": [
+"Heechul Kang"
+],
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt15495150",
+"imdb_title": "The Witcher: Sirens of the Deep",
+"match": "strong",
+"rating": 6.1,
+"runtime_minutes": 91,
+"type": "movie",
+"votes": 11888,
+"year": 2025
+},
+"h164": {
+"directors": [
+"Yūichirō Hayashi",
+"Kiyoshi Matsuda",
+"Yasunori Gotô",
+"Takashi Kobayashi",
+"Kenji Takahashi",
+"Nobuyoshi Arai",
+"Kôichirô Kuroda",
+"Kōnosuke Uda",
+"Shigeru Ueda",
+"Kazuki Ôhashi",
+"Hitomi Ezoe",
+"Yasuhiro Geshi",
+"Hidekazu Hara",
+"Takashi Igari",
+"Tai-sik Kang",
+"Kim Min-Sun",
+"Yuki Nishihata",
+"Kim Sang Yeop",
+"Mie Ōishi"
+],
+"episodes": 24,
+"genres": [
+"Animation",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt7131720",
+"imdb_title": "Kakegurui",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 24,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 18356,
+"year": 2017
+},
+"h166": {
+"directors": [
+"Peter Berg"
+],
+"episodes": 6,
+"genres": [
+"Action",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt24069848",
+"imdb_title": "American Primeval",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 50,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 88937,
+"year": 2025
+},
+"h168": {
+"directors": [
+"Sam Deats",
+"Adam Deats",
+"Tam Lu",
+"Saren Stone"
+],
+"episodes": 16,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt14833612",
+"imdb_title": "Castlevania: Nocturne",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 30,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 25127,
+"year": 2023
+},
+"h169": {
+"directors": [
+"Clint Eastwood"
+],
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt27403986",
+"imdb_title": "Juror #2",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 114,
+"type": "movie",
+"votes": 134184,
+"year": 2024
+},
+"h17": {
+"directors": [
+"David Fincher"
+],
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt2267998",
+"imdb_title": "Gone Girl",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 149,
+"type": "movie",
+"votes": 1197766,
+"year": 2014
+},
+"h170": {
+"directors": [
+"Max Eggers",
+"Sam Eggers"
+],
+"genres": [
+"Horror",
+"Thriller"
+],
+"imdb_id": "tt21905744",
+"imdb_title": "The Front Room",
+"match": "strong",
+"rating": 4.7,
+"runtime_minutes": 94,
+"type": "movie",
+"votes": 7886,
+"year": 2024
+},
+"h172": {
+"directors": [
+"Rachel Goldberg",
+"Bronwen Hughes",
+"Rob Seidenglanz",
+"Batan Silva"
+],
+"episodes": 8,
+"genres": [
+"Action",
+"Horror",
+"Sci-Fi"
+],
+"imdb_id": "tt9660182",
+"imdb_title": "Resident Evil",
+"match": "strong",
+"rating": 4.3,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 51106,
+"year": 2022
+},
+"h173": {
+"directors": [
+"Richard J. Lewis",
+"Anna Foerster",
+"John Cameron",
+"Roxann Dawson",
+"Daniel Attias",
+"Ellen Kuras"
+],
+"episodes": 14,
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"imdb_id": "tt10466872",
+"imdb_title": "Dune: Prophecy",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 60,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 71915,
+"year": 2024
+},
+"h174": {
+"directors": [
+"Peter Thorwarth"
+],
+"genres": [
+"Action",
+"Drama",
+"War"
+],
+"imdb_id": "tt18073328",
+"imdb_title": "Blood & Gold",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 98,
+"type": "movie",
+"votes": 20841,
+"year": 2023
+},
+"h175": {
+"directors": [
+"Roland Emmerich"
+],
+"genres": [
+"Action",
+"Drama",
+"History"
+],
+"imdb_id": "tt6924650",
+"imdb_title": "Midway",
+"match": "weak",
+"rating": 6.7,
+"runtime_minutes": 138,
+"type": "movie",
+"votes": 107844,
+"year": 2019
+},
+"h176": {
+"directors": [
+"Guy Ritchie"
+],
+"genres": [
+"Action",
+"Adventure",
+"Comedy"
+],
+"imdb_id": "tt1638355",
+"imdb_title": "The Man from U.N.C.L.E.",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 116,
+"type": "movie",
+"votes": 363097,
+"year": 2015
+},
+"h177": {
+"directors": [
+"Ishana Shyamalan"
+],
+"genres": [
+"Fantasy",
+"Horror",
+"Mystery"
+],
+"imdb_id": "tt26736843",
+"imdb_title": "The Watchers",
+"match": "strong",
+"rating": 5.7,
+"runtime_minutes": 102,
+"type": "movie",
+"votes": 74943,
+"year": 2024
+},
+"h179": {
+"directors": [
+"Michael Sarnoski"
+],
+"genres": [
+"Drama",
+"Horror",
+"Sci-Fi"
+],
+"imdb_id": "tt13433802",
+"imdb_title": "A Quiet Place: Day One",
+"match": "strong",
+"rating": 6.2,
+"runtime_minutes": 99,
+"type": "movie",
+"votes": 185813,
+"year": 2024
+},
+"h18": {
+"directors": [
+"Christopher Storer",
+"Joanna Calo",
+"Duccio Fabbri",
+"Ramy Youssef",
+"Ayo Edebiri",
+"Janicza Bravo"
+],
+"episodes": 47,
+"genres": [
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt14452776",
+"imdb_title": "The Bear",
+"match": "strong",
+"rating": 8.5,
+"runtime_minutes": 1611,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 331073,
+"year": 2022
+},
+"h181": {
+"directors": [
+"David Ayer"
+],
+"genres": [
+"Action",
+"Drama",
+"War"
+],
+"imdb_id": "tt2713180",
+"imdb_title": "Fury",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 134,
+"type": "movie",
+"votes": 624369,
+"year": 2014
+},
+"h182": {
+"directors": [
+"Sam Mendes"
+],
+"genres": [
+"Drama",
+"War"
+],
+"imdb_id": "tt8579674",
+"imdb_title": "1917",
+"match": "strong",
+"rating": 8.2,
+"runtime_minutes": 119,
+"type": "movie",
+"votes": 793931,
+"year": 2019
+},
+"h183": {
+"directors": [
+"Damien Chazelle"
+],
+"genres": [
+"Drama",
+"Music"
+],
+"imdb_id": "tt2582802",
+"imdb_title": "Whiplash",
+"match": "strong",
+"rating": 8.5,
+"runtime_minutes": 106,
+"type": "movie",
+"votes": 1195492,
+"year": 2014
+},
+"h184": {
+"directors": [
+"Edward Berger"
+],
+"genres": [
+"Drama",
+"War"
+],
+"imdb_id": "tt1016150",
+"imdb_title": "All Quiet on the Western Front",
+"match": "weak",
+"rating": 7.8,
+"runtime_minutes": 148,
+"type": "movie",
+"votes": 351393,
+"year": 2022
+},
+"h187": {
+"directors": [
+"Daniel Espinosa"
+],
+"genres": [
+"Action",
+"Thriller"
+],
+"imdb_id": "tt1599348",
+"imdb_title": "Safe House",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 115,
+"type": "movie",
+"votes": 252106,
+"year": 2012
+},
+"h188": {
+"directors": [
+"Ciaran Donnelly",
+"Ken Girotti",
+"Steve Saint Leger",
+"Jeff Woolnough",
+"Helen Shaver",
+"Daniel Grou",
+"David Frazee",
+"David Wellington",
+"Johan Renck",
+"Kari Skogland",
+"Kelly Makin",
+"Sarah Harding",
+"Ben Bolt",
+"Paddy Breathnach",
+"Anthony Karkosza",
+"Joshua Zimmerman",
+"Karla Braun",
+"Katheryn Winnick"
+],
+"episodes": 90,
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"imdb_id": "tt2306299",
+"imdb_title": "Vikings",
+"match": "strong",
+"rating": 8.5,
+"runtime_minutes": 45,
+"seasons": 6,
+"type": "tvSeries",
+"votes": 654095,
+"year": 2013
+},
+"h189": {
+"directors": [
+"Tyler Perry"
+],
+"genres": [
+"Drama",
+"History",
+"War"
+],
+"imdb_id": "tt24458622",
+"imdb_title": "The Six Triple Eight",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 127,
+"type": "movie",
+"votes": 33440,
+"year": 2024
+},
+"h19": {
+"directors": [
+"Guy Ritchie"
+],
+"genres": [
+"Action",
+"Comedy",
+"War"
+],
+"imdb_id": "tt5177120",
+"imdb_title": "The Ministry of Ungentlemanly Warfare",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 122,
+"type": "movie",
+"votes": 178961,
+"year": 2024
+},
+"h191": {
+"directors": [
+"Dave Wilson",
+"Alex Beaty",
+"Dominique Boidin",
+"Léon Bérelle",
+"Rémi Kozyra",
+"Maxime Luère",
+"Franck Balson",
+"Emily Dean",
+"Víctor Maldonado",
+"Damian Nenow",
+"Patrick Osborne",
+"Bengt-Anton Runsten",
+"László Ruska",
+"Alfredo Torres",
+"Csaba Vicze",
+"István Zorkóczy"
+],
+"episodes": 16,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt33204697",
+"imdb_title": "Secret Level",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 15,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 33150,
+"year": 2024
+},
+"h193": {
+"directors": [
+"Pascal Charrue",
+"Arnaud Delord",
+"Bart Maunoury",
+"Marietta Ren",
+"Christelle Abgrall",
+"Etienne Mattera"
+],
+"episodes": 18,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt11126994",
+"imdb_title": "Arcane",
+"match": "strong",
+"rating": 9.0,
+"runtime_minutes": 40,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 463194,
+"year": 2021
+},
+"h195": {
+"directors": [
+"Fede Alvarez"
+],
+"genres": [
+"Horror",
+"Sci-Fi",
+"Thriller"
+],
+"imdb_id": "tt18412256",
+"imdb_title": "Alien: Romulus",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 119,
+"type": "movie",
+"votes": 299189,
+"year": 2024
+},
+"h196": {
+"directors": [
+"Stacey Muhammad",
+"Craig Siebels",
+"Nzingha Stewart",
+"R.T. Thorne",
+"Director X",
+"Carl Seaton",
+"Tiffany K. Guillen",
+"Edward Ornelas"
+],
+"episodes": 24,
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt11794812",
+"imdb_title": "Cross",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 37066,
+"year": 2024
+},
+"h198": {
+"directors": [
+"Jennifer Getzinger",
+"Alonso Ruizpalacios",
+"Amy Seimetz",
+"Lawrence Trilling",
+"Gwyneth Horder-Payton",
+"Deborah Kampmeier",
+"Josh Brolin",
+"Blackhorse Lowe",
+"Catriona McKenzie"
+],
+"episodes": 15,
+"genres": [
+"Drama",
+"Mystery",
+"Sci-Fi"
+],
+"imdb_id": "tt11685912",
+"imdb_title": "Outer Range",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 60,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 47490,
+"year": 2022
+},
+"h199": {
+"directors": [
+"Alfonso Cuarón"
+],
+"episodes": 7,
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt16294384",
+"imdb_title": "Disclaimer",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 49,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 45632,
+"year": 2024
+},
+"h2": {
+"directors": [
+"Martin Scorsese"
+],
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt0407887",
+"imdb_title": "The Departed",
+"match": "strong",
+"rating": 8.5,
+"runtime_minutes": 151,
+"type": "movie",
+"votes": 1592803,
+"year": 2006
+},
+"h20": {
+"directors": [
+"Andrew Bernstein"
+],
+"genres": [
+"Action",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt34378301",
+"imdb_title": "Tom Clancy's Jack Ryan: Ghost War",
+"match": "strong",
+"rating": 5.7,
+"runtime_minutes": 105,
+"type": "movie",
+"votes": 35403,
+"year": 2026
+},
+"h200": {
+"directors": [
+"Sergio Mimica-Gezzan",
+"Dan Liu",
+"Meera Menon",
+"Sylvain White",
+"Andrew Stanton",
+"Sarah Boyd",
+"Allen Coulter",
+"John Dahl",
+"Seth Gordon",
+"Dennie Gordon",
+"Michael Morris",
+"Wendey Stanzler",
+"Craig Zisk",
+"Lukas Ettlin",
+"Maja Vrvilo"
+],
+"episodes": 58,
+"genres": [
+"Drama",
+"Sci-Fi"
+],
+"imdb_id": "tt7772588",
+"imdb_title": "For All Mankind",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 60,
+"seasons": 6,
+"type": "tvSeries",
+"votes": 95169,
+"year": 2019
+},
+"h201": {
+"directors": [
+"Greg McLean"
+],
+"episodes": 6,
+"genres": [
+"Adventure",
+"Drama",
+"Western"
+],
+"imdb_id": "tt28703559",
+"imdb_title": "Territory",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 7751,
+"year": 2024
+},
+"h202": {
+"directors": [
+"Brian Netto",
+"Adam Schindler"
+],
+"genres": [
+"Horror",
+"Thriller"
+],
+"imdb_id": "tt24807110",
+"imdb_title": "Don't Move",
+"match": "strong",
+"rating": 5.8,
+"runtime_minutes": 92,
+"type": "movie",
+"votes": 48116,
+"year": 2024
+},
+"h203": {
+"directors": [
+"Mike Mitchell",
+"Stephanie Stine"
+],
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt21692408",
+"imdb_title": "Kung Fu Panda 4",
+"match": "strong",
+"rating": 6.3,
+"runtime_minutes": 94,
+"type": "movie",
+"votes": 87459,
+"year": 2024
+},
+"h204": {
+"directors": [
+"Jon Watts"
+],
+"genres": [
+"Action",
+"Comedy",
+"Crime"
+],
+"imdb_id": "tt14257582",
+"imdb_title": "Wolfs",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 108,
+"type": "movie",
+"votes": 110421,
+"year": 2024
+},
+"h205": {
+"directors": [
+"Newton Thomas Sigel",
+"Joe Russo",
+"Jessica Yu",
+"Greg Yaitanes",
+"David Weil"
+],
+"episodes": 13,
+"genres": [
+"Action",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt9794044",
+"imdb_title": "Citadel",
+"match": "strong",
+"rating": 6.2,
+"runtime_minutes": 41,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 42919,
+"year": 2023
+},
+"h206": {
+"directors": [
+"Dev Patel"
+],
+"genres": [
+"Action",
+"Crime",
+"Thriller"
+],
+"imdb_id": "tt9214772",
+"imdb_title": "Monkey Man",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 121,
+"type": "movie",
+"votes": 102296,
+"year": 2024
+},
+"h208": {
+"directors": [
+"Adil El Arbi",
+"Bilall Fallah"
+],
+"genres": [
+"Action",
+"Adventure",
+"Comedy"
+],
+"imdb_id": "tt4919268",
+"imdb_title": "Bad Boys: Ride or Die",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 115,
+"type": "movie",
+"votes": 117940,
+"year": 2024
+},
+"h21": {
+"directors": [
+"Michaël R. Roskam",
+"Joe Chappelle",
+"Jim McKay"
+],
+"episodes": 6,
+"genres": [
+"Biography",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt4301160",
+"imdb_title": "Black Bird",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 58,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 151223,
+"year": 2022
+},
+"h212": {
+"directors": [
+"Eran Creevy",
+"Guy Ritchie",
+"David Caffrey",
+"Nima Nourizadeh",
+"Nick Rowland"
+],
+"episodes": 24,
+"genres": [
+"Crime",
+"Drama"
+],
+"imdb_id": "tt13210838",
+"imdb_title": "The Gentlemen",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 50,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 219627,
+"year": 2024
+},
+"h213": {
+"directors": [
+"Guy Ritchie"
+],
+"genres": [
+"Action",
+"Comedy",
+"Crime"
+],
+"imdb_id": "tt8367814",
+"imdb_title": "The Gentlemen",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 113,
+"type": "movie",
+"votes": 473621,
+"year": 2019
+},
+"h214": {
+"directors": [
+"David Nutter",
+"Alan Taylor",
+"Alex Graves",
+"Miguel Sapochnik",
+"Mark Mylod",
+"Jeremy Podeswa",
+"Daniel Minahan",
+"Alik Sakharov",
+"Michelle MacLaren",
+"Brian Kirk",
+"David Benioff",
+"D.B. Weiss",
+"Timothy Van Patten",
+"Neil Marshall",
+"David Petrarca",
+"Michael Slovis",
+"Jack Bender",
+"Daniel Sackheim",
+"Matt Shakman",
+"Tom McCarthy"
+],
+"episodes": 74,
+"genres": [
+"Drama",
+"Fantasy"
+],
+"imdb_id": "tt0944947",
+"imdb_title": "Game of Thrones",
+"match": "strong",
+"rating": 9.2,
+"runtime_minutes": 60,
+"seasons": 8,
+"type": "tvSeries",
+"votes": 2688680,
+"year": 2011
+},
+"h215": {
+"directors": [
+"Jeremy Saulnier"
+],
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt11301886",
+"imdb_title": "Rebel Ridge",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 131,
+"type": "movie",
+"votes": 108609,
+"year": 2024
+},
+"h216": {
+"directors": [
+"Kenji Nagasaki",
+"Naomi Nakayama",
+"Masahiro Mukai",
+"Shôji Ikeno",
+"Tomo Okubo",
+"Tsuyoshi Tobita",
+"Ikurô Satô",
+"Setsumu Doukawa",
+"Masashi Abe",
+"Satoshi Takafuji",
+"Takudai Kakuchi",
+"Masayuki Ôtsuki",
+"Takurô Tsukada",
+"Hitomi Ezoe",
+"Miwa Sasaki",
+"Michiru Itabisashi",
+"Yoshifumi Sasahara",
+"Takayuki Yamamoto",
+"Yûji Ôya",
+"Masato Miyoshi",
+"Geisei Morita",
+"Satoshi Nakagawa",
+"Takahiro Natori",
+"Daisuke Tsukushi",
+"Bo Yu Wu",
+"Yohei Fukui",
+"Saka Ikeda",
+"Tôru Yoshida",
+"Takahiro Hasui",
+"Naoki Hishikawa",
+"Yûsuke Kamada",
+"Hidekazu Hara",
+"Masatoyo Takada",
+"Takanori Yano",
+"Kazuma Komatsu",
+"Takafumi Hino",
+"Hyuga Yamamura",
+"Nanami Michibata",
+"Hanako Ueda"
+],
+"episodes": 183,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt5626028",
+"imdb_title": "My Hero Academia",
+"match": "strong",
+"rating": 8.2,
+"runtime_minutes": 24,
+"seasons": 8,
+"type": "tvSeries",
+"votes": 130029,
+"year": 2016
+},
+"h218": {
+"directors": [
+"Shunsuke Nakashige",
+"Yuya Horiuchi",
+"Takayuki Kikuchi",
+"Makiko Hayase",
+"Hirotaka Tokuda",
+"Hiromu Ôshiro",
+"Takashi Sakuma",
+"Tatsuya Sasaki",
+"Kento Toya",
+"Tôru Hamasaki",
+"Kouji Furukuwa",
+"Ryutaro Suzuki"
+],
+"episodes": 26,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt21209876",
+"imdb_title": "Solo Leveling",
+"match": "strong",
+"rating": 8.5,
+"runtime_minutes": null,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 125227,
+"year": 2024
+},
+"h219": {
+"directors": [
+"Wes Ball"
+],
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"imdb_id": "tt11389872",
+"imdb_title": "Kingdom of the Planet of the Apes",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 145,
+"type": "movie",
+"votes": 174346,
+"year": 2024
+},
+"h221": {
+"directors": [
+"Shigeyuki Miya",
+"Tomomi Kamiya",
+"Hirotaka Mori",
+"Shintarô Itoga"
+],
+"episodes": 25,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt21975436",
+"imdb_title": "Kaiju No. 8",
+"match": "strong",
+"rating": 8.2,
+"runtime_minutes": 24,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 35196,
+"year": 2024
+},
+"h222": {
+"directors": [
+"Trey Edward Shults"
+],
+"genres": [
+"Drama",
+"Romance",
+"Sport"
+],
+"imdb_id": "tt8652728",
+"imdb_title": "Waves",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 135,
+"type": "movie",
+"votes": 39706,
+"year": 2019
+},
+"h223": {
+"directors": [
+"David Ayer"
+],
+"genres": [
+"Action",
+"Crime",
+"Thriller"
+],
+"imdb_id": "tt15314262",
+"imdb_title": "The Beekeeper",
+"match": "strong",
+"rating": 6.3,
+"runtime_minutes": 105,
+"type": "movie",
+"votes": 189654,
+"year": 2024
+},
+"h224": {
+"directors": [
+"Christopher Storer",
+"Joanna Calo",
+"Duccio Fabbri",
+"Ramy Youssef",
+"Ayo Edebiri",
+"Janicza Bravo"
+],
+"episodes": 47,
+"genres": [
+"Comedy",
+"Drama"
+],
+"imdb_id": "tt14452776",
+"imdb_title": "The Bear",
+"match": "strong",
+"rating": 8.5,
+"runtime_minutes": 1611,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 331073,
+"year": 2022
+},
+"h228": {
+"directors": [
+"Denis Villeneuve"
+],
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"imdb_id": "tt1160419",
+"imdb_title": "Dune",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 155,
+"type": "movie",
+"votes": 1106967,
+"year": 2021
+},
+"h229": {
+"directors": [
+"J.M Cravioto",
+"Fernando Rovzar",
+"Natalia Beristain",
+"Gabriel Mariño"
+],
+"episodes": 18,
+"genres": [
+"Drama"
+],
+"imdb_id": "tt8655736",
+"imdb_title": "Monarch",
+"match": "weak",
+"rating": 7.8,
+"runtime_minutes": 43,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 4071,
+"year": 2019
+},
+"h23": {
+"directors": [
+"Ruben Garcia",
+"Rob Hardy",
+"Millicent Shelton",
+"Mario Van Peebles"
+],
+"episodes": 9,
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt36022742",
+"imdb_title": "Nemesis",
+"match": "weak",
+"rating": 6.1,
+"runtime_minutes": 60,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 6047,
+"year": 2026
+},
+"h233": {
+"directors": [
+"M. Night Shyamalan"
+],
+"genres": [
+"Drama",
+"Fantasy",
+"Horror"
+],
+"imdb_id": "tt6823368",
+"imdb_title": "Glass",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 129,
+"type": "movie",
+"votes": 309993,
+"year": 2019
+},
+"h234": {
+"directors": [
+"M. Night Shyamalan"
+],
+"genres": [
+"Horror",
+"Thriller"
+],
+"imdb_id": "tt4972582",
+"imdb_title": "Split",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 117,
+"type": "movie",
+"votes": 636573,
+"year": 2016
+},
+"h235": {
+"directors": [
+"Cary Joji Fukunaga",
+"Issa López",
+"Daniel Sackheim",
+"John Crowley",
+"Justin Lin",
+"Nic Pizzolatto",
+"Jeremy Saulnier",
+"Daniel Attias",
+"Janus Metz",
+"Jeremy Podeswa",
+"Miguel Sapochnik"
+],
+"episodes": 31,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt2356777",
+"imdb_title": "True Detective",
+"match": "strong",
+"rating": 8.8,
+"runtime_minutes": 60,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 780525,
+"year": 2014
+},
+"h236": {
+"directors": [
+"M. Night Shyamalan"
+],
+"genres": [
+"Drama",
+"Mystery",
+"Sci-Fi"
+],
+"imdb_id": "tt0217869",
+"imdb_title": "Unbreakable",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 106,
+"type": "movie",
+"votes": 474014,
+"year": 2000
+},
+"h237": {
+"directors": [
+"Frederick E.O. Toye",
+"Jonathan van Tulleken",
+"Charlotte Brändström",
+"Takeshi Fukunaga",
+"Hiromi Kamata",
+"Emmanuel Osei-Kuffour",
+"Kate Herron"
+],
+"episodes": 12,
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"imdb_id": "tt2788316",
+"imdb_title": "Shōgun",
+"match": "strong",
+"rating": 8.6,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 256224,
+"year": 2024
+},
+"h238": {
+"directors": [
+"Jeremy Podeswa",
+"Minkie Spiro",
+"Derek Tsang",
+"Miguel Sapochnik",
+"Andrew Stanton"
+],
+"episodes": 15,
+"genres": [
+"Adventure",
+"Drama",
+"Fantasy"
+],
+"imdb_id": "tt13016388",
+"imdb_title": "3 Body Problem",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 188226,
+"year": 2024
+},
+"h24": {
+"directors": [
+"Justin Benson",
+"Aaron Moorhead",
+"David Boyd",
+"Michael Cuesta",
+"Jeffrey Nachmanoff",
+"Angela Barnes",
+"Iain B. MacDonald",
+"Solvan Naim"
+],
+"episodes": 18,
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt18923754",
+"imdb_title": "Daredevil: Born Again",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 120188,
+"year": 2025
+},
+"h240": {
+"directors": [
+"Benjamin Cleary"
+],
+"genres": [
+"Drama",
+"Romance",
+"Sci-Fi"
+],
+"imdb_id": "tt13207508",
+"imdb_title": "Swan Song",
+"match": "weak",
+"rating": 6.8,
+"runtime_minutes": 116,
+"type": "movie",
+"votes": 20475,
+"year": 2021
+},
+"h243": {
+"directors": [
+"Parker Finn"
+],
+"genres": [
+"Horror",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt29268110",
+"imdb_title": "Smile 2",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 127,
+"type": "movie",
+"votes": 159377,
+"year": 2024
+},
+"h244": {
+"directors": [
+"Gavin O'Connor"
+],
+"genres": [
+"Action",
+"Drama",
+"Sport"
+],
+"imdb_id": "tt1291584",
+"imdb_title": "Warrior",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 140,
+"type": "movie",
+"votes": 536340,
+"year": 2011
+},
+"h245": {
+"directors": [
+"Dan Trachtenberg"
+],
+"genres": [
+"Action",
+"Adventure",
+"Sci-Fi"
+],
+"imdb_id": "tt31227572",
+"imdb_title": "Predator: Badlands",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 107,
+"type": "movie",
+"votes": 175108,
+"year": 2025
+},
+"h246": {
+"directors": [
+"Colin Trevorrow"
+],
+"genres": [
+"Action",
+"Adventure",
+"Sci-Fi"
+],
+"imdb_id": "tt0369610",
+"imdb_title": "Jurassic World",
+"match": "strong",
+"rating": 6.9,
+"runtime_minutes": 124,
+"type": "movie",
+"votes": 742033,
+"year": 2015
+},
+"h247": {
+"directors": [
+"Bassam Tariq"
+],
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt35856037",
+"imdb_title": "Your Mother Your Mother Your Mother",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 112,
+"type": "movie",
+"votes": 10657,
+"year": 2026
+},
+"h248": {
+"directors": [
+"Craig Gillespie"
+],
+"genres": [
+"Action",
+"Adventure",
+"Sci-Fi"
+],
+"imdb_id": "tt8814476",
+"imdb_title": "Supergirl",
+"match": "weak",
+"rating": 5.8,
+"runtime_minutes": 108,
+"type": "movie",
+"votes": 124857,
+"year": 2026
+},
+"h26": {
+"directors": [
+"Damian Marcano",
+"Uta Briesewitz",
+"John Cameron",
+"Amanda Marsalis",
+"John Wells",
+"Quyen Tran",
+"Shawn Hatosy",
+"Noah Wyle",
+"Silver Tree",
+"Logan Kibens"
+],
+"episodes": 45,
+"genres": [
+"Drama"
+],
+"imdb_id": "tt31938062",
+"imdb_title": "The Pitt",
+"match": "strong",
+"rating": 8.9,
+"runtime_minutes": 50,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 180926,
+"year": 2025
+},
+"h27": {
+"directors": [
+"Francis Ford Coppola"
+],
+"genres": [
+"Crime",
+"Drama"
+],
+"imdb_id": "tt0068646",
+"imdb_title": "The Godfather",
+"match": "strong",
+"rating": 9.2,
+"runtime_minutes": 175,
+"type": "movie",
+"votes": 2275477,
+"year": 1972
+},
+"h29": {
+"directors": [
+"Vicente Amorim",
+"Steven Caple Jr.",
+"Clare Kilner",
+"Michael Cuesta"
+],
+"episodes": 7,
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt27331527",
+"imdb_title": "Man on Fire",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 50,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 15609,
+"year": 2026
+},
+"h3": {
+"directors": [
+"Coralie Fargeat"
+],
+"genres": [
+"Drama",
+"Horror",
+"Sci-Fi"
+],
+"imdb_id": "tt17526714",
+"imdb_title": "The Substance",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 141,
+"type": "movie",
+"votes": 477996,
+"year": 2024
+},
+"h30": {
+"directors": [
+"Len Wiseman"
+],
+"genres": [
+"Action",
+"Fantasy",
+"Thriller"
+],
+"imdb_id": "tt0320691",
+"imdb_title": "Underworld",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 121,
+"type": "movie",
+"votes": 305354,
+"year": 2003
+},
+"h32": {
+"directors": [
+"Nia DaCosta"
+],
+"genres": [
+"Horror",
+"Sci-Fi",
+"Thriller"
+],
+"imdb_id": "tt32141377",
+"imdb_title": "28 Years Later: The Bone Temple",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 109,
+"type": "movie",
+"votes": 137909,
+"year": 2026
+},
+"h33": {
+"directors": [
+"Andy Muschietti",
+"Andrew Bernstein",
+"Emmanuel Osei-Kuffour",
+"Jamie Travis",
+"Tazbah Chavez"
+],
+"episodes": 11,
+"genres": [
+"Fantasy",
+"Horror"
+],
+"imdb_id": "tt19244304",
+"imdb_title": "It: Welcome to Derry",
+"match": "strong",
+"rating": 7.9,
+"runtime_minutes": 60,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 126515,
+"year": 2025
+},
+"h34": {
+"directors": [
+"Christopher McQuarrie"
+],
+"genres": [
+"Action",
+"Adventure",
+"Thriller"
+],
+"imdb_id": "tt9603208",
+"imdb_title": "Mission: Impossible - The Final Reckoning",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 169,
+"type": "movie",
+"votes": 245208,
+"year": 2025
+},
+"h35": {
+"directors": [
+"Jo Dong-oh"
+],
+"genres": [
+"Action",
+"Adventure",
+"Comedy"
+],
+"imdb_id": "tt2763764",
+"imdb_title": "Running Man",
+"match": "strong",
+"rating": 6.3,
+"runtime_minutes": 127,
+"type": "movie",
+"votes": 814,
+"year": 2013
+},
+"h36": {
+"directors": [
+"Bryan Singer"
+],
+"genres": [
+"Biography",
+"Drama",
+"Music"
+],
+"imdb_id": "tt1727824",
+"imdb_title": "Bohemian Rhapsody",
+"match": "strong",
+"rating": 7.9,
+"runtime_minutes": 134,
+"type": "movie",
+"votes": 658426,
+"year": 2018
+},
+"h37": {
+"directors": [
+"Yûki Yase",
+"Tatsuma Minamikawa",
+"Shuntaro Tozawa",
+"Daisuke Chiba",
+"Ryota Aikei",
+"Shô Sugawara",
+"Yûji Tokuno",
+"Fumihiro Ueno",
+"Aya Kobayashi",
+"Eiichi Kuboyama",
+"Mineya Mori",
+"Yûshi Ibe",
+"Hideya Itô",
+"Takahiro Kamei",
+"Sho Kitamura",
+"Kazuomi Koga",
+"Shûji Miyazaki",
+"Shinji Osada",
+"Makoto Katô",
+"Yuki Iwasaki",
+"Yuka Aoki",
+"Kento Fukuda",
+"Takanari Hirayama"
+],
+"episodes": 73,
+"genres": [
+"Action",
+"Animation",
+"Drama"
+],
+"imdb_id": "tt9307686",
+"imdb_title": "Fire Force",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 23,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 22722,
+"year": 2019
+},
+"h38": {
+"directors": [
+"John Crowley"
+],
+"genres": [
+"Drama",
+"Romance"
+],
+"imdb_id": "tt27131358",
+"imdb_title": "We Live in Time",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 108,
+"type": "movie",
+"votes": 77876,
+"year": 2024
+},
+"h4": {
+"directors": [
+"Guillermo Navarro",
+"Joe Chappelle",
+"Carl Seaton",
+"Marisol Adler",
+"Rob Greenlea",
+"Lily Mariye",
+"Ernest Dickerson",
+"Tanya Hamilton",
+"John Ridley",
+"Jack Donnelly"
+],
+"episodes": 41,
+"genres": [
+"Crime",
+"Drama"
+],
+"imdb_id": "tt8080122",
+"imdb_title": "Godfather of Harlem",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 55,
+"seasons": 4,
+"type": "tvSeries",
+"votes": 27620,
+"year": 2019
+},
+"h40": {
+"directors": [
+"Paul Thomas Anderson"
+],
+"genres": [
+"Crime",
+"Thriller"
+],
+"imdb_id": "tt30144839",
+"imdb_title": "One Battle After Another",
+"match": "strong",
+"rating": 7.6,
+"runtime_minutes": 161,
+"type": "movie",
+"votes": 460982,
+"year": 2025
+},
+"h42": {
+"directors": [
+"Timur Bekmambetov"
+],
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt31050594",
+"imdb_title": "Mercy",
+"match": "strong",
+"rating": 6.2,
+"runtime_minutes": 99,
+"type": "movie",
+"votes": 85901,
+"year": 2026
+},
+"h43": {
+"directors": [
+"Glenn Ficarra",
+"John Requa",
+"Hanelle M. Culpepper",
+"Gandja Monteiro",
+"Liza Johnson",
+"Ken Olin",
+"Paris Barclay"
+],
+"episodes": 20,
+"genres": [
+"Action",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt27444205",
+"imdb_title": "Paradise",
+"match": "strong",
+"rating": 7.9,
+"runtime_minutes": null,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 94025,
+"year": 2025
+},
+"h44": {
+"directors": [
+"Jet Wilkinson",
+"Jon Watts",
+"Greg Yaitanes",
+"Steve Boyum",
+"Uta Briesewitz",
+"Zetna Fuentes",
+"Jason Ensler",
+"Lukas Ettlin",
+"Ben Semanoff"
+],
+"episodes": 15,
+"genres": [
+"Action",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt5645432",
+"imdb_title": "The Old Man",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 61,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 64343,
+"year": 2022
+},
+"h45": {
+"directors": [
+"Jalmari Helander"
+],
+"genres": [
+"Action",
+"Thriller",
+"War"
+],
+"imdb_id": "tt31844586",
+"imdb_title": "Sisu: Road to Revenge",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 89,
+"type": "movie",
+"votes": 41363,
+"year": 2025
+},
+"h46": {
+"directors": [
+"Alex Garland"
+],
+"genres": [
+"Drama",
+"Sci-Fi",
+"Thriller"
+],
+"imdb_id": "tt0470752",
+"imdb_title": "Ex Machina",
+"match": "strong",
+"rating": 7.7,
+"runtime_minutes": 108,
+"type": "movie",
+"votes": 649712,
+"year": 2014
+},
+"h48": {
+"directors": [
+"J.A. Bayona"
+],
+"genres": [
+"Action",
+"Adventure",
+"Sci-Fi"
+],
+"imdb_id": "tt4881806",
+"imdb_title": "Jurassic World: Fallen Kingdom",
+"match": "strong",
+"rating": 6.2,
+"runtime_minutes": 128,
+"type": "movie",
+"votes": 390578,
+"year": 2018
+},
+"h49": {
+"directors": [
+"David Lowery"
+],
+"genres": [
+"Adventure",
+"Drama",
+"Fantasy"
+],
+"imdb_id": "tt9243804",
+"imdb_title": "The Green Knight",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 129,
+"type": "movie",
+"votes": 135359,
+"year": 2021
+},
+"h5": {
+"directors": [
+"Damien Leone"
+],
+"genres": [
+"Horror"
+],
+"imdb_id": "tt4281724",
+"imdb_title": "Terrifier",
+"match": "strong",
+"rating": 5.5,
+"runtime_minutes": 85,
+"type": "movie",
+"votes": 101007,
+"year": 2016
+},
+"h51": {
+"directors": [
+"Roland Emmerich"
+],
+"genres": [
+"Action",
+"Adventure",
+"Sci-Fi"
+],
+"imdb_id": "tt0116629",
+"imdb_title": "Independence Day",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 145,
+"type": "movie",
+"votes": 657803,
+"year": 1996
+},
+"h52": {
+"directors": [
+"Joe Carnahan"
+],
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt32642706",
+"imdb_title": "The Rip",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 113,
+"type": "movie",
+"votes": 152272,
+"year": 2026
+},
+"h53": {
+"directors": [
+"James Vanderbilt"
+],
+"genres": [
+"Biography",
+"Drama",
+"History"
+],
+"imdb_id": "tt29567915",
+"imdb_title": "Nuremberg",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 148,
+"type": "movie",
+"votes": 126485,
+"year": 2025
+},
+"h55": {
+"directors": [
+"Patrick Hughes"
+],
+"genres": [
+"Action",
+"Sci-Fi",
+"Thriller"
+],
+"imdb_id": "tt15940132",
+"imdb_title": "War Machine",
+"match": "weak",
+"rating": 6.3,
+"runtime_minutes": 106,
+"type": "movie",
+"votes": 125425,
+"year": 2026
+},
+"h56": {
+"directors": [
+"James Mangold"
+],
+"genres": [
+"Action",
+"Biography",
+"Drama"
+],
+"imdb_id": "tt1950186",
+"imdb_title": "Ford v Ferrari",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 152,
+"type": "movie",
+"votes": 593886,
+"year": 2019
+},
+"h57": {
+"directors": [
+"Alik Sakharov",
+"Jakob Verbruggen",
+"Roxann Dawson",
+"Logan George",
+"Celine Held",
+"Amit Gupta",
+"Gwyneth Horder-Payton",
+"Nick Murphy",
+"Charlotte Sieling",
+"Guillermo Navarro"
+],
+"episodes": 19,
+"genres": [
+"Drama",
+"Sci-Fi",
+"Thriller"
+],
+"imdb_id": "tt19231492",
+"imdb_title": "Dark Matter",
+"match": "weak",
+"rating": 7.6,
+"runtime_minutes": null,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 88321,
+"year": 2024
+},
+"h59": {
+"directors": [
+"Lennart Ruff"
+],
+"episodes": 6,
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt37024136",
+"imdb_title": "Unfamiliar",
+"match": "strong",
+"rating": 6.9,
+"runtime_minutes": 50,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 10696,
+"year": 2026
+},
+"h6": {
+"directors": [
+"Aleshea Harris"
+],
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt34379307",
+"imdb_title": "Is God Is",
+"match": "strong",
+"rating": 6.5,
+"runtime_minutes": 100,
+"type": "movie",
+"votes": 8515,
+"year": 2026
+},
+"h61": {
+"directors": [
+"Anja Marquardt",
+"William Oldroyd"
+],
+"episodes": 6,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt33035373",
+"imdb_title": "His & Hers",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 45,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 98092,
+"year": 2026
+},
+"h62": {
+"directors": [
+"Kenji Nagasaki",
+"Naomi Nakayama",
+"Masahiro Mukai",
+"Shôji Ikeno",
+"Tomo Okubo",
+"Tsuyoshi Tobita",
+"Ikurô Satô",
+"Setsumu Doukawa",
+"Masashi Abe",
+"Satoshi Takafuji",
+"Takudai Kakuchi",
+"Masayuki Ôtsuki",
+"Takurô Tsukada",
+"Hitomi Ezoe",
+"Miwa Sasaki",
+"Michiru Itabisashi",
+"Yoshifumi Sasahara",
+"Takayuki Yamamoto",
+"Yûji Ôya",
+"Masato Miyoshi",
+"Geisei Morita",
+"Satoshi Nakagawa",
+"Takahiro Natori",
+"Daisuke Tsukushi",
+"Bo Yu Wu",
+"Yohei Fukui",
+"Saka Ikeda",
+"Tôru Yoshida",
+"Takahiro Hasui",
+"Naoki Hishikawa",
+"Yûsuke Kamada",
+"Hidekazu Hara",
+"Masatoyo Takada",
+"Takanori Yano",
+"Kazuma Komatsu",
+"Takafumi Hino",
+"Hyuga Yamamura",
+"Nanami Michibata",
+"Hanako Ueda"
+],
+"episodes": 183,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt5626028",
+"imdb_title": "My Hero Academia",
+"match": "strong",
+"rating": 8.2,
+"runtime_minutes": 24,
+"seasons": 8,
+"type": "tvSeries",
+"votes": 130029,
+"year": 2016
+},
+"h63": {
+"directors": [
+"Tetsurō Araki",
+"Kei Tsunematsu",
+"Mitsuyuki Masuhara",
+"Tomohiko Itô",
+"Hiroyuki Tsuchiya",
+"Mitsuhiro Yoneda",
+"Eiko Nishi",
+"Makoto Bessho",
+"Shinji Nagamura",
+"Oyunamu",
+"Naoyasu Habu",
+"Hisato Shimoda",
+"Yukio Okazaki",
+"Hironori Aoyagi",
+"Naoto Hashimoto",
+"Takayuki Hirao",
+"Hideki Itô",
+"Ryôsuke Nakamura",
+"Tetsuhito Saitô",
+"Tomio Yamauchi"
+],
+"episodes": 37,
+"genres": [
+"Animation",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt0877057",
+"imdb_title": "Death Note",
+"match": "strong",
+"rating": 8.9,
+"runtime_minutes": 24,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 508441,
+"year": 2006
+},
+"h64": {
+"directors": [
+"Alistair Banks Griffin"
+],
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt5342950",
+"imdb_title": "The Wolf Hour",
+"match": "strong",
+"rating": 5.0,
+"runtime_minutes": 99,
+"type": "movie",
+"votes": 3944,
+"year": 2019
+},
+"h65": {
+"directors": [
+"Josh Safdie"
+],
+"genres": [
+"Comedy",
+"Drama",
+"Sport"
+],
+"imdb_id": "tt32916440",
+"imdb_title": "Marty Supreme",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 149,
+"type": "movie",
+"votes": 232954,
+"year": 2025
+},
+"h66": {
+"directors": [
+"Ron Howard"
+],
+"genres": [
+"Adventure",
+"Drama",
+"History"
+],
+"imdb_id": "tt23149780",
+"imdb_title": "Eden",
+"match": "weak",
+"rating": 6.5,
+"runtime_minutes": 129,
+"type": "movie",
+"votes": 50024,
+"year": 2024
+},
+"h67": {
+"directors": [
+"Per Fly"
+],
+"genres": [
+"Drama",
+"History",
+"Mystery"
+],
+"imdb_id": "tt5153288",
+"imdb_title": "Backstabbing for Beginners",
+"match": "strong",
+"rating": 6.3,
+"runtime_minutes": 108,
+"type": "movie",
+"votes": 7138,
+"year": 2018
+},
+"h69": {
+"directors": [
+"Fumihiko Suganuma",
+"Ikurô Satô",
+"Yukihiko Asaki",
+"Hyuga Yamamura",
+"Daisuke Tsukushi",
+"Jun Fujiwara",
+"Shôtarô Kamiyama",
+"Hiromichi Matano",
+"Hitoyuki Matsui",
+"Nao Miyoshi",
+"Kenji Mizuhata",
+"Kôji Nagatomi",
+"Satoshi Nakagawa",
+"Himari Tamagawa",
+"Akira Toba",
+"Takanori Yano",
+"Masayuki Ôtsuki"
+],
+"episodes": 24,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt32612521",
+"imdb_title": "Gachiakuta",
+"match": "strong",
+"rating": 8.0,
+"runtime_minutes": 24,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 17721,
+"year": 2025
+},
+"h7": {
+"directors": [
+"Tobe Hooper"
+],
+"genres": [
+"Horror"
+],
+"imdb_id": "tt0072271",
+"imdb_title": "The Texas Chain Saw Massacre",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 83,
+"type": "movie",
+"votes": 220213,
+"year": 1974
+},
+"h70": {
+"directors": [
+"David Mackenzie"
+],
+"genres": [
+"Action",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt11539996",
+"imdb_title": "Relay",
+"match": "strong",
+"rating": 7.0,
+"runtime_minutes": 112,
+"type": "movie",
+"votes": 42766,
+"year": 2024
+},
+"h71": {
+"directors": [
+"Jeremiah Zagar",
+"Salli Richardson-Whitfield",
+"Georgi Banks-Davies"
+],
+"episodes": 8,
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt28013708",
+"imdb_title": "Task",
+"match": "strong",
+"rating": 7.9,
+"runtime_minutes": 60,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 83470,
+"year": 2025
+},
+"h73": {
+"directors": [
+"Courtney Hunt",
+"David Mackenzie",
+"Dustin Lance Black",
+"Isabel Sandoval",
+"Thomas Schlamme"
+],
+"episodes": 7,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt1998372",
+"imdb_title": "Under the Banner of Heaven",
+"match": "strong",
+"rating": 7.5,
+"runtime_minutes": 67,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 44438,
+"year": 2022
+},
+"h75": {
+"directors": [
+"Tatsuya Yoshihara",
+"Ayataka Tanemura",
+"Rokô Ogiwara",
+"Yoshizo Tsuda",
+"Matsuo Asami",
+"Akira Shimizu",
+"Yûji Tokuno",
+"Daisuke Chiba",
+"Takashi Asami",
+"Yoshito Hata",
+"Shintarô Itoga",
+"Takeyuki Sadohara",
+"Kenichi Maejima",
+"Shinji Morita",
+"Toshihiro Maeya",
+"Tomoki Nakano"
+],
+"episodes": 179,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt7441658",
+"imdb_title": "Black Clover",
+"match": "strong",
+"rating": 8.3,
+"runtime_minutes": 24,
+"seasons": 5,
+"type": "tvSeries",
+"votes": 70757,
+"year": 2017
+},
+"h76": {
+"directors": [
+"Steven Piet",
+"Kat Candler",
+"Erin Lee Carr",
+"Ingrid Jungermann",
+"Jennifer Lynch"
+],
+"episodes": 8,
+"genres": [
+"Biography",
+"Crime",
+"Drama"
+],
+"imdb_id": "tt19853270",
+"imdb_title": "Murdaugh: Death in the Family",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 426,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 7661,
+"year": 2025
+},
+"h77": {
+"directors": [
+"Kathryn Bigelow"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt32376165",
+"imdb_title": "A House of Dynamite",
+"match": "strong",
+"rating": 6.4,
+"runtime_minutes": 112,
+"type": "movie",
+"votes": 125992,
+"year": 2025
+},
+"h78": {
+"directors": [
+"Curtis Hanson"
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt0104389",
+"imdb_title": "The Hand That Rocks the Cradle",
+"match": "weak",
+"rating": 6.7,
+"runtime_minutes": 110,
+"type": "movie",
+"votes": 57534,
+"year": 1992
+},
+"h79": {
+"directors": [
+"Euros Lyn",
+"John Fawcett",
+"Renuka Jeyapalan"
+],
+"episodes": 8,
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt27427326",
+"imdb_title": "Wayward",
+"match": "strong",
+"rating": 5.9,
+"runtime_minutes": 45,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 33421,
+"year": 2025
+},
+"h8": {
+"directors": [
+"John G. Avildsen"
+],
+"genres": [
+"Drama",
+"Sport"
+],
+"imdb_id": "tt0075148",
+"imdb_title": "Rocky",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 120,
+"type": "movie",
+"votes": 710489,
+"year": 1976
+},
+"h80": {
+"directors": [
+"Luca Guadagnino"
+],
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt32159989",
+"imdb_title": "After the Hunt",
+"match": "strong",
+"rating": 5.7,
+"runtime_minutes": 138,
+"type": "movie",
+"votes": 25546,
+"year": 2025
+},
+"h83": {
+"directors": [
+"Danny Philippou",
+"Michael Philippou"
+],
+"genres": [
+"Horror",
+"Mystery"
+],
+"imdb_id": "tt32246771",
+"imdb_title": "Bring Her Back",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 104,
+"type": "movie",
+"votes": 147569,
+"year": 2025
+},
+"h85": {
+"directors": [
+"Brett Ratner"
+],
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt0289765",
+"imdb_title": "Red Dragon",
+"match": "strong",
+"rating": 7.2,
+"runtime_minutes": 124,
+"type": "movie",
+"votes": 316210,
+"year": 2002
+},
+"h87": {
+"directors": [
+"Benny Safdie"
+],
+"genres": [
+"Action",
+"Biography",
+"Drama"
+],
+"imdb_id": "tt11214558",
+"imdb_title": "The Smashing Machine",
+"match": "strong",
+"rating": 6.3,
+"runtime_minutes": 123,
+"type": "movie",
+"votes": 79458,
+"year": 2025
+},
+"h88": {
+"directors": [
+"Mark Anthony Green"
+],
+"genres": [
+"Drama",
+"Music",
+"Thriller"
+],
+"imdb_id": "tt29929565",
+"imdb_title": "Opus",
+"match": "strong",
+"rating": 5.7,
+"runtime_minutes": 104,
+"type": "movie",
+"votes": 15355,
+"year": 2025
+},
+"h89": {
+"directors": [
+"Greg Yaitanes",
+"Anne Sewitsky",
+"Laure de Clermont-Tonnerre"
+],
+"episodes": 16,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt17677860",
+"imdb_title": "Presumed Innocent",
+"match": "strong",
+"rating": 7.7,
+"runtime_minutes": null,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 101195,
+"year": 2024
+},
+"h90": {
+"directors": [
+"Dana Gonzales",
+"Ugla Hauksdóttir",
+"Noah Hawley",
+"Nick Copus",
+"Alex Garcia Lopez",
+"Ed Moore"
+],
+"episodes": 16,
+"genres": [
+"Drama",
+"Horror",
+"Sci-Fi"
+],
+"imdb_id": "tt13623632",
+"imdb_title": "Alien: Earth",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 55,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 112368,
+"year": 2025
+},
+"h91": {
+"directors": [
+"Justin Tipping"
+],
+"genres": [
+"Horror",
+"Sport",
+"Thriller"
+],
+"imdb_id": "tt20990442",
+"imdb_title": "Him",
+"match": "strong",
+"rating": 5.0,
+"runtime_minutes": 96,
+"type": "movie",
+"votes": 27794,
+"year": 2025
+},
+"h92": {
+"directors": [
+"Jon Amiel"
+],
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt0112722",
+"imdb_title": "Copycat",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 123,
+"type": "movie",
+"votes": 88479,
+"year": 1995
+},
+"h93": {
+"directors": [
+"Jason Bateman",
+"Justin Kurzel",
+"Laura Linney",
+"Ben Semanoff"
+],
+"episodes": 8,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt23055142",
+"imdb_title": "Black Rabbit",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 60,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 53568,
+"year": 2025
+},
+"h94": {
+"directors": [
+"Danny Boyle"
+],
+"genres": [
+"Horror",
+"Sci-Fi",
+"Thriller"
+],
+"imdb_id": "tt10548174",
+"imdb_title": "28 Years Later",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 115,
+"type": "movie",
+"votes": 233527,
+"year": 2025
+},
+"h95": {
+"directors": [
+"Ben Stiller",
+"Aoife McArdle",
+"Uta Briesewitz",
+"Samuel Donovan",
+"Jessica Lee Gagné",
+"Kogonada"
+],
+"episodes": 25,
+"genres": [
+"Drama",
+"Mystery",
+"Sci-Fi"
+],
+"imdb_id": "tt11280740",
+"imdb_title": "Severance",
+"match": "strong",
+"rating": 8.6,
+"runtime_minutes": 50,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 417426,
+"year": 2022
+},
+"h96": {
+"directors": [
+"Len Wiseman"
+],
+"genres": [
+"Action",
+"Adventure",
+"Crime"
+],
+"imdb_id": "tt7181546",
+"imdb_title": "Ballerina",
+"match": "strong",
+"rating": 6.8,
+"runtime_minutes": 124,
+"type": "movie",
+"votes": 166796,
+"year": 2025
+},
+"h97": {
+"directors": [
+"Alex Garland",
+"Ray Mendoza"
+],
+"genres": [
+"Action",
+"Drama",
+"War"
+],
+"imdb_id": "tt31434639",
+"imdb_title": "Warfare",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 95,
+"type": "movie",
+"votes": 119436,
+"year": 2025
+},
+"h98": {
+"directors": [
+"Francis Lawrence"
+],
+"genres": [
+"Horror",
+"Thriller"
+],
+"imdb_id": "tt10374610",
+"imdb_title": "The Long Walk",
+"match": "strong",
+"rating": 6.6,
+"runtime_minutes": 108,
+"type": "movie",
+"votes": 158492,
+"year": 2025
+},
+"h99": {
+"directors": [
+"Jake Schreier"
+],
+"genres": [
+"Action",
+"Adventure",
+"Crime"
+],
+"imdb_id": "tt20969586",
+"imdb_title": "Thunderbolts*",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 127,
+"type": "movie",
+"votes": 316387,
+"year": 2025
+},
+"w0": {
+"directors": [
+"Kōnosuke Uda"
+],
+"episodes": 137,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"imdb_id": "tt31228002",
+"imdb_title": "One Pace",
+"match": "strong",
+"rating": 9.2,
+"runtime_minutes": null,
+"seasons": 16,
+"type": "tvSeries",
+"votes": 232,
+"year": 2016
+},
+"w1": {
+"directors": [
+"Brad Anderson",
+"Adam Davidson",
+"Maggie Kiley",
+"Maja Vrvilo"
+],
+"episodes": 8,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt34771210",
+"imdb_title": "I Will Find You",
+"match": "strong",
+"rating": 7.1,
+"runtime_minutes": 45,
+"seasons": 1,
+"type": "tvMiniSeries",
+"votes": 71307,
+"year": 2026
+},
+"w10": {
+"directors": [
+"Tony Scott"
+],
+"genres": [
+"Action",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt0112740",
+"imdb_title": "Crimson Tide",
+"match": "strong",
+"rating": 7.4,
+"runtime_minutes": 116,
+"type": "movie",
+"votes": 139337,
+"year": 1995
+},
+"w11": {
+"directors": [
+"Anthony Maras"
+],
+"genres": [
+"Drama",
+"History",
+"Thriller"
+],
+"imdb_id": "tt32547691",
+"imdb_title": "Pressure",
+"match": "strong",
+"rating": 7.3,
+"runtime_minutes": 100,
+"type": "movie",
+"votes": 45321,
+"year": 2026
+},
+"w12": {
+"directors": [
+"Ethan Coen"
+],
+"genres": [
+"Comedy",
+"Crime",
+"Mystery"
+],
+"imdb_id": "tt30645201",
+"imdb_title": "Honey Don't!",
+"match": "strong",
+"rating": 5.3,
+"runtime_minutes": 89,
+"type": "movie",
+"votes": 31765,
+"year": 2025
+},
+"w2": {
+"directors": [
+"Phil Lord",
+"Christopher Miller"
+],
+"genres": [
+"Adventure",
+"Comedy",
+"Sci-Fi"
+],
+"imdb_id": "tt12042730",
+"imdb_title": "Project Hail Mary",
+"match": "strong",
+"rating": 8.2,
+"runtime_minutes": 156,
+"type": "movie",
+"votes": 613977,
+"year": 2026
+},
+"w3": {
+"directors": [
+"Amanda Marsalis",
+"Jon S. Baird",
+"S.J. Clarkson",
+"Reed Morano",
+"Steven Piet",
+"Trey Edward Shults",
+"Morten Tyldum",
+"Jonathan van Tulleken",
+"Stephen Williams"
+],
+"episodes": 10,
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt34675596",
+"imdb_title": "Cape Fear",
+"match": "strong",
+"rating": 6.7,
+"runtime_minutes": 55,
+"seasons": 1,
+"type": "tvSeries",
+"votes": 26834,
+"year": 2026
+},
+"w4": {
+"directors": [
+"Christopher Nolan"
+],
+"genres": [
+"Mystery",
+"Thriller"
+],
+"imdb_id": "tt0209144",
+"imdb_title": "Memento",
+"match": "strong",
+"rating": 8.4,
+"runtime_minutes": 113,
+"type": "movie",
+"votes": 1469244,
+"year": 2000
+},
+"w5": {
+"directors": [
+"Destiny Ekaragha",
+"Karena Evans",
+"Cory Finley",
+"Brian Kirk"
+],
+"episodes": 9,
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb_id": "tt36303968",
+"imdb_title": "Furious",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": null,
+"seasons": 2,
+"type": "tvSeries",
+"votes": 36515,
+"year": 2026
+},
+"w6": {
+"directors": [
+"Antonio Campos",
+"Adam Bernstein",
+"Tucker Gates",
+"Brad Anderson",
+"Cherien Dabis",
+"Jody Lee Lipes",
+"John David Coles",
+"Radium Cheung",
+"Derek Simonds",
+"Andrew McCarthy",
+"Batan Silva",
+"Colin Bucksey",
+"Rachel Goldberg",
+"Haifaa Al-Mansour",
+"Monica Raymund"
+],
+"episodes": 32,
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"imdb_id": "tt6048596",
+"imdb_title": "The Sinner",
+"match": "strong",
+"rating": 7.8,
+"runtime_minutes": 45,
+"seasons": 4,
+"type": "tvSeries",
+"votes": 155597,
+"year": 2017
+},
+"w7": {
+"directors": [
+"Shingo Natsume",
+"Chikara Sakurai",
+"Shin'ichirô Ushijima",
+"Yôsuke Hatta",
+"Nobuhiro Mutô",
+"Shun'ichi Yoshizawa",
+"Kouji Hisagi",
+"Ryô Andô",
+"Shûji Miyazaki",
+"Makoto Sokuza",
+"Shinpei Nagai",
+"Minoru Yamaoka",
+"Shigeki Awai",
+"Toshinori Fukushima",
+"Miyuki Ishida",
+"Kôzô Kaihô",
+"Tomohiro Kamitani",
+"Hideki Okamoto",
+"Hiroyuki Okuno",
+"Katsushi Sakurabi",
+"Yoshio Suzuki",
+"Yôhei Suzuki"
+],
+"episodes": 51,
+"genres": [
+"Action",
+"Animation",
+"Comedy"
+],
+"imdb_id": "tt4508902",
+"imdb_title": "One Punch Man",
+"match": "strong",
+"rating": 8.6,
+"runtime_minutes": 24,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 233291,
+"year": 2015
+},
+"w8": {
+"directors": [
+"David Mackenzie"
+],
+"genres": [
+"Action",
+"Crime",
+"Thriller"
+],
+"imdb_id": "tt31189814",
+"imdb_title": "Fuze",
+"match": "strong",
+"rating": 6.3,
+"runtime_minutes": 98,
+"type": "movie",
+"votes": 21471,
+"year": 2025
+},
+"w9": {
+"directors": [
+"Eran Creevy",
+"Guy Ritchie",
+"David Caffrey",
+"Nima Nourizadeh",
+"Nick Rowland"
+],
+"episodes": 24,
+"genres": [
+"Crime",
+"Drama"
+],
+"imdb_id": "tt13210838",
+"imdb_title": "The Gentlemen",
+"match": "strong",
+"rating": 8.1,
+"runtime_minutes": 50,
+"seasons": 3,
+"type": "tvSeries",
+"votes": 219627,
+"year": 2024
+}
+}
