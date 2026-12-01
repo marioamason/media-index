@@ -1,0 +1,8 @@
+# Raw inputs never leave my machine. Only the processed site data is committed.
+raw/
+.banned-terms
+__pycache__/
+.pytest_cache/
+*.pyc
+node_modules/
+.DS_Store

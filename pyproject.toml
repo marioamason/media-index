@@ -1,0 +1,12 @@
+[project]
+name = "media-index"
+version = "0.2.0"
+description = "Eleven years of my listening, watching, reading and training data as one static site."
+requires-python = ">=3.11"
+dependencies = ["pandas>=2.2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
