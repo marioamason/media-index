@@ -1,0 +1,23 @@
+name: Look up public facts
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas
+      - run: python -m pipeline.enrich
+      - name: Push results to a review branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B enrichment-run
+          git add enrichment
+          git commit -m "Enrichment run $(date -u +%F)"
+          git push --force origin enrichment-run
