@@ -21,7 +21,7 @@ Streaming apps show a yearly recap. I wanted the row-level answer: what do I act
 2. **Entity matching.** The play log has no artist column. Artists come from two other files in the export, matched by song and album name. 98.5% of plays get an artist.
 3. **Interval join.** Plays are matched to workouts by time with a sorted binary search, O(P log W) instead of P x W.
 4. **Enrichment.** Titles are matched to IMDb's public datasets by name, type and year. The job runs in CI because the datasets are several gigabytes.
-5. **Privacy pass.** Raw files never enter the repo. Activity ids are keyed hashes, start times are rounded, personal workout titles are removed, and only an allow-list of saved data is published.
+5. **Privacy pass.** Raw files never enter the repo. Activity ids are keyed hashes, clock times are removed everywhere (dates only), personal workout titles are removed, and only an allow-list of saved data is published.
 6. **Site.** Plain HTML, D3 and canvas. No server, no tracking.
 
 ## Results

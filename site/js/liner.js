@@ -315,7 +315,7 @@
     const w = picked();
     if (!w) { box.textContent = '—'; return; }
     const head = el('div', 'ln-trackhead');
-    head.append(el('b', '', w.activity_name), el('span', 'ln-sub', `${day(w.date)} · ${w.time} · ${fmt(Math.round(N(w.elapsed_sec) / 60))} min`));
+    head.append(el('b', '', w.activity_name), el('span', 'ln-sub', `${day(w.date)} · ${fmt(Math.round(N(w.elapsed_sec) / 60))} min`));
     const facts = [];
     if (N(w.miles) > 0) facts.push(`${d3.format('.2f')(N(w.miles))} mi`);
     if (!isNaN(N(w.pace_min_mi))) facts.push(`${pace(N(w.pace_min_mi))} /mi`);

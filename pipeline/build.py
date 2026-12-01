@@ -10,7 +10,7 @@ from .books import merge_books
 from .config import BuildConfig
 from .facts import apply_book_facts, apply_title_facts, load_matches, year_hints
 from .ingest import Collections, list_base_files, load_collections, newest_export, read_json
-from .privacy import load_salt, read_csv, scrub_workout_csv, surrogate_ids
+from .privacy import clock_times, dates_only, load_salt, read_csv, scrub_workout_csv, surrogate_ids
 from .watch import merge_watch
 
 
@@ -34,6 +34,15 @@ def workout_id_map(config: BuildConfig) -> dict[str, str]:
         _, rows = read_csv((config.base_dir / name).read_text(encoding="utf-8"))
         source_ids.extend(row[config.workout_id_column] for row in rows)
     return surrogate_ids(source_ids, load_salt(config.salt_path))
+
+
+def strip_clock_times(path: Path, home_timezone: str) -> None:
+    """Rewrite one published file with dates only, and stop the build if a clock time survives."""
+    text = dates_only(path.read_text(encoding="utf-8"), home_timezone)
+    leftovers = clock_times(text)
+    if leftovers:
+        raise ValueError(f"{path.name} still holds clock times, for example {leftovers[0]}")
+    path.write_text(text, encoding="utf-8")
 
 
 def build(config: BuildConfig | None = None) -> dict[str, int]:
@@ -70,12 +79,16 @@ def build(config: BuildConfig | None = None) -> dict[str, int]:
     for name in config.workout_files:
         scrubbed = scrub_workout_csv(
             (config.base_dir / name).read_text(encoding="utf-8"),
-            config.workout_id_column, config.workout_time_column, id_map,
+            config.workout_id_column, id_map, config.workout_dropped_columns,
         )
         (config.output_dir / name).write_text(scrubbed, encoding="utf-8")
 
     snapshot = build_snapshot(collections, config)
     write_json(config.output_dir / "snapshot.json", snapshot)
+
+    published = sorted(config.output_dir.iterdir())
+    with ThreadPoolExecutor(max_workers=config.max_workers) as pool:
+        list(pool.map(lambda path: strip_clock_times(path, config.home_timezone), published))
 
     return {
         "files_written": len(list(config.output_dir.iterdir())),

@@ -8,7 +8,7 @@ Status on 2026-12-01.
 - Reconciliation against the site's earlier numbers (`docs/RECONCILIATION.md`): plays +0.54%, hours -1.26%.
 - Public facts (`pipeline/enrich`): 1,683 of 1,895 titles matched on IMDb (1,577 strong). AI-supplied values are kept and labeled for the other 212.
 - My saved additions merged (export of 2026-12-01): 270 finished titles, 1,625 on the watchlist, 772 books.
-- Privacy pass: keyed-hash activity ids, rounded start times, personal workout titles removed, allow-listed collections.
+- Privacy pass: keyed-hash activity ids, dates only with no clock times, personal workout titles removed, allow-listed collections.
 
 ## To do, in order
 

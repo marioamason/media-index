@@ -30,10 +30,13 @@ class BuildConfig:
         {"recs.json", "picks.json", "outside.json", "run_songs.json", "library.json", "library_albums.json"}
     )
 
-    # Workout rows: column holding the source activity id, and the clock-time column to coarsen.
+    # Workout rows: column holding the source activity id, and columns that are not published (the start time).
     workout_files: tuple[str, ...] = ("wk_workouts.csv", "wk_plays.csv")
     workout_id_column: str = "activity_id"
-    workout_time_column: str = "time"
+    workout_dropped_columns: tuple[str, ...] = ("time",)
+
+    # Every published timestamp is cut to its day in this timezone. No clock times leave the build.
+    home_timezone: str = "America/Chicago"
 
     max_workers: int = 8
     extra: dict = field(default_factory=dict)
